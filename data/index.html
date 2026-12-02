@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get OceanSITES data</title>
+<meta name="description" content="Where to download OceanSITES data: the two Global Data Assembly Centres, the NetCDF format documentation, how to contribute data, and the data policy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#00527A;--ink:#0b1e2b;--muted:#5b6f7c;--bg:#f6f3ec;--panel:#ffffff;--line:#e3e0d7;--accent:#e07a2e;
+  --serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:var(--brand)}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top .in{max-width:1080px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top a.home{text-decoration:none;color:var(--brand);font-weight:600}
+.top nav a{font-size:14px;margin-left:16px;text-decoration:none;color:var(--muted)}
+.top nav a:hover{color:var(--brand)}
+main{max-width:1080px;margin:0 auto;padding:32px 24px 64px;display:flex;flex-direction:column;gap:36px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,44px);margin:0;line-height:1.1}
+h2{font-size:22px;font-weight:600;margin:0 0 12px}
+h3{font-size:17px;font-weight:600;margin:0 0 2px}
+.lede{font-size:18px;max-width:68ch;margin:12px 0 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;min-width:0}
+.card .where{color:var(--muted);font-size:14px;margin:0 0 12px}
+.links{list-style:none;margin:0;padding:0}
+.links li{padding:7px 0;border-top:1px solid var(--line);display:flex;gap:12px;align-items:baseline}
+.links li:first-child{border-top:0}
+.links .k{flex:0 0 96px;font-size:13px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.links a,.links code{overflow-wrap:anywhere}
+code{font-size:13.5px;background:#f3f0e8;border-radius:5px;padding:1px 5px}
+ol.steps{margin:0;padding-left:20px}ol.steps li{margin:6px 0}
+.note{font-size:14px;color:var(--muted);max-width:80ch;margin:12px 0 0}
+footer{max-width:1080px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="home" href="../">← OceanSITES</a>
+  <nav><a href="#download">Download</a><a href="#format">Format</a><a href="#contribute">Contribute</a><a href="#policy">Policy</a></nav>
+</div></header>
+
+<main>
+  <header>
+    <h1>Get data</h1>
+    <p class="lede">All OceanSITES data are free and open. They are served as NetCDF files by two Global Data Assembly Centres (GDACs), which hold the same collection.</p>
+  </header>
+
+  <section id="download">
+    <h2>Download</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>Ifremer Coriolis</h3>
+        <p class="where">France</p>
+        <ul class="links">
+          <li><span class="k">THREDDS</span><span><a href="http://tds0.ifremer.fr/thredds/CORIOLIS-OCEANSITES-GDAC-OBS/CORIOLIS-OCEANSITES-GDAC-OBS.html">tds0.ifremer.fr/thredds/CORIOLIS-OCEANSITES-GDAC-OBS</a></span></li>
+          <li><span class="k">FTP</span><span><code>ftp://ftp.ifremer.fr/ifremer/oceansites/</code></span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>NOAA National Data Buoy Center</h3>
+        <p class="where">United States</p>
+        <ul class="links">
+          <li><span class="k">Web</span><span><a href="https://dods.ndbc.noaa.gov/oceansites/">dods.ndbc.noaa.gov/oceansites</a></span></li>
+          <li><span class="k">THREDDS</span><span><a href="https://dods.ndbc.noaa.gov/thredds/catalog/oceansites/catalog.html">dods.ndbc.noaa.gov/thredds/catalog/oceansites</a></span></li>
+          <li><span class="k">FTP</span><span><code>ftp://data.ndbc.noaa.gov/data/oceansites/</code></span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">FTP addresses open in an FTP client, not in a web browser. To find which sites exist and where they are, see the <a href="../metrics/">network metrics</a> or <a href="https://www.ocean-ops.org/board/?t=oceansites">OceanOPS</a>.</p>
+  </section>
+
+  <section id="format">
+    <h2>Reading the files</h2>
+    <div class="card">
+      <ul class="links">
+        <li><span class="k">Guide</span><span><a href="https://www.ocean-ops.org/oceansites/docs/OceanSITES_DataUsersGuide.pdf">Data Users Guide</a> (PDF) — start here</span></li>
+        <li><span class="k">Format</span><span><a href="https://www.ocean-ops.org/oceansites/docs/oceansites_data_format_reference_manual.pdf">Data Format Reference Manual</a> (PDF) — NetCDF conventions and reference tables</span></li>
+        <li><span class="k">Example</span><span><a href="https://www.ocean-ops.org/oceansites/docs/OS_PAP-3_201205_P_deepTS.nc">Sample file</a> (PAP-3, NetCDF) and its <a href="https://www.ocean-ops.org/oceansites/docs/OS_PAP-3_201205_P_deepTS.txt">CDL listing</a></span></li>
+        <li><span class="k">Checker</span><span><a href="http://www.coriolis.eu.org/Data-Products/Tools">Format checker</a> at Coriolis</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contribute">
+    <h2>Contributing data</h2>
+    <div class="card">
+      <ol class="steps">
+        <li>Register your site and deployments (metadata) at <a href="https://www.ocean-ops.org/board/?t=oceansites">OceanOPS</a>, so they appear on the OceanSITES maps.</li>
+        <li>Convert your time series, and any products derived from them, to the OceanSITES NetCDF format.</li>
+        <li>Submit the files to one of the GDACs, directly or through a Data Assembly Centre (DAC).</li>
+      </ol>
+      <p class="note">The OceanSITES Technical Coordinator helps with each step. Write to <a href="mailto:projectoffice@oceansites.org">projectoffice@oceansites.org</a>.</p>
+    </div>
+  </section>
+
+  <section id="policy">
+    <h2>Data policy and disclaimer</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>Policy</h3>
+        <p>OceanSITES members follow the <a href="http://www.clivar.org/resources/data/data-policy">CLIVAR data policy</a>: free, unrestricted and timely exchange of quality-controlled data with full metadata, preserved for the long term, easy to access and ready for reuse in reanalyses, through existing national and international data centres.</p>
+      </div>
+      <div class="card">
+        <h3>Disclaimer</h3>
+        <p>OceanSITES data are published without any warranty, express or implied, and users assume all risk arising from their use. The data are research quality and come with estimates of their quality and accuracy, but the data or these estimates may contain errors. Users alone are responsible for judging whether the data suit their purpose and for interpreting the data, their quality and their accuracy. Questions and problem reports are welcome at <a href="mailto:projectoffice@oceansites.org">projectoffice@oceansites.org</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>OceanSITES Project Office · <a href="mailto:projectoffice@oceansites.org">projectoffice@oceansites.org</a></footer>
+</body>
+</html>
