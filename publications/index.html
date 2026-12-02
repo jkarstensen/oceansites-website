@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OceanSITES publications</title>
+<meta name="description" content="Publications that use or describe OceanSITES fixed-point open-ocean time series: publication indicators and a searchable list from OpenAlex, updated daily.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#00527A;--ink:#0b1e2b;--muted:#5b6f7c;--bg:#f6f3ec;--panel:#ffffff;--line:#e3e0d7;--grid:#ece9e1;
+  --c0:#00527A;--c1:#e07a2e;--c2:#7fb3c8;--serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.5}
+a{color:var(--brand)}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top .in{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top a.home{text-decoration:none;color:var(--brand);font-weight:600}
+.top nav a{font-size:14px;margin-left:16px;text-decoration:none;color:var(--muted)}
+.top nav a:hover{color:var(--brand)}
+main{max-width:1180px;margin:0 auto;padding:32px 24px 64px;display:flex;flex-direction:column;gap:32px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,44px);margin:0;line-height:1.1}
+h2{font-size:22px;font-weight:600;margin:0 0 4px}
+h3{font-size:16px;font-weight:600;margin:0 0 6px}
+.lede{font-size:18px;max-width:72ch;margin:12px 0 0}
+.sub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.missing{background:#fff;border:1px solid var(--line);border-left:5px solid var(--c1);border-radius:12px;padding:16px 20px;font-size:15.5px;max-width:90ch}
+.missing b{font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.tile,.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}
+.tile .v{font-family:var(--serif);font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums}
+.tile .l{color:var(--muted);font-size:13px;margin-top:4px}
+.tile .c{color:var(--muted);font-size:13px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.chart{position:relative;min-height:240px}
+.chart svg text{fill:var(--muted);font-size:12px;font-family:var(--sans)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin-bottom:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.legend i.ln{height:3px;vertical-align:3px}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 6px 20px rgba(11,30,43,.15);border-radius:8px;padding:6px 9px;font-size:12.5px;white-space:nowrap;z-index:5}
+.meta{color:var(--muted);font-size:13px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px}
+select,input[type=search],button{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:#fff;color:var(--ink);max-width:100%}
+input[type=search]{flex:1 1 280px}
+button{cursor:pointer;color:var(--brand)}button:hover{background:#f3f0e8}
+ol.pubs{list-style:none;margin:0;padding:0}
+ol.pubs li{padding:12px 0;border-bottom:1px solid var(--line)}
+ol.pubs .t{font-weight:600}
+ol.pubs .a,ol.pubs .s{font-size:14px;color:var(--muted)}
+ol.pubs .s a{margin-right:12px}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:1px}
+.tag.about{background:#e1eef4;color:var(--brand)}.tag.mentions{background:#f1efe9;color:var(--muted)}.tag.listed{background:#fbe8d9;color:#9a4a12}
+.more{margin-top:14px}
+details{font-size:14px;color:var(--muted)}details li{margin:4px 0}
+footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="home" href="../">← OceanSITES</a>
+  <nav><a href="#indicators">Indicators</a><a href="#list">Publication list</a><a href="#notes">Method</a></nav>
+</div></header>
+
+<main>
+  <header>
+    <h1>Publications</h1>
+    <p class="lede">Research built on OceanSITES fixed-point time series: indicators from the network's Google Scholar profile and a searchable list of publications found in OpenAlex, updated every day.</p>
+  </header>
+
+  <aside class="missing" id="missing">
+    If your publications are missing, please send an e-mail to Project Office
+    <a href="mailto:projectoffice@oceansites.org?subject=OceanSITES%20publications%3A%20missing%20references"><b>projectoffice@oceansites.org</b></a>
+    with all corresponding references – preferentially a DOI or alternatively: Author(s), year, title, journal, and if possible URL to an online library.
+  </aside>
+
+  <section id="indicators">
+    <h2>Indicators</h2>
+    <p class="sub" id="scholar_note">Google Scholar profile “OceanSITES observing network”.</p>
+    <div class="tiles">
+      <div class="tile"><div class="v" id="k_entries">–</div><div class="l">Publications in the Scholar profile</div></div>
+      <div class="tile"><div class="v" id="k_cites">–</div><div class="l">Citations</div><div class="c" id="k_cites_d"></div></div>
+      <div class="tile"><div class="v" id="k_h">–</div><div class="l">h-index</div><div class="c" id="k_h_d"></div></div>
+      <div class="tile"><div class="v" id="k_i10">–</div><div class="l">i10-index</div><div class="c" id="k_i10_d"></div></div>
+      <div class="tile"><div class="v" id="k_oa">–</div><div class="l">Publications found in OpenAlex</div><div class="c" id="k_oa_d"></div></div>
+    </div>
+  </section>
+
+  <section class="grid2">
+    <div class="card"><h3>Publications per year</h3>
+      <div class="legend"><span><i style="background:var(--c2)"></i>In the Scholar profile</span><span><i class="ln" style="background:var(--c1)"></i>Found in OpenAlex</span></div>
+      <div class="chart" id="ch_pubs"></div>
+      <p class="meta">The Scholar profile thins out after 2020 because recent papers have not yet been added; OpenAlex helps to fill that gap.</p></div>
+    <div class="card"><h3>Citations per year</h3>
+      <div class="legend"><span><i style="background:var(--c0)"></i>Citations received by the Scholar profile's publications</span></div>
+      <div class="chart" id="ch_cites"></div>
+      <p class="meta" id="cites_note"></p></div>
+  </section>
+
+  <section class="card" id="list">
+    <h2>Publication list</h2>
+    <p class="sub">Found automatically in OpenAlex and not yet checked one by one. <b>About OceanSITES</b>: the title or abstract names OceanSITES. <b>Mentions OceanSITES</b>: the full text does. <b>Listed</b>: added by the Project Office.</p>
+    <div class="bar">
+      <input type="search" id="q" placeholder="Search title, author, journal, DOI" aria-label="Search publications">
+      <select id="f_match" aria-label="Kind of match">
+        <option value="">All matches</option><option value="about">About OceanSITES</option><option value="mentions">Mentions OceanSITES</option><option value="listed">Listed by the Project Office</option>
+      </select>
+      <select id="f_type" aria-label="Publication type"><option value="">All types</option></select>
+      <select id="f_year" aria-label="Year"><option value="">All years</option></select>
+      <select id="f_sort" aria-label="Sort">
+        <option value="new">Newest first</option><option value="cites">Most cited first</option><option value="title">Title A–Z</option>
+      </select>
+      <button id="dl" type="button">Download CSV</button>
+    </div>
+    <p class="meta" id="count">Loading…</p>
+    <ol class="pubs" id="pubs"></ol>
+    <button class="more" id="more" type="button" hidden>Show more</button>
+  </section>
+
+  <details id="notes">
+    <summary>How the list and the indicators are made</summary>
+    <ul>
+      <li>The list is rebuilt every day from <a href="https://openalex.org">OpenAlex</a>, an open index of scholarly works: everything whose title or abstract contains “OceanSITES”, plus articles, reviews, chapters, books, reports, theses and preprints whose full text mentions it. Datasets and software records are left out.</li>
+      <li>Full-text matching only covers works whose text OpenAlex can read, so open-access papers are found more easily, and papers that use OceanSITES data without naming the network are missed. A full-text mention does not always mean the work uses OceanSITES data.</li>
+      <li>References sent to the Project Office are added to the list as “Listed”; works that turn out not to belong are removed by hand.</li>
+      <li>The indicators come from the Google Scholar profile “OceanSITES observing network” and are a snapshot taken on the date given above. Scholar counts citations from all sources it indexes, so they are higher than citation counts in OpenAlex.</li>
+      <li>Citation counts in the list are those of OpenAlex.</li>
+    </ul>
+  </details>
+</main>
+
+<footer>Publication data: <a href="https://openalex.org">OpenAlex</a> (CC0) and Google Scholar. <span id="updated"></span></footer>
+
+<script src="../metrics/vendor/d3.min.js"></script>
+<script src="pubs.js"></script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-name: Update OceanSITES metrics
+name: Update OceanSITES metrics and publications
 
 on:
   schedule:
@@ -32,15 +32,21 @@ jobs:
       - name: Compute metrics
         run: python scripts/metrics.py raw.json metrics/data
 
+      - name: Update the publication list from OpenAlex
+        continue-on-error: true   # a failed OpenAlex download keeps the old list and does not block the metrics
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/fetch_openalex.py publications/data
+
       - name: Commit if anything changed
         run: |
           git config user.name "oceansites-metrics-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add metrics/data/*.json
-          # meta.json always carries a new timestamp; only commit when the metrics themselves changed
-          if git diff --cached --quiet -- metrics/data ':!metrics/data/meta.json'; then
-            echo "No change in the metrics."
+          git add metrics/data/*.json publications/data/*.json
+          # the meta files always carry a new date; only commit when the data themselves changed
+          if git diff --cached --quiet -- metrics/data publications/data ':!metrics/data/meta.json' ':!publications/data/publications_meta.json'; then
+            echo "No change in the metrics or publications."
           else
-            git commit -m "Update OceanSITES metrics from OceanOPS ($(date -u +%Y-%m-%d))"
+            git commit -m "Update OceanSITES metrics and publications ($(date -u +%Y-%m-%d))"
             git push
           fi

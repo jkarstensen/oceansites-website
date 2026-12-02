@@ -49,3 +49,28 @@ To preview the site locally: `python -m http.server` in the repository folder, t
 ## Data and credit
 
 Platform metadata: [OceanOPS](https://www.ocean-ops.org) (WMO-IOC), used under its terms of use with acknowledgement. Land outline: [Natural Earth](https://www.naturalearthdata.com) 1:110m, public domain, via world-atlas. Definitions and known gaps of every metric are listed at the bottom of the metrics page.
+
+## Publications page (`publications/`)
+
+The list is rebuilt daily by `scripts/fetch_openalex.py` (same GitHub Action as the metrics):
+
+* works with "OceanSITES" in title or abstract → tagged **About OceanSITES**
+* articles, reviews, chapters, books, reports, theses, preprints whose full text mentions OceanSITES → **Mentions OceanSITES**
+* everything in `publications/data/manual.json` → **Listed** (references sent to the Project Office)
+
+Adding a reference sent to the Project Office — edit `publications/data/manual.json` on GitHub:
+
+```json
+[
+  {"doi": "10.1029/2022JC018901"},
+  {"authors": ["A. Author", "B. Author"], "year": 2024, "title": "Title", "journal": "Journal", "url": "https://..."}
+]
+```
+
+A DOI is enough; the script looks up the rest in OpenAlex. Removing a work that does not belong — add its OpenAlex id (e.g. `"W4311718432"`) or DOI to `publications/data/exclude.json`.
+
+The Google Scholar indicators are a snapshot in `publications/data/scholar.json` (Scholar has no API); update the numbers by hand when needed.
+
+OpenAlex works without a key here (page-based paging). If it ever starts asking for one, get a free key at openalex.org and store it as the repository secret `OPENALEX_API_KEY` (Settings → Secrets and variables → Actions).
+
+Run locally: `python scripts/fetch_openalex.py publications/data`
