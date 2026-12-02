@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OceanSITES products · transport time series</title>
+<meta name="description" content="High-level products from OceanSITES and related observations: Atlantic overturning (AMOC), heat, freshwater and overflow transport time series, available through AMOCatlas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#00527A;--ink:#0b1e2b;--muted:#5b6f7c;--bg:#f6f3ec;--panel:#ffffff;--line:#e3e0d7;--accent:#e07a2e;
+  --serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:var(--brand)}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top .in{max-width:1080px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top a.home{text-decoration:none;color:var(--brand);font-weight:600}
+.top nav a{font-size:14px;margin-left:16px;text-decoration:none;color:var(--muted)}
+.top nav a:hover{color:var(--brand)}
+main{max-width:1080px;margin:0 auto;padding:32px 24px 64px;display:flex;flex-direction:column;gap:36px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,44px);margin:0;line-height:1.1}
+h2{font-size:22px;font-weight:600;margin:0 0 6px}
+h3{font-size:17px;font-weight:600;margin:0 0 6px}
+.lede{font-size:18px;max-width:68ch;margin:12px 0 0}
+.sub{color:var(--muted);font-size:14.5px;margin:0 0 14px;max-width:80ch}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;min-width:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em}
+td.n{font-weight:600;white-space:nowrap}
+td.p{white-space:nowrap;font-variant-numeric:tabular-nums}
+td.lat{white-space:nowrap;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+pre{background:#0b1e2b;color:#e8eef2;border-radius:10px;padding:14px 16px;overflow-x:auto;font-size:13.5px;line-height:1.5;margin:10px 0 0}
+code{font-size:13.5px}
+.note{font-size:14px;color:var(--muted);max-width:80ch;margin:12px 0 0}
+footer{max-width:1080px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="home" href="../">← OceanSITES</a>
+  <nav><a href="#amoc">AMOC transports</a><a href="#arrays">Arrays</a><a href="#estimates">Estimates</a><a href="#use">Use</a></nav>
+</div></header>
+
+<main>
+  <header>
+    <h1>Products</h1>
+    <p class="lede">Derived, analysis-ready products built from OceanSITES moorings and related observations, starting with transport time series of the Atlantic overturning circulation.</p>
+  </header>
+
+  <section id="amoc">
+    <h2>Atlantic overturning and transport time series</h2>
+    <p class="sub">Volume, heat and freshwater transport time series from the Arctic gateways to 34.5°S, collected by the community project <a href="https://github.com/AMOCcommunity/amocatlas">AMOCatlas</a>. AMOCatlas leaves the values unchanged and adds common variable names, units and source metadata. Each product below links to its original source, which is the one to cite.</p>
+  </section>
+
+  <section id="arrays" class="card">
+    <h3>From observing arrays (moorings)</h3>
+    <div class="scroll"><table>
+      <thead><tr><th>Array</th><th>Where</th><th>What</th><th>Period</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td class="n">Arctic Gateways</td><td class="lat">Fram, Davis, Bering Straits, Barents Sea Opening</td><td>Pan-Arctic gateway transports from an inverse model of mooring data</td><td class="p">2004–2022</td><td><a href="https://doi.org/10.21334/NPOLAR.2025.80B69907">Norwegian Polar Institute</a></td></tr>
+        <tr><td class="n">DSO</td><td class="lat">Denmark Strait</td><td>Overflow transport, hourly</td><td class="p">1996–2021</td><td><a href="https://www.cen.uni-hamburg.de/en/icdc/data/ocean/denmark-strait-overflow.html">ICDC Hamburg</a></td></tr>
+        <tr><td class="n">FBC</td><td class="lat">Faroe Bank Channel</td><td>Overflow transport</td><td class="p">1995–2024</td><td><a href="https://zenodo.org/records/19554222">Zenodo</a></td></tr>
+        <tr><td class="n">OSNAP</td><td class="lat">Subpolar North Atlantic, ~55–60°N</td><td>Overturning, heat and freshwater transport, streamfunction</td><td class="p">2014–2022</td><td><a href="https://doi.org/10.35090/gatech/70342">OSNAP</a></td></tr>
+        <tr><td class="n">SCOTIA</td><td class="lat">Scotland–Canada</td><td>Overturning in density space, monthly</td><td class="p">2004–2024</td><td><a href="https://thredds.sams.ac.uk/thredds/catalog/Fox_et_al_2026/catalog.html">SAMS</a></td></tr>
+        <tr><td class="n">RAPID</td><td class="lat">26°N</td><td>Overturning and layer transports</td><td class="p">2004–2024</td><td><a href="https://doi.org/10.5285/48d0bf43-0598-ceb2-e063-7086abc062f1">BODC</a></td></tr>
+        <tr><td class="n">MOCHA</td><td class="lat">26°N</td><td>Meridional heat transport</td><td class="p">2004–2020</td><td><a href="https://doi.org/10.17604/3nfq-va20">University of Miami</a></td></tr>
+        <tr><td class="n">MOVE</td><td class="lat">16°N</td><td>Deep southward (NADW) transport</td><td class="p">2000–2022</td><td><a href="https://mooring.ucsd.edu/move/">Scripps</a></td></tr>
+        <tr><td class="n">SAMBA</td><td class="lat">34.5°S</td><td>Overturning anomaly and its components</td><td class="p">2001–2023</td><td><a href="https://www.aoml.noaa.gov/phod/samoc">NOAA AOML</a></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="estimates" class="card">
+    <h3>Estimates from floats, satellites and combined methods</h3>
+    <div class="scroll"><table>
+      <thead><tr><th>Product</th><th>Where</th><th>What</th><th>Period</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td class="n">NOAC</td><td class="lat">47°N</td><td>Overturning from moorings, Argo and altimetry</td><td class="p">1993–2018</td><td><a href="https://doi.pangaea.de/10.1594/PANGAEA.959558">PANGAEA</a></td></tr>
+        <tr><td class="n">NAC</td><td class="lat">North Atlantic Current</td><td>Current transport from satellites and floats</td><td class="p">1993–2025</td><td><a href="https://library.ucsd.edu/dc/object/bb6635909m">UC San Diego</a></td></tr>
+        <tr><td class="n">OVIDE</td><td class="lat">Greenland–Portugal (A25)</td><td>Overturning intensity from altimetry and Argo</td><td class="p">1993–2015</td><td><a href="https://www.seanoe.org/data/00353/46445/">SEANOE</a></td></tr>
+        <tr><td class="n">41°N</td><td class="lat">41°N</td><td>Overturning and heat transport from Argo and altimetry</td><td class="p">2002–2024</td><td><a href="https://doi.org/10.5281/zenodo.8170365">Zenodo</a></td></tr>
+        <tr><td class="n">Le Bras 35°N</td><td class="lat">35°N</td><td>Overturning from deep moorings, floats and altimetry</td><td class="p">2004–2014</td><td><a href="https://zenodo.org/records/7262142">Zenodo</a></td></tr>
+        <tr><td class="n">FW2015</td><td class="lat">26°N</td><td>Overturning from altimetry and cable</td><td class="p">1993–2014</td><td><a href="https://zenodo.org/records/18606051">Zenodo</a></td></tr>
+        <tr><td class="n">SF2021</td><td class="lat">26°N</td><td>Overturning from satellite altimetry</td><td class="p">1993–2018</td><td><a href="https://zenodo.org/records/18941523">Zenodo</a></td></tr>
+        <tr><td class="n">AXMOC</td><td class="lat">22.5°S and 34.5°S</td><td>Overturning, heat and freshwater transport from XBT and Argo</td><td class="p">2005–2023</td><td><a href="https://zenodo.org/records/18839461">Zenodo</a></td></tr>
+        <tr><td class="n">Calafat 2025</td><td class="lat">Atlantic, all latitudes</td><td>Heat transport from Argo, altimetry and gravimetry</td><td class="p">2004–2020</td><td><a href="https://zenodo.org/records/16640426">Zenodo</a></td></tr>
+        <tr><td class="n">Zheng 2024</td><td class="lat">Atlantic, all latitudes</td><td>Freshwater transport from observations</td><td class="p">2004–2020</td><td><a href="https://zenodo.org/records/12790901">Zenodo</a></td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Periods are those of the versions AMOCatlas currently reads; several sources are updated more often.</p>
+  </section>
+
+  <section id="use" class="grid2">
+    <div class="card">
+      <h3>Load them in Python</h3>
+      <p>AMOCatlas downloads each product on first use and returns it as a standardised xarray dataset.</p>
+<pre><code>pip install AMOCatlas
+
+from amocatlas import read
+rapid = read.rapid()    # 26°N
+osnap = read.osnap()    # subpolar North Atlantic
+move  = read.move()     # 16°N</code></pre>
+      <p class="note"><a href="https://amoccommunity.github.io/amocatlas/">Documentation</a> · <a href="https://github.com/AMOCcommunity/amocatlas">GitHub</a> · cite AMOCatlas as <a href="https://doi.org/10.5281/zenodo.21921671">doi:10.5281/zenodo.21921671</a>, together with each dataset you use.</p>
+    </div>
+    <div class="card">
+      <h3>More products</h3>
+      <p>Products from other OceanSITES sites and themes will be added here. If you maintain a product built on OceanSITES data, write to <a href="mailto:projectoffice@oceansites.org">projectoffice@oceansites.org</a>.</p>
+      <p class="note">The earlier <a href="https://www.ocean-ops.org/oceansites/tma/index.html">AtlantOS transport mooring array pages</a> remain available, including the 11°S array.</p>
+    </div>
+  </section>
+</main>
+
+<footer>Product list from <a href="https://github.com/AMOCcommunity/amocatlas">AMOCatlas</a> (MIT licence), December 2026. Each dataset keeps its own licence and citation.</footer>
+</body>
+</html>
