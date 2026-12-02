@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact OceanSITES</title>
+<meta name="description" content="Contact the OceanSITES Project Office at projectoffice@oceansites.org.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#00527A;--ink:#0b1e2b;--muted:#5b6f7c;--bg:#e8f2f8;--panel:#ffffff;--line:#cfe0ea;--signal:#3cc6e6;
+  --serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:linear-gradient(180deg,#d3e7f2 0,var(--bg) 380px) no-repeat,var(--bg);line-height:1.55}
+a{color:var(--brand)}
+.top{background:linear-gradient(90deg,#04121f,#0b3450 60%,#13597a);position:sticky;top:0;z-index:20}
+.top .in{max-width:1080px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top a.home{text-decoration:none;color:#fff;font-weight:600}
+main{max-width:1080px;margin:0 auto;padding:32px 24px 64px;display:flex;flex-direction:column;gap:32px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,44px);margin:0;line-height:1.1}
+h2{font-size:22px;font-weight:600;margin:0 0 12px}
+h3{font-size:17px;font-weight:600;margin:0 0 4px}
+.lede{font-size:18px;max-width:68ch;margin:12px 0 0}
+.mail{background:linear-gradient(135deg,#0d3a55,#05243a);color:#fff;border-radius:20px;padding:34px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.mail .k{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#8fd3e6;margin:0 0 6px}
+.mail a.addr{font-family:var(--serif);font-size:clamp(24px,3.6vw,38px);color:#fff;text-decoration:none;overflow-wrap:anywhere}
+.mail a.addr:hover{text-decoration:underline}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{font:600 15px var(--sans);border-radius:999px;padding:12px 20px;text-decoration:none;border:0;cursor:pointer}
+.btn.primary{background:var(--signal);color:#03263a}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.role{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-weight:600;margin:0 0 10px}
+.person{font-size:17px;font-weight:600;margin:0}
+.person + .person{margin-top:6px}
+ul.topics{margin:0;padding-left:18px}ul.topics li{margin:6px 0}
+.note{font-size:14px;color:var(--muted);margin:12px 0 0}
+footer{max-width:1080px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="home" href="../">← OceanSITES</a></div></header>
+
+<main>
+  <header>
+    <h1>Contact</h1>
+    <p class="lede">The Project Office is the single point of contact for all questions about OceanSITES.</p>
+  </header>
+
+  <section class="mail">
+    <div>
+      <p class="k">OceanSITES Project Office</p>
+      <a class="addr" href="mailto:projectoffice@oceansites.org">projectoffice@oceansites.org</a>
+    </div>
+    <div class="btns">
+      <a class="btn primary" href="mailto:projectoffice@oceansites.org">Write an e-mail</a>
+      <button class="btn ghost" id="copy" type="button">Copy address</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Who we are</h2>
+    <div class="grid3">
+      <div class="card">
+        <p class="role">Co-chairs</p>
+        <p class="person">Raquel Somavila</p>
+        <p class="person">Johannes Karstensen</p>
+      </div>
+      <div class="card">
+        <p class="role">Technical coordinator</p>
+        <p class="person">Kevin O'Brien</p>
+      </div>
+    </div>
+    <p class="note">Please write to the Project Office address rather than to individuals, so that messages reach everyone involved.</p>
+  </section>
+
+  <section class="card">
+    <h3>Typical reasons to write</h3>
+    <ul class="topics">
+      <li>Registering a site or joining the network</li>
+      <li>Submitting data or metadata, or questions about the OceanSITES format (see <a href="../data/">Get data</a>)</li>
+      <li>Reporting a problem in a data file</li>
+      <li>Adding missing publications, with a DOI where possible (see <a href="../publications/">Publications</a>)</li>
+      <li>Proposing a product built on OceanSITES data (see <a href="../products/">Products</a>)</li>
+    </ul>
+  </section>
+</main>
+
+<footer>OceanSITES Project Office · <a href="mailto:projectoffice@oceansites.org">projectoffice@oceansites.org</a></footer>
+<script>
+document.getElementById('copy').addEventListener('click', async (e) => {
+  try { await navigator.clipboard.writeText('projectoffice@oceansites.org'); e.target.textContent = 'Copied'; }
+  catch (_) { e.target.textContent = 'projectoffice@oceansites.org'; }
+  setTimeout(() => { e.target.textContent = 'Copy address'; }, 2500);
+});
+</script>
+</body>
+</html>
