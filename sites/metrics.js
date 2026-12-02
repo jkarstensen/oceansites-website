@@ -135,7 +135,7 @@
     const proj = d3.geoEquirectangular().scale(W / (2 * Math.PI)).translate([W / 2, 84 * W / 360]);
     const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
       .attr('aria-label', 'World map of OceanSITES sites grouped into ocean regions; choose a region or a site');
-    svg.append('rect').attr('width', W).attr('height', H).style('fill', '#eef4f6');
+    svg.append('rect').attr('width', W).attr('height', H).style('fill', '#d6e9f3');
     const tip = tipper(el);
     const reg = curRegion();
     const cnt = d3.rollup(D.siteRegions, (v) => v.length, (d) => d.region_id);
