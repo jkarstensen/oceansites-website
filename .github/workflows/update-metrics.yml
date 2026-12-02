@@ -30,7 +30,7 @@ jobs:
         run: python scripts/fetch_oceanops.py raw.json
 
       - name: Compute metrics
-        run: python scripts/metrics.py raw.json metrics/data
+        run: python scripts/metrics.py raw.json sites/data
 
       - name: Update the publication list from OpenAlex
         continue-on-error: true   # a failed OpenAlex download keeps the old list and does not block the metrics
@@ -42,9 +42,9 @@ jobs:
         run: |
           git config user.name "oceansites-metrics-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add metrics/data/*.json publications/data/*.json
+          git add sites/data/*.json publications/data/*.json
           # the meta files always carry a new date; only commit when the data themselves changed
-          if git diff --cached --quiet -- metrics/data publications/data ':!metrics/data/meta.json' ':!publications/data/publications_meta.json'; then
+          if git diff --cached --quiet -- sites/data publications/data ':!sites/data/meta.json' ':!publications/data/publications_meta.json'; then
             echo "No change in the metrics or publications."
           else
             git commit -m "Update OceanSITES metrics and publications ($(date -u +%Y-%m-%d))"

@@ -1,15 +1,15 @@
 # OceanSITES website
 
-Static website for **www.oceansites.org**: the network homepage and a metrics dashboard built from OceanOPS metadata. No server and no build step: GitHub Pages serves the files as they are.
+Static website for **www.oceansites.org**: the network homepage and a Sites dashboard built from OceanOPS metadata. No server and no build step: GitHub Pages serves the files as they are.
 
 ```
 index.html                     homepage
-metrics/index.html             network and site metrics (dashboard)
-metrics/metrics.js             dashboard code (d3)
-metrics/data/*.json            metrics snapshot, refreshed daily
-metrics/data/regions.json      ocean regions used on the map (edit here)
-metrics/land.js                land outline (Natural Earth, public domain)
-metrics/vendor/d3.min.js       d3 v7.9.0 (ISC licence)
+sites/index.html             network and site metrics (dashboard)
+sites/metrics.js             dashboard code (d3)
+sites/data/*.json            metrics snapshot, refreshed daily
+sites/data/regions.json      ocean regions used on the map (edit here)
+sites/land.js                land outline (Natural Earth, public domain)
+sites/vendor/d3.min.js       d3 v7.9.0 (ISC licence)
 scripts/fetch_oceanops.py      downloads OceanSITES metadata from the OceanOPS API
 scripts/metrics.py             turns that download into metrics/data/*.json
 .github/workflows/update-metrics.yml   daily refresh (03:17 UTC)
@@ -41,7 +41,7 @@ Check GitHub’s current instructions (“Managing a custom domain for your GitH
 ```
 pip install pandas
 python scripts/fetch_oceanops.py raw.json
-python scripts/metrics.py raw.json metrics/data
+python scripts/metrics.py raw.json sites/data
 ```
 
 To preview the site locally: `python -m http.server` in the repository folder, then open http://localhost:8000/.

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OceanSITES sites · network and site statistics</title>
+<meta name="description" content="Network and site statistics for OceanSITES, the global network of fixed-point open-ocean time series, from OceanOPS metadata.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#00527A;--ink:#0b1e2b;--muted:#5b6f7c;--bg:#f6f3ec;--panel:#ffffff;--line:#e3e0d7;--accent:#e07a2e;--grid:#ece9e1;--ok:#2e8b57;--bad:#c4452f;--land:#d9d4c7;
+  --c0:#00527A;--c1:#e07a2e;--c2:#7fb3c8;--serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.5}
+a{color:var(--brand)}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top .in{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top a.home{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--brand);font-weight:600}
+.top nav a{font-size:14px;margin-left:16px;text-decoration:none;color:var(--muted)}
+.top nav a:hover{color:var(--brand)}
+main{max-width:1180px;margin:0 auto;padding:32px 24px 64px;display:flex;flex-direction:column;gap:36px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,44px);margin:0;line-height:1.1}
+h2{font-size:22px;font-weight:600;margin:0 0 4px}
+h3{font-size:16px;font-weight:600;margin:0 0 6px}
+.lede{font-size:18px;max-width:72ch;margin:12px 0 0}
+.sub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.tile,.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}
+.tile .v{font-family:var(--serif);font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums}
+.tile .l{color:var(--muted);font-size:13px;margin-top:4px}
+.tile .c{color:var(--muted);font-size:13px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.chart{position:relative;min-height:240px}
+.chart svg text{fill:var(--muted);font-size:12px;font-family:var(--sans)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin-bottom:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 6px 20px rgba(11,30,43,.15);border-radius:8px;padding:6px 9px;font-size:12.5px;white-space:nowrap;z-index:5}
+.tip b{font-weight:600}
+.scroll{overflow-x:auto}.tall{max-height:420px;overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--muted);font-weight:600;position:sticky;top:0;background:var(--panel)}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr.pick{cursor:pointer}tbody tr.pick:hover,tbody tr.on{background:#f3f0e8}tbody tr.on{font-weight:600}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+select,input[type=search]{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:#fff;color:var(--ink);max-width:100%}
+.meta{color:var(--muted);font-size:13px}
+.empty{color:var(--muted);font-size:13px;padding:12px 0}
+details{font-size:14px;color:var(--muted)}details li{margin:4px 0}
+.heat text.cell{font-size:10px;fill:var(--ink)}
+.regionmap{min-height:180px}
+.regionmap svg text.rl{font-size:12px;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}
+.status{padding:12px 16px;border-radius:10px;background:#fff;border:1px solid var(--line);font-size:14px}
+footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="home" href="../">← OceanSITES</a>
+  <nav><a href="#network">Network</a><a href="#site">Per site</a><a href="#sites-card">All sites</a><a href="#notes">Method</a></nav>
+</div></header>
+
+<main>
+  <header>
+    <h1>OceanSITES sites</h1>
+    <p class="lede" id="takeaway">Loading…</p>
+    <p class="sub" id="asof">All OceanOPS platforms tagged with the OceanSITES network. A platform is usually one mooring deployment.</p>
+    <p class="status" id="load-status" hidden></p>
+  </header>
+
+  <section id="network">
+    <h2>Whole network</h2>
+    <p class="sub">Counts for the latest year in the data, with the change against ten years earlier.</p>
+    <div class="tiles">
+      <div class="tile"><div class="v" id="k_sites">–</div><div class="l">Active sites</div><div class="c" id="k_sites_d"></div></div>
+      <div class="tile"><div class="v" id="k_countries">–</div><div class="l">Active countries</div><div class="c" id="k_countries_d"></div></div>
+      <div class="tile"><div class="v" id="k_platforms">–</div><div class="l">Active platforms</div><div class="c" id="k_platforms_d"></div></div>
+      <div class="tile"><div class="v" id="k_ships">–</div><div class="l">Ships used (identified)</div><div class="c" id="k_ships_d"></div></div>
+      <div class="tile"><div class="v" id="k_cum">–</div><div class="l">Sites ever occupied</div><div class="c">since 1980</div></div>
+    </div>
+  </section>
+
+  <section class="grid2">
+    <div class="card"><h3>Sites over time</h3>
+      <div class="legend"><span><i style="background:var(--c0)"></i>Active sites</span><span><i style="background:var(--c2)"></i>Sites ever occupied</span></div>
+      <div class="chart" id="ch_sites"></div></div>
+    <div class="card"><h3>Countries over time</h3>
+      <div class="legend"><span><i style="background:var(--c0)"></i>Active countries</span><span><i style="background:var(--c2)"></i>Countries ever involved</span></div>
+      <div class="chart" id="ch_countries"></div></div>
+    <div class="card"><h3>Platforms over time</h3>
+      <div class="legend"><span><i style="background:var(--c0)"></i>Active platforms</span><span><i style="background:var(--c1)"></i>New deployments</span></div>
+      <div class="chart" id="ch_platforms"></div></div>
+    <div class="card"><h3>Ships used per year</h3>
+      <div class="legend"><span><i style="background:var(--c0)"></i>Distinct ships deploying or recovering OceanSITES platforms</span></div>
+      <div class="chart" id="ch_ships"></div>
+      <p class="meta">Only ship visits that OceanOPS links to a ship are counted, so early years and many sites are missing.</p></div>
+  </section>
+
+  <section class="card" id="countries-card">
+    <h3>Countries</h3>
+    <p class="sub">Country of the operating programme. Current = operational, inactive or registered today.</p>
+    <div class="scroll"><table><thead><tr><th>Country</th><th class="r">First year</th><th class="r">Last year</th><th class="r">Platforms</th><th class="r">Sites</th><th class="r">Current</th></tr></thead><tbody id="tb_countries"></tbody></table></div>
+  </section>
+
+  <section id="site">
+    <h2>Per site</h2>
+    <p class="sub">Click an ocean region on the map, then pick one of its sites. Clicking a dot selects that site directly.</p>
+    <div class="card">
+      <div class="chart regionmap" id="region_map"></div>
+      <p class="meta">Land outline: Natural Earth (public domain). Regions as defined by the network coordination.</p>
+    </div>
+    <div class="bar" style="margin-top:14px">
+      <select id="region_select" aria-label="Ocean region"></select>
+      <select id="site_select" aria-label="Site"></select>
+      <span class="meta" id="site_where"></span>
+    </div>
+  </section>
+
+  <section class="tiles">
+    <div class="tile"><div class="v" id="s_platforms">–</div><div class="l">Platforms (deployments)</div><div class="c"><span id="s_current">–</span> current</div></div>
+    <div class="tile"><div class="v" id="s_instr">–</div><div class="l">Installed instruments</div><div class="c"><span id="s_serial">–</span> distinct serial numbers</div></div>
+    <div class="tile"><div class="v" id="s_models">–</div><div class="l">Sensor models</div><div class="c"><span id="s_vars">–</span> variables</div></div>
+    <div class="tile"><div class="v" id="s_ships">–</div><div class="l">Ships</div><div class="c"><span id="s_unknown">–</span> visits without a ship</div></div>
+    <div class="tile"><div class="v"><span id="s_y0">–</span>–<span id="s_y1">–</span></div><div class="l">Years covered</div><div class="c" id="s_prog"></div></div>
+  </section>
+
+  <section class="grid2">
+    <div class="card"><h3>Platforms at this site per year</h3>
+      <div class="legend"><span><i style="background:var(--c0)"></i>Active platforms</span><span><i style="background:var(--c1)"></i>New deployments</span></div>
+      <div class="chart" id="ch_site_years"></div></div>
+    <div class="card"><h3>Ships (ICES ship code)</h3>
+      <div class="scroll tall"><table><thead><tr><th>Code</th><th>Ship</th><th class="r">Deployed</th><th class="r">Recovered</th><th class="r">From</th><th class="r">To</th></tr></thead><tbody id="tb_ships"></tbody></table></div>
+      <p class="empty" id="ships_empty" hidden>OceanOPS links no ship to the deployments or recoveries at this site.</p></div>
+  </section>
+
+  <section class="card" id="matrix-card">
+    <h3>Variables measured by each sensor model</h3>
+    <p class="sub">Number of instruments at this site (summed over all deployments) per sensor model and variable. Point at a cell for the depth range.</p>
+    <div class="scroll"><div class="chart heat" id="ch_matrix"></div></div>
+  </section>
+
+  <section class="card" id="sites-card">
+    <h3>All sites</h3>
+    <div class="bar"><input type="search" id="site-search" placeholder="Filter by site, country or programme" aria-label="Filter sites"><span class="meta">Click a row to show the site above.</span></div>
+    <div class="scroll tall"><table><thead><tr><th>Site</th><th>Region</th><th>Countries</th><th class="r">From</th><th class="r">To</th><th class="r">Platforms</th><th class="r">Current</th><th class="r">Instruments</th><th class="r">Variables</th><th class="r">Ships</th></tr></thead><tbody id="tb_sites"></tbody></table></div>
+  </section>
+
+  <details id="notes">
+    <summary>How the numbers are worked out, and known gaps</summary>
+    <ul>
+      <li><b>Source</b>: OceanOPS platform metadata (<a href="https://www.ocean-ops.org/api/help/">OceanOPS API</a>), all platforms tagged with the OceanSITES network, refreshed daily. Data courtesy of OceanOPS.</li>
+      <li><b>Platform</b>: one OceanOPS platform record, usually one mooring deployment.</li>
+      <li><b>Site</b>: the OceanOPS site the platform is linked to. A platform linked to several sites counts for each.</li>
+      <li><b>Active in a year</b>: deployed in or before that year and not yet ended. The end is the ending date, else the recovery date. Operational, inactive and registered platforms count as active up to today.</li>
+      <li><b>Instrument</b>: one sensor on one platform, identified by sensor model and serial number (or by depth where the serial is missing). The same physical sensor redeployed counts once per deployment; "distinct serial numbers" counts it once.</li>
+      <li><b>Ship</b>: the ICES ship code of the ship OceanOPS links to the deployment or recovery; where none is linked, the first four characters of the cruise name if it is a valid EXPOCODE. Ship and instrument counts are lower bounds because many records lack this information.</li>
+      <li><b>Region</b>: each site goes to the first region whose latitude band and longitude ranges contain its median position; sites in none of them are listed as "Outside the defined regions".</li>
+    </ul>
+  </details>
+</main>
+<footer>Data: <a href="https://www.ocean-ops.org">OceanOPS</a> (WMO-IOC). Code and data files: see the website repository.</footer>
+
+<script src="vendor/d3.min.js"></script>
+<script src="land.js"></script>
+<script src="metrics.js"></script>
+</body>
+</html>

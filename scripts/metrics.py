@@ -1,6 +1,6 @@
 """OceanSITES metrics from an OceanOPS API snapshot made by fetch_oceanops.py.
 
-Usage: python scripts/metrics.py raw.json metrics/data
+Usage: python scripts/metrics.py raw.json sites/data
 
 Definitions
 - platform = one OceanOPS platform record (usually one mooring deployment)
@@ -17,7 +17,7 @@ import json, re, collections, sys
 import pandas as pd
 
 RAW = sys.argv[1] if len(sys.argv) > 1 else 'raw.json'
-OUT = sys.argv[2] if len(sys.argv) > 2 else 'metrics/data'
+OUT = sys.argv[2] if len(sys.argv) > 2 else 'sites/data'
 d = json.load(open(RAW))
 SNAP_YEAR = int(d['retrieved'][:4])
 CURRENT = {'OPERATIONAL', 'INACTIVE', 'REGISTERED'}
