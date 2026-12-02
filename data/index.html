@@ -23,8 +23,10 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,44px);margi
 h2{font-size:22px;font-weight:600;margin:0 0 12px}
 h3{font-size:17px;font-weight:600;margin:0 0 2px}
 .lede{font-size:18px;max-width:68ch;margin:12px 0 0}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;min-width:0}
+.go{margin:0;font-weight:600}.go .host{font-weight:400;font-size:13px;color:var(--muted);margin-left:6px}
+.hold{font-size:14.5px;margin:12px 0 0}
 .card .where{color:var(--muted);font-size:14px;margin:0 0 12px}
 .links{list-style:none;margin:0;padding:0}
 .links li{padding:7px 0;border-top:1px solid var(--line);display:flex;gap:12px;align-items:baseline}
@@ -46,31 +48,33 @@ footer{max-width:1080px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
 <main>
   <header>
     <h1>Get data</h1>
-    <p class="lede">All OceanSITES data are free and open. They are served as NetCDF files by two Global Data Assembly Centres (GDACs), which hold the same collection.</p>
+    <p class="lede">All OceanSITES data are free and open. They are served as NetCDF files by various global data centres via THREDDS servers.</p>
   </header>
 
   <section id="download">
     <h2>Download</h2>
+    <p class="note" style="margin:-4px 0 14px">Holdings as checked on 2 December 2026.</p>
     <div class="grid2">
       <div class="card">
         <h3>Ifremer Coriolis</h3>
-        <p class="where">France</p>
-        <ul class="links">
-          <li><span class="k">THREDDS</span><span><a href="http://tds0.ifremer.fr/thredds/CORIOLIS-OCEANSITES-GDAC-OBS/CORIOLIS-OCEANSITES-GDAC-OBS.html">tds0.ifremer.fr/thredds/CORIOLIS-OCEANSITES-GDAC-OBS</a></span></li>
-          <li><span class="k">FTP</span><span><code>ftp://ftp.ifremer.fr/ifremer/oceansites/</code></span></li>
-        </ul>
+        <p class="where">France · OceanSITES Global Data Assembly Centre</p>
+        <p class="go"><a href="https://tds0.ifremer.fr/thredds/catalog/CORIOLIS-OCEANSITES-GDAC-OBS/DATA/catalog.html">Open the THREDDS catalogue →</a> <span class="host">tds0.ifremer.fr</span></p>
+        <p class="hold">116 site folders with about 60,300 files (213 GB). Most sites were updated in 2026; ALOHA alone makes up about three quarters of the volume. Some sites have not been updated since 2019 or earlier.</p>
       </div>
       <div class="card">
         <h3>NOAA National Data Buoy Center</h3>
-        <p class="where">United States</p>
-        <ul class="links">
-          <li><span class="k">Web</span><span><a href="https://dods.ndbc.noaa.gov/oceansites/">dods.ndbc.noaa.gov/oceansites</a></span></li>
-          <li><span class="k">THREDDS</span><span><a href="https://dods.ndbc.noaa.gov/thredds/catalog/oceansites/catalog.html">dods.ndbc.noaa.gov/thredds/catalog/oceansites</a></span></li>
-          <li><span class="k">FTP</span><span><code>ftp://data.ndbc.noaa.gov/data/oceansites/</code></span></li>
-        </ul>
+        <p class="where">United States · OceanSITES Global Data Assembly Centre</p>
+        <p class="go"><a href="https://dods.ndbc.noaa.gov/thredds/catalog/oceansites/catalog.html">Open the THREDDS catalogue →</a> <span class="host">dods.ndbc.noaa.gov</span></p>
+        <p class="hold">The same 112 site collection as Ifremer, plus gridded products and long time series for 12 sites and arrays, including the tropical moored arrays PIRATA, RAMA and TRITON.</p>
+      </div>
+      <div class="card">
+        <h3>Australian Ocean Data Network (AODN)</h3>
+        <p class="where">Australia · IMOS national data portal</p>
+        <p class="go"><a href="https://thredds.aodn.org.au/thredds/catalog/IMOS/DWM/SOTS/catalog.html">Open the THREDDS catalogue →</a> <span class="host">thredds.aodn.org.au</span></p>
+        <p class="hold">Southern Ocean Time Series (SOTS): about 1,750 files (33 GB) from 1997 to 2026, one file per instrument and deployment, with and without quality control. Updated continuously and far more complete than the SOTS files at the global centres.</p>
       </div>
     </div>
-    <p class="note">FTP addresses open in an FTP client, not in a web browser. To find which sites exist and where they are, see the <a href="../sites/">Sites page</a> or <a href="https://www.ocean-ops.org/board/?t=oceansites">OceanOPS</a>.</p>
+    <p class="note">To find which sites exist and where they are, see the <a href="../sites/">Sites page</a> or <a href="https://www.ocean-ops.org/board/?t=oceansites">OceanOPS</a>.</p>
   </section>
 
   <section id="format">
