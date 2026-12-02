@@ -39,13 +39,16 @@ tr:last-child td{border-bottom:0}
 pre{background:#0b1e2b;color:#e8eef2;border-radius:10px;padding:14px 16px;overflow-x:auto;font-size:13.5px;line-height:1.5;margin:10px 0 0}
 code{font-size:13.5px}
 .note{font-size:14px;color:var(--muted);max-width:80ch;margin:12px 0 0}
+.where{color:var(--muted);font-size:14px;margin:0 0 12px}
+.go{margin:0;font-weight:600}.go .host{font-weight:400;font-size:13px;color:var(--muted);margin-left:6px}
+.hold{font-size:14.5px;margin:12px 0 0}
 footer{max-width:1080px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
 <header class="top"><div class="in">
   <a class="home" href="../" aria-label="OceanSITES home" style="display:flex;align-items:center;gap:8px"><span aria-hidden="true">←</span><img src="../assets/logo/oceansites-logo-horizontal-white.svg" alt="OceanSITES" style="height:34px;width:auto;display:block"></a>
-  <nav><a href="#amoc">AMOC transports</a><a href="#arrays">Arrays</a><a href="#estimates">Estimates</a><a href="#use">Use</a></nav>
+  <nav><a href="#amoc">AMOC transports</a><a href="#arrays">Arrays</a><a href="#estimates">Estimates</a><a href="#use">Use</a><a href="#software">Software</a></nav>
 </div></header>
 
 <main>
@@ -115,6 +118,27 @@ move  = read.move()     # 16°N</code></pre>
       <p class="note">The earlier <a href="https://www.ocean-ops.org/oceansites/tma/index.html">AtlantOS transport mooring array pages</a> remain available, including the 11°S array.</p>
     </div>
   </section>
+
+  <section id="software">
+    <h2>Software</h2>
+    <p class="sub">Open-source tools for processing mooring data and producing OceanSITES files.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>oceanarray</h3>
+        <p class="where">Universität Hamburg · Python · MIT licence</p>
+        <p class="go"><a href="https://ocean-uhh.github.io/oceanarray/">Documentation →</a> <span class="host">github.com/ocean-uhh/oceanarray</span></p>
+        <p class="hold">Processes moored instrument records from raw files to quality-controlled CF-NetCDF, with an HTML report at each step: trimming and clock corrections, QC flags, stacking and gridding per mooring, joining deployments, and export as OceanSITES 1.4 files. Install with <code>pip install oceanarray</code>.</p>
+      </div>
+      <div class="card">
+        <h3>python-aodndata</h3>
+        <p class="where">AODN / IMOS, Australia · Python · GPLv3</p>
+        <p class="go"><a href="https://github.com/aodn/python-aodndata">GitHub →</a> <span class="host">github.com/aodn/python-aodndata</span></p>
+        <p class="hold">The facility pipelines behind the Australian data portal, including moorings: handlers that check files with the IOOS compliance checker, decide where they are published, and build products. Built on <a href="https://github.com/aodn/python-aodncore">aodncore</a>.</p>
+      </div>
+    </div>
+    <p class="note">AMOCatlas, which loads the transport time series above, is described under <a href="#use">Load them in Python</a>. Know of other tools for OceanSITES data? Write to <a href="mailto:projectoffice@oceansites.org">projectoffice@oceansites.org</a>.</p>
+  </section>
+
 </main>
 
 <footer>Product list from <a href="https://github.com/AMOCcommunity/amocatlas">AMOCatlas</a> (MIT licence), December 2026. Each dataset keeps its own licence and citation.</footer>
