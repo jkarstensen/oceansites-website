@@ -74,3 +74,7 @@ The Google Scholar indicators are a snapshot in `publications/data/scholar.json`
 OpenAlex works without a key here (page-based paging). If it ever starts asking for one, get a free key at openalex.org and store it as the repository secret `OPENALEX_API_KEY` (Settings → Secrets and variables → Actions).
 
 Run locally: `python scripts/fetch_openalex.py publications/data`
+
+## Logo
+
+`assets/logo/` holds the refreshed OceanSITES logo (SVG, PNG, JPG, favicon). The homepage and all subpages use it; downloads are offered on the Documents page.
