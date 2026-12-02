@@ -1,0 +1,186 @@
+[
+ {
+  "id": "arctic_ocean",
+  "name": "Arctic Ocean",
+  "basin": "Polar",
+  "zone": "Polar",
+  "lat_min": 65,
+  "lat_max": 90,
+  "lon_ranges": [
+   [
+    -180,
+    180
+   ]
+  ]
+ },
+ {
+  "id": "southern_ocean",
+  "name": "Southern Ocean",
+  "basin": "Polar",
+  "zone": "Polar",
+  "lat_min": -90,
+  "lat_max": -40,
+  "lon_ranges": [
+   [
+    -180,
+    180
+   ]
+  ]
+ },
+ {
+  "id": "subpolar_north_atlantic",
+  "name": "Subpolar North Atlantic",
+  "basin": "Atlantic",
+  "zone": "Subpolar",
+  "lat_min": 40,
+  "lat_max": 65,
+  "lon_ranges": [
+   [
+    -80,
+    20
+   ]
+  ]
+ },
+ {
+  "id": "north_atlantic",
+  "name": "North Atlantic",
+  "basin": "Atlantic",
+  "zone": "Subtropical",
+  "lat_min": 15,
+  "lat_max": 40,
+  "lon_ranges": [
+   [
+    -98,
+    20
+   ]
+  ]
+ },
+ {
+  "id": "tropical_atlantic",
+  "name": "Tropical Atlantic",
+  "basin": "Atlantic",
+  "zone": "Tropical",
+  "lat_min": -15,
+  "lat_max": 15,
+  "lon_ranges": [
+   [
+    -84,
+    20
+   ]
+  ]
+ },
+ {
+  "id": "south_atlantic",
+  "name": "South Atlantic",
+  "basin": "Atlantic",
+  "zone": "Subtropical",
+  "lat_min": -40,
+  "lat_max": -15,
+  "lon_ranges": [
+   [
+    -70,
+    20
+   ]
+  ]
+ },
+ {
+  "id": "north_tropical_indian",
+  "name": "North & Tropical Indian",
+  "basin": "Indian",
+  "zone": "Tropical",
+  "lat_min": -15,
+  "lat_max": 25,
+  "lon_ranges": [
+   [
+    20,
+    120
+   ]
+  ]
+ },
+ {
+  "id": "south_indian",
+  "name": "South Indian Ocean",
+  "basin": "Indian",
+  "zone": "Subtropical",
+  "lat_min": -40,
+  "lat_max": -15,
+  "lon_ranges": [
+   [
+    20,
+    146
+   ]
+  ]
+ },
+ {
+  "id": "subpolar_north_pacific",
+  "name": "Subpolar North Pacific",
+  "basin": "Pacific",
+  "zone": "Subpolar",
+  "lat_min": 40,
+  "lat_max": 65,
+  "lon_ranges": [
+   [
+    120,
+    180
+   ],
+   [
+    -180,
+    -120
+   ]
+  ]
+ },
+ {
+  "id": "north_pacific",
+  "name": "North Pacific",
+  "basin": "Pacific",
+  "zone": "Subtropical",
+  "lat_min": 15,
+  "lat_max": 40,
+  "lon_ranges": [
+   [
+    120,
+    180
+   ],
+   [
+    -180,
+    -98
+   ]
+  ]
+ },
+ {
+  "id": "tropical_pacific",
+  "name": "Tropical Pacific",
+  "basin": "Pacific",
+  "zone": "Tropical",
+  "lat_min": -15,
+  "lat_max": 15,
+  "lon_ranges": [
+   [
+    120,
+    180
+   ],
+   [
+    -180,
+    -84
+   ]
+  ]
+ },
+ {
+  "id": "south_pacific",
+  "name": "South Pacific",
+  "basin": "Pacific",
+  "zone": "Subtropical",
+  "lat_min": -40,
+  "lat_max": -15,
+  "lon_ranges": [
+   [
+    146,
+    180
+   ],
+   [
+    -180,
+    -70
+   ]
+  ]
+ }
+]

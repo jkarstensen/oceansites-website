@@ -1,0 +1,176 @@
+"""OceanSITES metrics from an OceanOPS API snapshot made by fetch_oceanops.py.
+
+Usage: python scripts/metrics.py raw.json metrics/data
+
+Definitions
+- platform = one OceanOPS platform record (usually one mooring deployment)
+- site     = OceanOPS site (sitePtfs.siteId); name = the site label most often
+             attached to its platforms in the OceanSITES locations layer
+- active in year Y: deployment year <= Y <= end year. End = endingDate, else
+  retrieval date, else (status OPERATIONAL / INACTIVE / REGISTERED) the snapshot year
+- instrument = one sensor on one platform: sensor model + serial number
+  (sensor model + depth when the serial is missing)
+- ship = ICES ship code of the deployment / retrieval ship record, else the
+  first 4 characters of a valid EXPOCODE cruise name (CCSSYYYYMMDD)
+"""
+import json, re, collections, sys
+import pandas as pd
+
+RAW = sys.argv[1] if len(sys.argv) > 1 else 'raw.json'
+OUT = sys.argv[2] if len(sys.argv) > 2 else 'metrics/data'
+d = json.load(open(RAW))
+SNAP_YEAR = int(d['retrieved'][:4])
+CURRENT = {'OPERATIONAL', 'INACTIVE', 'REGISTERED'}
+EXPO = re.compile(r'^([0-9]{2}[0-9A-Z]{2})(\d{4})(\d{2})(\d{2})$')
+
+def year(s):
+    if not s: return None
+    y = int(s[:4]); return y if y >= 1950 else None
+
+ship_names = {}
+for p in d['platforms']:
+    for k in ('ptfDepl', 'retrieval'):
+        s = ((p.get(k) or {}).get('ship') or {})
+        if s.get('ref') and s.get('name'): ship_names[s['ref']] = s['name'].strip()
+
+def ship_of(ev):
+    ev = ev or {}
+    s = ev.get('ship') or {}
+    if s.get('ref'): return s['ref'], 'ship record'
+    m = EXPO.match((ev.get('cruiseName') or '').strip())
+    if m and 1950 <= int(m.group(2)) <= SNAP_YEAR + 1: return m.group(1), 'EXPOCODE'
+    return None, None
+
+# site names
+loc = {l['ptf_id']: l for l in d['oceansites_locations']}
+ogc = {s['id']: s.get('name_short') for s in d['sites_ogc']}
+tok = collections.defaultdict(collections.Counter)
+for p in d['platforms']:
+    l = loc.get(p['id'])
+    if not l or not l.get('site_name'): continue
+    for x in p.get('sitePtfs') or []:
+        for t in l['site_name'].split(';'):
+            tok[x['siteId']][t.strip()] += 1
+def site_name(i):
+    if tok[i]: return tok[i].most_common(1)[0][0]
+    return ogc.get(i) or f'Site {i}'
+
+P, I, E = [], [], []
+for p in d['platforms']:
+    de, rt = p.get('ptfDepl') or {}, p.get('retrieval') or {}
+    st = (p.get('ptfStatus') or {}).get('name')
+    y0 = year(de.get('deplDate'))
+    y1 = year(p.get('endingDate')) or year(rt.get('startDate')) or (SNAP_YEAR if st in CURRENT else y0)
+    prog = p.get('program') or {}
+    sites = [x['siteId'] for x in p.get('sitePtfs') or []] or [None]
+    for sid in sites:
+        P.append(dict(id=p['id'], site_id=sid, status=st, y0=y0, y1=y1, lat=de.get('lat'), lon=de.get('lon'),
+                      country=(prog.get('country') or {}).get('name') or 'unknown', programme=prog.get('nameShort') or 'unknown',
+                      ptype=((p.get('ptfModel') or {}).get('ptfType') or {}).get('name') or 'unknown'))
+    for kind, ev, yy in (('deployment', de, y0), ('recovery', rt, year(rt.get('startDate')))):
+        code, how = ship_of(ev)
+        for sid in sites:
+            E.append(dict(id=p['id'], site_id=sid, kind=kind, ship_code=code, how=how, year=yy))
+    seen = set()
+    for v in p.get('ptfVariables') or []:
+        sm = (v.get('sensorModel') or {}).get('name') or 'unknown model'
+        ser = (v.get('serialNo') or '').strip()
+        key = (sm, ser) if ser else (sm, f"@{v.get('height')}")
+        for sid in sites:
+            I.append(dict(id=p['id'], site_id=sid, sensor_model=sm, inst_key=f'{key[0]}|{key[1]}', serial=ser or None,
+                          variable=(v.get('variable') or {}).get('name') or 'unknown', height=v.get('height')))
+
+P, E, I = pd.DataFrame(P), pd.DataFrame(E), pd.DataFrame(I)
+P_unique = P.drop_duplicates('id')
+P = P[P.site_id.notna()].copy(); P['site_id'] = P.site_id.astype(int)
+E = E[E.site_id.notna()].copy(); E['site_id'] = E.site_id.astype(int)
+I = I[I.site_id.notna()].copy(); I['site_id'] = I.site_id.astype(int)
+names = {i: site_name(i) for i in P.site_id.unique()}
+
+# ---------- network per year ----------
+years = range(1980, SNAP_YEAR + 1)
+Pv = P[P.y0.notna()]
+Pu = P_unique[P_unique.y0.notna()]
+Ev = E[E.ship_code.notna() & E.year.notna()]
+rows, seen_sites, seen_c = [], set(), set()
+for y in years:
+    a = Pv[(Pv.y0 <= y) & (Pv.y1 >= y)]; au = Pu[(Pu.y0 <= y) & (Pu.y1 >= y)]
+    seen_sites |= set(a.site_id); seen_c |= set(au.country) - {'unknown'}
+    rows.append(dict(year=y, active_platforms=len(au), active_sites=a.site_id.nunique(),
+                     active_countries=au.country[au.country != 'unknown'].nunique(),
+                     new_deployments=int((Pu.y0 == y).sum()),
+                     ships_used=Ev[Ev.year == y].ship_code.nunique(),
+                     cumulative_sites=len(seen_sites), cumulative_countries=len(seen_c)))
+net = pd.DataFrame(rows)
+
+# ---------- countries ----------
+cty = (Pu[Pu.country != 'unknown'].groupby('country')
+       .agg(first_year=('y0', 'min'), last_year=('y1', 'max'), platforms=('id', 'nunique'),
+            current_platforms=('status', lambda s: int(s.isin(CURRENT).sum()))).reset_index())
+cty['sites'] = cty.country.map(P.groupby('country').site_id.nunique())
+cty = cty.sort_values('platforms', ascending=False)
+for c in ('first_year', 'last_year'): cty[c] = cty[c].astype('Int64')
+
+# ---------- sites ----------
+def join(s, n=6):
+    c = collections.Counter(s); return '; '.join(k for k, _ in c.most_common(n))
+srows = []
+for sid, g in P.groupby('site_id'):
+    ii = I[I.site_id == sid]; ee = E[(E.site_id == sid)]
+    srows.append(dict(site_id=sid, site=names[sid], lat=round(g.lat.median(), 3) if g.lat.notna().any() else None,
+        lon=round(g.lon.median(), 3) if g.lon.notna().any() else None,
+        countries=join(g.country), programmes=join(g.programme), platform_types=join(g.ptype, 3),
+        first_year=g.y0.min(), last_year=g.y1.max(),
+        platforms=g.id.nunique(), current_platforms=int(g.drop_duplicates('id').status.isin(CURRENT).sum()),
+        operational=int((g.drop_duplicates('id').status == 'OPERATIONAL').sum()),
+        instruments=ii.groupby('id').inst_key.nunique().sum() if len(ii) else 0,
+        distinct_serial_instruments=ii[ii.serial.notna()].inst_key.nunique(),
+        sensor_models=ii.sensor_model.nunique(), variables=ii.variable.nunique(),
+        ships=ee.ship_code.dropna().nunique(),
+        ship_events=int(ee.ship_code.notna().sum()), ship_events_unknown=int(ee[ee.year.notna() | (ee.kind == 'deployment')].ship_code.isna().sum())))
+sites = pd.DataFrame(srows)
+for c in ('first_year', 'last_year'): sites[c] = sites[c].astype('Int64')
+sites = sites.sort_values('platforms', ascending=False)
+
+# ---------- per site per year ----------
+sy = []
+for sid, g in Pv.groupby('site_id'):
+    for y in range(int(g.y0.min()), int(g.y1.max()) + 1):
+        a = g[(g.y0 <= y) & (g.y1 >= y)]
+        if len(a): sy.append(dict(site_id=sid, year=y, active_platforms=a.id.nunique(), new_deployments=int((g.y0 == y).sum())))
+site_year = pd.DataFrame(sy)
+
+# ---------- ships per site ----------
+ev = E[E.ship_code.notna()]
+ships = (ev.groupby(['site_id', 'ship_code'])
+         .agg(deployments=('kind', lambda s: int((s == 'deployment').sum())), recoveries=('kind', lambda s: int((s == 'recovery').sum())),
+              first_year=('year', 'min'), last_year=('year', 'max'),
+              identified_by=('how', lambda s: ' + '.join(sorted(set(s))))).reset_index())
+ships['ship_name'] = ships.ship_code.map(ship_names).fillna('(name not in OceanOPS)')
+ships['site'] = ships.site_id.map(names)
+for c in ('first_year', 'last_year'): ships[c] = ships[c].astype('Int64')
+ships = ships[['site_id', 'site', 'ship_code', 'ship_name', 'deployments', 'recoveries', 'first_year', 'last_year', 'identified_by']]
+
+# ---------- variables x sensor models per site ----------
+vs = (I.groupby(['site_id', 'variable', 'sensor_model'])
+      .agg(instruments=('inst_key', lambda s: int(len(set(zip(I.loc[s.index, 'id'], s))))), platforms=('id', 'nunique'),
+           min_height_m=('height', 'min'), max_height_m=('height', 'max')).reset_index())
+vs['site'] = vs.site_id.map(names)
+vs = vs[['site_id', 'site', 'variable', 'sensor_model', 'instruments', 'platforms', 'min_height_m', 'max_height_m']]
+
+meta = dict(retrieved=d['retrieved'], platforms=len(P_unique), sites=len(sites), countries=int(cty.shape[0]),
+            ptf_with_instruments=int(I.id.nunique()), instrument_rows=len(I),
+            deployments_with_ship=int(E[(E.kind == 'deployment')].ship_code.notna().sum()),
+            deployments=int((E.kind == 'deployment').sum()),
+            expocode_valid=int(E[E.how == 'EXPOCODE'].shape[0]), ship_record=int(E[E.how == 'ship record'].shape[0]))
+import os, math
+os.makedirs(OUT, exist_ok=True)
+def records(df):
+    rows = json.loads(df.to_json(orient='records'))
+    return rows
+for name, df in [('network_yearly', net), ('countries', cty), ('sites', sites), ('site_yearly', site_year), ('site_ships', ships), ('site_variables_sensors', vs)]:
+    with open(os.path.join(OUT, f'{name}.json'), 'w') as f:
+        json.dump(records(df), f, separators=(',', ':'))
+with open(os.path.join(OUT, 'meta.json'), 'w') as f:
+    json.dump(meta, f, indent=1)
+print(json.dumps(meta, indent=1))

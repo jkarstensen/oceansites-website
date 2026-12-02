@@ -1,0 +1,46 @@
+name: Update OceanSITES metrics
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # every day at 03:17 UTC
+  workflow_dispatch:        # allows a manual run from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-metrics
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pandas
+        run: pip install pandas
+
+      - name: Download OceanSITES metadata from OceanOPS
+        run: python scripts/fetch_oceanops.py raw.json
+
+      - name: Compute metrics
+        run: python scripts/metrics.py raw.json metrics/data
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "oceansites-metrics-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add metrics/data/*.json
+          # meta.json always carries a new timestamp; only commit when the metrics themselves changed
+          if git diff --cached --quiet -- metrics/data ':!metrics/data/meta.json'; then
+            echo "No change in the metrics."
+          else
+            git commit -m "Update OceanSITES metrics from OceanOPS ($(date -u +%Y-%m-%d))"
+            git push
+          fi

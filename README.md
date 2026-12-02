@@ -1,0 +1,51 @@
+# OceanSITES website
+
+Static website for **www.oceansites.org**: the network homepage and a metrics dashboard built from OceanOPS metadata. No server and no build step: GitHub Pages serves the files as they are.
+
+```
+index.html                     homepage
+metrics/index.html             network and site metrics (dashboard)
+metrics/metrics.js             dashboard code (d3)
+metrics/data/*.json            metrics snapshot, refreshed daily
+metrics/data/regions.json      ocean regions used on the map (edit here)
+metrics/land.js                land outline (Natural Earth, public domain)
+metrics/vendor/d3.min.js       d3 v7.9.0 (ISC licence)
+scripts/fetch_oceanops.py      downloads OceanSITES metadata from the OceanOPS API
+scripts/metrics.py             turns that download into metrics/data/*.json
+.github/workflows/update-metrics.yml   daily refresh (03:17 UTC)
+```
+
+## 1. Switch on GitHub Pages
+
+1. Repository **Settings → Pages**.
+2. *Source*: **Deploy from a branch**; *Branch*: `main`, folder `/ (root)`; **Save**.
+3. After a minute the site is at `https://jkarstensen.github.io/oceansites-website/`.
+
+## 2. Allow the daily update to write
+
+**Settings → Actions → General → Workflow permissions**: choose **Read and write permissions** and save.
+To run it once by hand: **Actions → Update OceanSITES metrics → Run workflow**. It only commits when the metrics have changed.
+
+## 3. Use the domain oceansites.org (later)
+
+1. In **Settings → Pages → Custom domain** enter `www.oceansites.org` and save (this adds a `CNAME` file).
+2. At the DNS provider of oceansites.org:
+   - `www` — **CNAME** → `jkarstensen.github.io`
+   - `@` (root) — four **A** records → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+3. Once the check passes, tick **Enforce HTTPS**.
+
+Check GitHub’s current instructions (“Managing a custom domain for your GitHub Pages site”) before changing DNS, in case the addresses change.
+
+## Running the update locally
+
+```
+pip install pandas
+python scripts/fetch_oceanops.py raw.json
+python scripts/metrics.py raw.json metrics/data
+```
+
+To preview the site locally: `python -m http.server` in the repository folder, then open http://localhost:8000/.
+
+## Data and credit
+
+Platform metadata: [OceanOPS](https://www.ocean-ops.org) (WMO-IOC), used under its terms of use with acknowledgement. Land outline: [Natural Earth](https://www.naturalearthdata.com) 1:110m, public domain, via world-atlas. Definitions and known gaps of every metric are listed at the bottom of the metrics page.
