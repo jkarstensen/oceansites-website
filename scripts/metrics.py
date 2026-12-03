@@ -158,6 +158,33 @@ vs = (I.groupby(['site_id', 'variable', 'sensor_model'])
 vs['site'] = vs.site_id.map(names)
 vs = vs[['site_id', 'site', 'variable', 'sensor_model', 'instruments', 'platforms', 'min_height_m', 'max_height_m']]
 
+
+# ---------- deep instruments (below 2000 m) ----------
+# height in OceanOPS is negative below the sea surface; one instrument = one sensor on one platform
+ATMOS = {'Air temperature', 'Air pressure', 'Relative humidity', 'Wind speed', 'Wind direction'}
+Iu = I.drop_duplicates(['id', 'inst_key', 'variable'])
+Iu = Iu[Iu.height.notna()]
+dp = Iu[(Iu.height <= -2000) & ~Iu.variable.isin(ATMOS)]
+inst = dp.groupby(['id', 'inst_key']).agg(height=('height', 'min'), serial=('serial', 'first'),
+                                          variables=('variable', lambda s: sorted(set(s)))).reset_index()
+inst = inst.merge(P_unique[['id', 'status', 'y0']], on='id', how='left')
+bins = [(2000, 3000), (3000, 4000), (4000, 5000), (5000, 7000)]
+deep = dict(
+    retrieved=d['retrieved'],
+    instruments_with_depth=int(Iu.drop_duplicates(['id', 'inst_key']).shape[0]),
+    instruments_total=int(I.drop_duplicates(['id', 'inst_key']).shape[0]),
+    deep_instruments=int(len(inst)),
+    deep_physical_sensors=int(inst[inst.serial.notna()].inst_key.nunique()),
+    deep_platforms=int(inst.id.nunique()),
+    deep_sites=int(I[I.id.isin(inst.id)].site_id.nunique()),
+    deep_current=int(inst.status.isin(CURRENT).sum()),
+    deep_operational=int((inst.status == 'OPERATIONAL').sum()),
+    by_depth=[dict(from_m=a, to_m=b, instruments=int(((-inst.height >= a) & (-inst.height < b)).sum())) for a, b in bins],
+    by_variable=[dict(variable=k, instruments=int(v)) for k, v in
+                 collections.Counter(x for vs_ in inst.variables for x in vs_).most_common()],
+    by_deployment_year=[dict(year=int(y), instruments=int(n)) for y, n in inst.y0.dropna().astype(int).value_counts().sort_index().items()],
+)
+
 meta = dict(retrieved=d['retrieved'], platforms=len(P_unique), sites=len(sites), countries=int(cty.shape[0]),
             ptf_with_instruments=int(I.id.nunique()), instrument_rows=len(I),
             deployments_with_ship=int(E[(E.kind == 'deployment')].ship_code.notna().sum()),
@@ -171,6 +198,8 @@ def records(df):
 for name, df in [('network_yearly', net), ('countries', cty), ('sites', sites), ('site_yearly', site_year), ('site_ships', ships), ('site_variables_sensors', vs)]:
     with open(os.path.join(OUT, f'{name}.json'), 'w') as f:
         json.dump(records(df), f, separators=(',', ':'))
+with open(os.path.join(OUT, 'deep.json'), 'w') as f:
+    json.dump(deep, f, indent=1)
 with open(os.path.join(OUT, 'meta.json'), 'w') as f:
     json.dump(meta, f, indent=1)
 print(json.dumps(meta, indent=1))

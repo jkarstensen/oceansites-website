@@ -107,5 +107,12 @@
     drawGOW();
   }).catch(() => {});
   drawTMA();
+  d3.json("../sites/data/deep.json").then((d) => {
+    const set = (id, v) => { const e = document.getElementById(id); if (e) e.textContent = v; };
+    set("d-inst", fmt(d.deep_instruments)); if (d.by_deployment_year.length) set("d-inst-l", `instrument deployments below 2000 m since ${d.by_deployment_year[0].year}`); set("d-sites", fmt(d.deep_sites)); set("d-cur", fmt(d.deep_current));
+    const pct = Math.round(100 * d.instruments_with_depth / d.instruments_total);
+    const deep = d.by_depth.map((b) => `${fmt(b.instruments)} at ${b.from_m / 1000}–${Math.min(b.to_m, 6000) / 1000} km`).join(", ");
+    set("d-note", `One instrument is one sensor on one mooring deployment, so an instrument redeployed each year counts each time; ${fmt(d.deep_physical_sensors)} distinct serial numbers. By depth: ${deep}. “Current” means OceanOPS status operational, inactive or registered. Only ${pct}% of the instruments in OceanOPS have a depth recorded, so the true numbers are higher. Source: OceanOPS, updated daily (last ${d.retrieved.slice(0, 10)}).`);
+  }).catch(() => {});
   let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { drawGOW(); drawTMA(); }, 200); });
 })();

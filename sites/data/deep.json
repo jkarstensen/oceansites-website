@@ -1,0 +1,205 @@
+{
+ "retrieved": "2026-11-23T10:51:47.349Z",
+ "instruments_with_depth": 21705,
+ "instruments_total": 44696,
+ "deep_instruments": 1199,
+ "deep_physical_sensors": 835,
+ "deep_platforms": 371,
+ "deep_sites": 111,
+ "deep_current": 242,
+ "deep_operational": 30,
+ "by_depth": [
+  {
+   "from_m": 2000,
+   "to_m": 3000,
+   "instruments": 605
+  },
+  {
+   "from_m": 3000,
+   "to_m": 4000,
+   "instruments": 333
+  },
+  {
+   "from_m": 4000,
+   "to_m": 5000,
+   "instruments": 222
+  },
+  {
+   "from_m": 5000,
+   "to_m": 7000,
+   "instruments": 39
+  }
+ ],
+ "by_variable": [
+  {
+   "variable": "Ocean temperature",
+   "instruments": 671
+  },
+  {
+   "variable": "Ocean salinity",
+   "instruments": 589
+  },
+  {
+   "variable": "Ocean Current - Speed",
+   "instruments": 429
+  },
+  {
+   "variable": "Pressure",
+   "instruments": 201
+  },
+  {
+   "variable": "Ocean suspended sediments concentration",
+   "instruments": 85
+  },
+  {
+   "variable": "Oxygen, dissolved",
+   "instruments": 39
+  },
+  {
+   "variable": "Speed Of Sound In Sea Water",
+   "instruments": 12
+  },
+  {
+   "variable": "Plankton",
+   "instruments": 4
+  },
+  {
+   "variable": "Diffuse attenuation coefficient (DAC), turbidity",
+   "instruments": 2
+  },
+  {
+   "variable": "Fluorescence (DOM)",
+   "instruments": 2
+  },
+  {
+   "variable": "Ambient noise/sound",
+   "instruments": 1
+  },
+  {
+   "variable": "Plastic degradation",
+   "instruments": 1
+  }
+ ],
+ "by_deployment_year": [
+  {
+   "year": 1996,
+   "instruments": 1
+  },
+  {
+   "year": 1997,
+   "instruments": 16
+  },
+  {
+   "year": 1998,
+   "instruments": 8
+  },
+  {
+   "year": 1999,
+   "instruments": 14
+  },
+  {
+   "year": 2000,
+   "instruments": 15
+  },
+  {
+   "year": 2001,
+   "instruments": 11
+  },
+  {
+   "year": 2002,
+   "instruments": 8
+  },
+  {
+   "year": 2003,
+   "instruments": 14
+  },
+  {
+   "year": 2004,
+   "instruments": 7
+  },
+  {
+   "year": 2005,
+   "instruments": 6
+  },
+  {
+   "year": 2006,
+   "instruments": 14
+  },
+  {
+   "year": 2007,
+   "instruments": 12
+  },
+  {
+   "year": 2008,
+   "instruments": 20
+  },
+  {
+   "year": 2009,
+   "instruments": 31
+  },
+  {
+   "year": 2010,
+   "instruments": 33
+  },
+  {
+   "year": 2011,
+   "instruments": 37
+  },
+  {
+   "year": 2012,
+   "instruments": 73
+  },
+  {
+   "year": 2013,
+   "instruments": 23
+  },
+  {
+   "year": 2014,
+   "instruments": 73
+  },
+  {
+   "year": 2015,
+   "instruments": 65
+  },
+  {
+   "year": 2016,
+   "instruments": 114
+  },
+  {
+   "year": 2017,
+   "instruments": 34
+  },
+  {
+   "year": 2018,
+   "instruments": 253
+  },
+  {
+   "year": 2019,
+   "instruments": 113
+  },
+  {
+   "year": 2020,
+   "instruments": 41
+  },
+  {
+   "year": 2021,
+   "instruments": 77
+  },
+  {
+   "year": 2022,
+   "instruments": 32
+  },
+  {
+   "year": 2023,
+   "instruments": 20
+  },
+  {
+   "year": 2024,
+   "instruments": 23
+  },
+  {
+   "year": 2025,
+   "instruments": 9
+  }
+ ]
+}
