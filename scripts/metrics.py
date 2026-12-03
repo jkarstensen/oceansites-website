@@ -184,6 +184,24 @@ deep = dict(
                  collections.Counter(x for vs_ in inst.variables for x in vs_).most_common()],
     by_deployment_year=[dict(year=int(y), instruments=int(n)) for y, n in inst.y0.dropna().astype(int).value_counts().sort_index().items()],
 )
+def band(h):
+    h = -h
+    return '2-3 km' if h < 3000 else '3-4 km' if h < 4000 else '4-5 km' if h < 5000 else '>5 km'
+inst['band'] = inst.height.map(band)
+yb = inst[inst.y0.notna()].groupby([inst.y0.dropna().astype(int), 'band']).size()
+deep['by_year_band'] = [dict(year=int(y), band=b, instruments=int(n)) for (y, b), n in yb.items()]
+ds = I[['id', 'site_id']].drop_duplicates().merge(inst, on='id')
+loc_ = P.drop_duplicates('site_id').set_index('site_id')
+srows_ = []
+for sid, g in ds.groupby('site_id'):
+    ll = sites.set_index('site_id').loc[sid] if sid in set(sites.site_id) else None
+    srows_.append(dict(site_id=int(sid), site=names.get(sid, f'Site {sid}'),
+                       lat=None if ll is None or pd.isna(ll.lat) else float(ll.lat), lon=None if ll is None or pd.isna(ll.lon) else float(ll.lon),
+                       countries=None if ll is None else ll.countries,
+                       instruments=int(len(g)), deepest_m=int(-g.height.min()), current=int(g.status.isin(CURRENT).sum()),
+                       first_year=None if g.y0.dropna().empty else int(g.y0.min()), last_year=None if g.y0.dropna().empty else int(g.y0.max()),
+                       variables=sorted(set(x for v in g.variables for x in v))))
+deep['by_site'] = sorted(srows_, key=lambda r: -r['instruments'])
 
 meta = dict(retrieved=d['retrieved'], platforms=len(P_unique), sites=len(sites), countries=int(cty.shape[0]),
             ptf_with_instruments=int(I.id.nunique()), instrument_rows=len(I),

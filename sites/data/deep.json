@@ -201,5 +201,2326 @@
    "year": 2025,
    "instruments": 9
   }
+ ],
+ "by_year_band": [
+  {
+   "year": 1996,
+   "band": "2-3 km",
+   "instruments": 1
+  },
+  {
+   "year": 1997,
+   "band": "2-3 km",
+   "instruments": 9
+  },
+  {
+   "year": 1997,
+   "band": "3-4 km",
+   "instruments": 7
+  },
+  {
+   "year": 1998,
+   "band": "2-3 km",
+   "instruments": 6
+  },
+  {
+   "year": 1998,
+   "band": "3-4 km",
+   "instruments": 2
+  },
+  {
+   "year": 1999,
+   "band": "2-3 km",
+   "instruments": 6
+  },
+  {
+   "year": 1999,
+   "band": "3-4 km",
+   "instruments": 8
+  },
+  {
+   "year": 2000,
+   "band": "2-3 km",
+   "instruments": 10
+  },
+  {
+   "year": 2000,
+   "band": "3-4 km",
+   "instruments": 5
+  },
+  {
+   "year": 2001,
+   "band": "2-3 km",
+   "instruments": 7
+  },
+  {
+   "year": 2001,
+   "band": "3-4 km",
+   "instruments": 4
+  },
+  {
+   "year": 2002,
+   "band": "2-3 km",
+   "instruments": 6
+  },
+  {
+   "year": 2002,
+   "band": "3-4 km",
+   "instruments": 2
+  },
+  {
+   "year": 2003,
+   "band": "2-3 km",
+   "instruments": 12
+  },
+  {
+   "year": 2003,
+   "band": "3-4 km",
+   "instruments": 2
+  },
+  {
+   "year": 2004,
+   "band": "2-3 km",
+   "instruments": 6
+  },
+  {
+   "year": 2004,
+   "band": "3-4 km",
+   "instruments": 1
+  },
+  {
+   "year": 2005,
+   "band": "2-3 km",
+   "instruments": 5
+  },
+  {
+   "year": 2005,
+   "band": "3-4 km",
+   "instruments": 1
+  },
+  {
+   "year": 2006,
+   "band": "2-3 km",
+   "instruments": 9
+  },
+  {
+   "year": 2006,
+   "band": "3-4 km",
+   "instruments": 5
+  },
+  {
+   "year": 2007,
+   "band": "2-3 km",
+   "instruments": 10
+  },
+  {
+   "year": 2007,
+   "band": "3-4 km",
+   "instruments": 2
+  },
+  {
+   "year": 2008,
+   "band": "2-3 km",
+   "instruments": 12
+  },
+  {
+   "year": 2008,
+   "band": "3-4 km",
+   "instruments": 6
+  },
+  {
+   "year": 2008,
+   "band": "4-5 km",
+   "instruments": 2
+  },
+  {
+   "year": 2009,
+   "band": "2-3 km",
+   "instruments": 21
+  },
+  {
+   "year": 2009,
+   "band": "3-4 km",
+   "instruments": 8
+  },
+  {
+   "year": 2009,
+   "band": "4-5 km",
+   "instruments": 2
+  },
+  {
+   "year": 2010,
+   "band": "2-3 km",
+   "instruments": 19
+  },
+  {
+   "year": 2010,
+   "band": "3-4 km",
+   "instruments": 10
+  },
+  {
+   "year": 2010,
+   "band": "4-5 km",
+   "instruments": 3
+  },
+  {
+   "year": 2010,
+   "band": ">5 km",
+   "instruments": 1
+  },
+  {
+   "year": 2011,
+   "band": "2-3 km",
+   "instruments": 9
+  },
+  {
+   "year": 2011,
+   "band": "3-4 km",
+   "instruments": 10
+  },
+  {
+   "year": 2011,
+   "band": "4-5 km",
+   "instruments": 18
+  },
+  {
+   "year": 2012,
+   "band": "2-3 km",
+   "instruments": 36
+  },
+  {
+   "year": 2012,
+   "band": "3-4 km",
+   "instruments": 17
+  },
+  {
+   "year": 2012,
+   "band": "4-5 km",
+   "instruments": 19
+  },
+  {
+   "year": 2012,
+   "band": ">5 km",
+   "instruments": 1
+  },
+  {
+   "year": 2013,
+   "band": "2-3 km",
+   "instruments": 6
+  },
+  {
+   "year": 2013,
+   "band": "3-4 km",
+   "instruments": 5
+  },
+  {
+   "year": 2013,
+   "band": "4-5 km",
+   "instruments": 12
+  },
+  {
+   "year": 2014,
+   "band": "2-3 km",
+   "instruments": 52
+  },
+  {
+   "year": 2014,
+   "band": "3-4 km",
+   "instruments": 18
+  },
+  {
+   "year": 2014,
+   "band": "4-5 km",
+   "instruments": 3
+  },
+  {
+   "year": 2015,
+   "band": "2-3 km",
+   "instruments": 34
+  },
+  {
+   "year": 2015,
+   "band": "3-4 km",
+   "instruments": 21
+  },
+  {
+   "year": 2015,
+   "band": "4-5 km",
+   "instruments": 10
+  },
+  {
+   "year": 2016,
+   "band": "2-3 km",
+   "instruments": 67
+  },
+  {
+   "year": 2016,
+   "band": "3-4 km",
+   "instruments": 30
+  },
+  {
+   "year": 2016,
+   "band": "4-5 km",
+   "instruments": 16
+  },
+  {
+   "year": 2016,
+   "band": ">5 km",
+   "instruments": 1
+  },
+  {
+   "year": 2017,
+   "band": "2-3 km",
+   "instruments": 11
+  },
+  {
+   "year": 2017,
+   "band": "3-4 km",
+   "instruments": 10
+  },
+  {
+   "year": 2017,
+   "band": "4-5 km",
+   "instruments": 8
+  },
+  {
+   "year": 2017,
+   "band": ">5 km",
+   "instruments": 5
+  },
+  {
+   "year": 2018,
+   "band": "2-3 km",
+   "instruments": 107
+  },
+  {
+   "year": 2018,
+   "band": "3-4 km",
+   "instruments": 71
+  },
+  {
+   "year": 2018,
+   "band": "4-5 km",
+   "instruments": 56
+  },
+  {
+   "year": 2018,
+   "band": ">5 km",
+   "instruments": 19
+  },
+  {
+   "year": 2019,
+   "band": "2-3 km",
+   "instruments": 52
+  },
+  {
+   "year": 2019,
+   "band": "3-4 km",
+   "instruments": 30
+  },
+  {
+   "year": 2019,
+   "band": "4-5 km",
+   "instruments": 25
+  },
+  {
+   "year": 2019,
+   "band": ">5 km",
+   "instruments": 6
+  },
+  {
+   "year": 2020,
+   "band": "2-3 km",
+   "instruments": 11
+  },
+  {
+   "year": 2020,
+   "band": "3-4 km",
+   "instruments": 16
+  },
+  {
+   "year": 2020,
+   "band": "4-5 km",
+   "instruments": 9
+  },
+  {
+   "year": 2020,
+   "band": ">5 km",
+   "instruments": 5
+  },
+  {
+   "year": 2021,
+   "band": "2-3 km",
+   "instruments": 28
+  },
+  {
+   "year": 2021,
+   "band": "3-4 km",
+   "instruments": 25
+  },
+  {
+   "year": 2021,
+   "band": "4-5 km",
+   "instruments": 24
+  },
+  {
+   "year": 2022,
+   "band": "2-3 km",
+   "instruments": 20
+  },
+  {
+   "year": 2022,
+   "band": "3-4 km",
+   "instruments": 9
+  },
+  {
+   "year": 2022,
+   "band": "4-5 km",
+   "instruments": 2
+  },
+  {
+   "year": 2022,
+   "band": ">5 km",
+   "instruments": 1
+  },
+  {
+   "year": 2023,
+   "band": "2-3 km",
+   "instruments": 8
+  },
+  {
+   "year": 2023,
+   "band": "3-4 km",
+   "instruments": 4
+  },
+  {
+   "year": 2023,
+   "band": "4-5 km",
+   "instruments": 8
+  },
+  {
+   "year": 2024,
+   "band": "2-3 km",
+   "instruments": 16
+  },
+  {
+   "year": 2024,
+   "band": "3-4 km",
+   "instruments": 4
+  },
+  {
+   "year": 2024,
+   "band": "4-5 km",
+   "instruments": 3
+  },
+  {
+   "year": 2025,
+   "band": "2-3 km",
+   "instruments": 7
+  },
+  {
+   "year": 2025,
+   "band": "4-5 km",
+   "instruments": 2
+  }
+ ],
+ "by_site": [
+  {
+   "site_id": 159,
+   "site": "IMOS-EAC",
+   "lat": -27.252,
+   "lon": 154.286,
+   "countries": "Australia",
+   "instruments": 121,
+   "deepest_m": 4717,
+   "current": 0,
+   "first_year": 2012,
+   "last_year": 2021,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 175,
+   "site": "SOTS",
+   "lat": -46.825,
+   "lon": 141.812,
+   "countries": "Australia",
+   "instruments": 70,
+   "deepest_m": 4550,
+   "current": 9,
+   "first_year": 1997,
+   "last_year": 2023,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean suspended sediments concentration",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 141,
+   "site": "18N_24W_CVOO",
+   "lat": 17.607,
+   "lon": -24.25,
+   "countries": "Germany",
+   "instruments": 62,
+   "deepest_m": 3579,
+   "current": 0,
+   "first_year": 2006,
+   "last_year": 2021,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean suspended sediments concentration",
+    "Ocean temperature",
+    "Plankton",
+    "Plastic degradation",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 75,
+   "site": "53N_51W_K9",
+   "lat": 53.138,
+   "lon": -50.868,
+   "countries": "Germany",
+   "instruments": 61,
+   "deepest_m": 2876,
+   "current": 12,
+   "first_year": 1997,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 311,
+   "site": "PAP",
+   "lat": 49.0,
+   "lon": -16.5,
+   "countries": "United Kingdom",
+   "instruments": 60,
+   "deepest_m": 4845,
+   "current": 6,
+   "first_year": 2010,
+   "last_year": 2021,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean suspended sediments concentration",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 73,
+   "site": "53N_50W_K10",
+   "lat": 53.382,
+   "lon": -50.255,
+   "countries": "Germany",
+   "instruments": 57,
+   "deepest_m": 3341,
+   "current": 8,
+   "first_year": 1997,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 541,
+   "site": "53N_51W_DSOW2",
+   "lat": 53.257,
+   "lon": -50.554,
+   "countries": "Germany",
+   "instruments": 32,
+   "deepest_m": 3131,
+   "current": 6,
+   "first_year": 2009,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1423,
+   "site": "11S_35W_K3",
+   "lat": -10.608,
+   "lon": -35.39,
+   "countries": "Germany",
+   "instruments": 31,
+   "deepest_m": 3402,
+   "current": 4,
+   "first_year": 2000,
+   "last_year": 2019,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 150,
+   "site": "EC1",
+   "lat": 37.34,
+   "lon": 131.41,
+   "countries": "Korea (Republic Of)",
+   "instruments": 30,
+   "deepest_m": 2325,
+   "current": 2,
+   "first_year": 1999,
+   "last_year": 2019,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved"
+   ]
+  },
+  {
+   "site_id": 1081,
+   "site": "ALBATROSS",
+   "lat": 42.8,
+   "lon": 6.0,
+   "countries": "France",
+   "instruments": 30,
+   "deepest_m": 2400,
+   "current": 6,
+   "first_year": 2019,
+   "last_year": 2025,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved"
+   ]
+  },
+  {
+   "site_id": 1413,
+   "site": "53N_50W_DSOW5",
+   "lat": 53.593,
+   "lon": -49.782,
+   "countries": "Germany",
+   "instruments": 29,
+   "deepest_m": 3585,
+   "current": 4,
+   "first_year": 1997,
+   "last_year": 2022,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 72,
+   "site": "57N_53W_K1",
+   "lat": 56.561,
+   "lon": -52.658,
+   "countries": "Germany",
+   "instruments": 25,
+   "deepest_m": 3476,
+   "current": 0,
+   "first_year": 1996,
+   "last_year": 2024,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1436,
+   "site": "59N_47W_DSOW4",
+   "lat": 59.216,
+   "lon": -47.082,
+   "countries": "Germany",
+   "instruments": 24,
+   "deepest_m": 2921,
+   "current": 4,
+   "first_year": 2014,
+   "last_year": 2024,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1424,
+   "site": "11S_35W_K4",
+   "lat": -10.941,
+   "lon": -34.992,
+   "countries": "Germany",
+   "instruments": 23,
+   "deepest_m": 4086,
+   "current": 4,
+   "first_year": 2000,
+   "last_year": 2019,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 77,
+   "site": "LINE-W",
+   "lat": 38.85,
+   "lon": -69.19,
+   "countries": "United States",
+   "instruments": 22,
+   "deepest_m": 4645,
+   "current": 22,
+   "first_year": 2012,
+   "last_year": 2019,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 206,
+   "site": "RAPID-WBH",
+   "lat": 26.481,
+   "lon": -76.626,
+   "countries": "United Kingdom",
+   "instruments": 22,
+   "deepest_m": 4690,
+   "current": 11,
+   "first_year": 2018,
+   "last_year": 2021,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 270,
+   "site": "RAPID-EB1",
+   "lat": 23.759,
+   "lon": -24.138,
+   "countries": "United Kingdom",
+   "instruments": 22,
+   "deepest_m": 5093,
+   "current": 12,
+   "first_year": 2018,
+   "last_year": 2020,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1412,
+   "site": "53N_51W_DSOW1",
+   "lat": 53.047,
+   "lon": -51.08,
+   "countries": "Germany",
+   "instruments": 22,
+   "deepest_m": 2689,
+   "current": 4,
+   "first_year": 2009,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1804,
+   "site": "GDWBC_M4",
+   "lat": 59.648,
+   "lon": -38.566,
+   "countries": "United Kingdom; United States",
+   "instruments": 22,
+   "deepest_m": 2945,
+   "current": 0,
+   "first_year": 2014,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 133,
+   "site": "60N_40W_CIS",
+   "lat": 59.682,
+   "lon": -39.72,
+   "countries": "Germany",
+   "instruments": 18,
+   "deepest_m": 3658,
+   "current": 0,
+   "first_year": 2002,
+   "last_year": 2016,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean suspended sediments concentration",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 203,
+   "site": "RAPID-WB4",
+   "lat": 26.478,
+   "lon": -75.726,
+   "countries": "United Kingdom",
+   "instruments": 17,
+   "deepest_m": 4600,
+   "current": 8,
+   "first_year": 2018,
+   "last_year": 2021,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved"
+   ]
+  },
+  {
+   "site_id": 313,
+   "site": "WHOTS",
+   "lat": 22.766,
+   "lon": -157.906,
+   "countries": "United States",
+   "instruments": 17,
+   "deepest_m": 4753,
+   "current": 2,
+   "first_year": 2012,
+   "last_year": 2024,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1803,
+   "site": "GDWBC_M3",
+   "lat": 59.815,
+   "lon": -40.278,
+   "countries": "United Kingdom; United States",
+   "instruments": 17,
+   "deepest_m": 2662,
+   "current": 0,
+   "first_year": 2014,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 199,
+   "site": "RAPID-MAR3L",
+   "lat": 23.862,
+   "lon": -41.094,
+   "countries": "United Kingdom",
+   "instruments": 16,
+   "deepest_m": 5215,
+   "current": 0,
+   "first_year": 2017,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 202,
+   "site": "RAPID-WB2",
+   "lat": 26.512,
+   "lon": -76.743,
+   "countries": "United Kingdom; United States",
+   "instruments": 16,
+   "deepest_m": 3888,
+   "current": 10,
+   "first_year": 2018,
+   "last_year": 2021,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 207,
+   "site": "RAPID-WB1L",
+   "lat": 26.504,
+   "lon": -76.746,
+   "countries": "United Kingdom; United States",
+   "instruments": 16,
+   "deepest_m": 3888,
+   "current": 10,
+   "first_year": 2018,
+   "last_year": 2021,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 209,
+   "site": "RAPID-WB3L",
+   "lat": 26.499,
+   "lon": -76.498,
+   "countries": "United Kingdom; United States",
+   "instruments": 16,
+   "deepest_m": 3888,
+   "current": 10,
+   "first_year": 2018,
+   "last_year": 2021,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1802,
+   "site": "GDWBC_M2",
+   "lat": 59.86,
+   "lon": -40.688,
+   "countries": "United Kingdom; United States",
+   "instruments": 16,
+   "deepest_m": 2449,
+   "current": 0,
+   "first_year": 2014,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 312,
+   "site": "Stratus",
+   "lat": -20.0,
+   "lon": -85.0,
+   "countries": "United States",
+   "instruments": 15,
+   "deepest_m": 4501,
+   "current": 3,
+   "first_year": 2012,
+   "last_year": 2025,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 964,
+   "site": "NDBP-AD07",
+   "lat": 14.96,
+   "lon": 68.98,
+   "countries": "India",
+   "instruments": 15,
+   "deepest_m": 4000,
+   "current": 3,
+   "first_year": 2018,
+   "last_year": 2023,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 1805,
+   "site": "GDWBC_M5",
+   "lat": 59.578,
+   "lon": -37.798,
+   "countries": "United Kingdom",
+   "instruments": 15,
+   "deepest_m": 3026,
+   "current": 0,
+   "first_year": 2014,
+   "last_year": 2016,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 78,
+   "site": "LION",
+   "lat": 42.1,
+   "lon": 4.7,
+   "countries": "France",
+   "instruments": 14,
+   "deepest_m": 2319,
+   "current": 4,
+   "first_year": 2019,
+   "last_year": 2024,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean suspended sediments concentration",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 94,
+   "site": "ALOHA",
+   "lat": 22.298,
+   "lon": -158.137,
+   "countries": "United States",
+   "instruments": 14,
+   "deepest_m": 4748,
+   "current": 14,
+   "first_year": 2011,
+   "last_year": 2011,
+   "variables": [
+    "Ambient noise/sound",
+    "Diffuse attenuation coefficient (DAC), turbidity",
+    "Fluorescence (DOM)",
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 197,
+   "site": "RAPID-MAR1L",
+   "lat": 24.198,
+   "lon": -49.73,
+   "countries": "United Kingdom",
+   "instruments": 14,
+   "deepest_m": 5221,
+   "current": 0,
+   "first_year": 2017,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 277,
+   "site": "RAPID-EB1",
+   "lat": 23.798,
+   "lon": -24.13,
+   "countries": "United Kingdom",
+   "instruments": 14,
+   "deepest_m": 5093,
+   "current": 4,
+   "first_year": 2018,
+   "last_year": 2020,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 74,
+   "site": "53N_51W_K8",
+   "lat": 52.956,
+   "lon": -51.309,
+   "countries": "Germany",
+   "instruments": 13,
+   "deepest_m": 2183,
+   "current": 2,
+   "first_year": 1997,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 194,
+   "site": "RAPID-MAR1",
+   "lat": 24.179,
+   "lon": -49.731,
+   "countries": "United Kingdom",
+   "instruments": 12,
+   "deepest_m": 5215,
+   "current": 0,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 195,
+   "site": "RAPID-MAR2",
+   "lat": 24.181,
+   "lon": -49.75,
+   "countries": "United Kingdom",
+   "instruments": 12,
+   "deepest_m": 5215,
+   "current": 0,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 297,
+   "site": "MOVE3",
+   "lat": 16.33,
+   "lon": -60.5,
+   "countries": "United States",
+   "instruments": 12,
+   "deepest_m": 4904,
+   "current": 0,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1435,
+   "site": "59N_48W_DSOW3",
+   "lat": 59.007,
+   "lon": -47.564,
+   "countries": "Germany",
+   "instruments": 12,
+   "deepest_m": 3080,
+   "current": 4,
+   "first_year": 2014,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 106,
+   "site": "MOCHA-BL",
+   "lat": 26.492,
+   "lon": -76.485,
+   "countries": "United States",
+   "instruments": 11,
+   "deepest_m": 4806,
+   "current": 11,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 131,
+   "site": "CCE1",
+   "lat": 33.5,
+   "lon": -122.5,
+   "countries": "United States",
+   "instruments": 11,
+   "deepest_m": 4000,
+   "current": 0,
+   "first_year": 2012,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 212,
+   "site": "MOCHA-BL",
+   "lat": 26.492,
+   "lon": -76.485,
+   "countries": "United States",
+   "instruments": 11,
+   "deepest_m": 4806,
+   "current": 11,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 292,
+   "site": "MOCHA-B",
+   "lat": 26.492,
+   "lon": -76.497,
+   "countries": "United States",
+   "instruments": 11,
+   "deepest_m": 4806,
+   "current": 11,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 293,
+   "site": "MOCHA-BL",
+   "lat": 26.491,
+   "lon": -76.497,
+   "countries": "United States",
+   "instruments": 11,
+   "deepest_m": 4806,
+   "current": 11,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 208,
+   "site": "RAPID-WB2L",
+   "lat": 26.507,
+   "lon": -76.743,
+   "countries": "United Kingdom; United States",
+   "instruments": 10,
+   "deepest_m": 4500,
+   "current": 8,
+   "first_year": 2017,
+   "last_year": 2021,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 296,
+   "site": "MOVE1",
+   "lat": 15.45,
+   "lon": -51.5,
+   "countries": "United States",
+   "instruments": 10,
+   "deepest_m": 4904,
+   "current": 0,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1426,
+   "site": "00N_23W_K1",
+   "lat": 0.0,
+   "lon": -23.113,
+   "countries": "Germany",
+   "instruments": 10,
+   "deepest_m": 3905,
+   "current": 3,
+   "first_year": 2006,
+   "last_year": 2019,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 103,
+   "site": "GREENWICHTRANS",
+   "lat": -66.01,
+   "lon": -0.005,
+   "countries": "Germany",
+   "instruments": 9,
+   "deepest_m": 5152,
+   "current": 3,
+   "first_year": 2008,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 196,
+   "site": "RAPID-MAR3",
+   "lat": 23.87,
+   "lon": -41.09,
+   "countries": "United Kingdom",
+   "instruments": 9,
+   "deepest_m": 5072,
+   "current": 0,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 198,
+   "site": "RAPID-MAR3",
+   "lat": 23.864,
+   "lon": -41.09,
+   "countries": "United Kingdom",
+   "instruments": 9,
+   "deepest_m": 5072,
+   "current": 0,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 200,
+   "site": "RAPID-MAR3",
+   "lat": 23.864,
+   "lon": -41.09,
+   "countries": "United Kingdom",
+   "instruments": 9,
+   "deepest_m": 5072,
+   "current": 0,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1504,
+   "site": "GLOBAL STATION PAPA",
+   "lat": 50.0,
+   "lon": -145.0,
+   "countries": "United States",
+   "instruments": 9,
+   "deepest_m": 4200,
+   "current": 1,
+   "first_year": 2012,
+   "last_year": 2024,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 98,
+   "site": "WEDDELAWI207",
+   "lat": -63.72,
+   "lon": -50.85,
+   "countries": "Germany",
+   "instruments": 8,
+   "deepest_m": 2545,
+   "current": 8,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 276,
+   "site": "RAPID-EBHi",
+   "lat": 24.936,
+   "lon": -21.268,
+   "countries": "United Kingdom",
+   "instruments": 7,
+   "deepest_m": 4500,
+   "current": 3,
+   "first_year": 2018,
+   "last_year": 2020,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 71,
+   "site": "KEO",
+   "lat": 32.384,
+   "lon": 144.577,
+   "countries": "United States; Japan",
+   "instruments": 6,
+   "deepest_m": 5704,
+   "current": 0,
+   "first_year": 2012,
+   "last_year": 2022,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 146,
+   "site": "DYFAMED",
+   "lat": 43.4,
+   "lon": 7.8,
+   "countries": "France",
+   "instruments": 6,
+   "deepest_m": 2305,
+   "current": 0,
+   "first_year": 2019,
+   "last_year": 2022,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 160,
+   "site": "IMOS-ITF",
+   "lat": -8.86,
+   "lon": 127.198,
+   "countries": "Australia",
+   "instruments": 6,
+   "deepest_m": 2800,
+   "current": 0,
+   "first_year": 2011,
+   "last_year": 2012,
+   "variables": [
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 193,
+   "site": "RAPID-MAR0",
+   "lat": 25.109,
+   "lon": -52.011,
+   "countries": "United Kingdom",
+   "instruments": 6,
+   "deepest_m": 5513,
+   "current": 0,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 204,
+   "site": "RAPID-WB6",
+   "lat": 26.495,
+   "lon": -70.522,
+   "countries": "United Kingdom",
+   "instruments": 6,
+   "deepest_m": 5491,
+   "current": 0,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 1422,
+   "site": "11S_36W_K2",
+   "lat": -10.38,
+   "lon": -35.68,
+   "countries": "Germany",
+   "instruments": 6,
+   "deepest_m": 2295,
+   "current": 1,
+   "first_year": 2013,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 271,
+   "site": "RAPID-EBH1",
+   "lat": 27.247,
+   "lon": -15.422,
+   "countries": "United Kingdom",
+   "instruments": 5,
+   "deepest_m": 3000,
+   "current": 2,
+   "first_year": 2018,
+   "last_year": 2020,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Oxygen, dissolved"
+   ]
+  },
+  {
+   "site_id": 301,
+   "site": "NTAS",
+   "lat": 15.0,
+   "lon": -51.0,
+   "countries": "United States",
+   "instruments": 5,
+   "deepest_m": 5017,
+   "current": 0,
+   "first_year": 2011,
+   "last_year": 2020,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 116,
+   "site": "NDBP-BD11",
+   "lat": 13.48,
+   "lon": 84.0,
+   "countries": "India",
+   "instruments": 4,
+   "deepest_m": 3000,
+   "current": 0,
+   "first_year": 2021,
+   "last_year": 2022,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 122,
+   "site": "WBTS-C Latitude",
+   "lat": 26.507,
+   "lon": -76.1,
+   "countries": "United States",
+   "instruments": 4,
+   "deepest_m": 4500,
+   "current": 4,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed"
+   ]
+  },
+  {
+   "site_id": 143,
+   "site": "WBTS-D Latitude",
+   "lat": 26.479,
+   "lon": -75.714,
+   "countries": "United Kingdom; United States",
+   "instruments": 4,
+   "deepest_m": 4704,
+   "current": 4,
+   "first_year": 2018,
+   "last_year": 2021,
+   "variables": [
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 192,
+   "site": "RAPID-EBP1",
+   "lat": 23.803,
+   "lon": -24.119,
+   "countries": "United Kingdom",
+   "instruments": 4,
+   "deepest_m": 5093,
+   "current": 4,
+   "first_year": 2018,
+   "last_year": 2020,
+   "variables": [
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 210,
+   "site": "RAPID-WB4L",
+   "lat": 26.479,
+   "lon": -75.712,
+   "countries": "United Kingdom",
+   "instruments": 4,
+   "deepest_m": 4704,
+   "current": 4,
+   "first_year": 2018,
+   "last_year": 2021,
+   "variables": [
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 278,
+   "site": "RAPID-EBH1L",
+   "lat": 27.217,
+   "lon": -15.42,
+   "countries": "United Kingdom",
+   "instruments": 4,
+   "deepest_m": 3052,
+   "current": 4,
+   "first_year": 2018,
+   "last_year": 2020,
+   "variables": [
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 970,
+   "site": "SAM-B",
+   "lat": -34.5,
+   "lon": -49.5,
+   "countries": "United States",
+   "instruments": 4,
+   "deepest_m": 3535,
+   "current": 1,
+   "first_year": 2009,
+   "last_year": 2018,
+   "variables": [
+    "Speed Of Sound In Sea Water"
+   ]
+  },
+  {
+   "site_id": 971,
+   "site": "SAM-C",
+   "lat": -34.5,
+   "lon": -47.5,
+   "countries": "United States",
+   "instruments": 4,
+   "deepest_m": 4540,
+   "current": 1,
+   "first_year": 2009,
+   "last_year": 2019,
+   "variables": [
+    "Speed Of Sound In Sea Water"
+   ]
+  },
+  {
+   "site_id": 972,
+   "site": "SAM-D",
+   "lat": -34.5,
+   "lon": -44.5,
+   "countries": "United States",
+   "instruments": 4,
+   "deepest_m": 4758,
+   "current": 1,
+   "first_year": 2009,
+   "last_year": 2018,
+   "variables": [
+    "Speed Of Sound In Sea Water"
+   ]
+  },
+  {
+   "site_id": 1437,
+   "site": "59N_48W_DSOW6",
+   "lat": 58.733,
+   "lon": -48.167,
+   "countries": "Germany",
+   "instruments": 4,
+   "deepest_m": 3324,
+   "current": 4,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1581,
+   "site": "MOCHA-C",
+   "lat": 26.512,
+   "lon": -76.0,
+   "countries": "United States",
+   "instruments": 4,
+   "deepest_m": 4500,
+   "current": 4,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed"
+   ]
+  },
+  {
+   "site_id": 1813,
+   "site": "RAPID-EB1L",
+   "lat": 23.8,
+   "lon": -24.109,
+   "countries": "United Kingdom",
+   "instruments": 4,
+   "deepest_m": 5093,
+   "current": 4,
+   "first_year": 2018,
+   "last_year": 2020,
+   "variables": [
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 300,
+   "site": "NOG",
+   "lat": 23.77,
+   "lon": -41.1,
+   "countries": "United Kingdom",
+   "instruments": 3,
+   "deepest_m": 4265,
+   "current": 3,
+   "first_year": 2014,
+   "last_year": 2014,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean suspended sediments concentration",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1222,
+   "site": "CUGN Line 90",
+   "lat": 32.446,
+   "lon": -122.254,
+   "countries": "United States",
+   "instruments": 3,
+   "deepest_m": 3968,
+   "current": 0,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 1425,
+   "site": "11S_34W_K5",
+   "lat": -11.47,
+   "lon": -34.215,
+   "countries": "Germany",
+   "instruments": 3,
+   "deepest_m": 3998,
+   "current": 0,
+   "first_year": 2000,
+   "last_year": 2000,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1621,
+   "site": "FEVI",
+   "lat": 79.01,
+   "lon": 4.328,
+   "countries": "Germany",
+   "instruments": 3,
+   "deepest_m": 2518,
+   "current": 3,
+   "first_year": 2014,
+   "last_year": 2014,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 79,
+   "site": "MOZCHANNEL",
+   "lat": -16.87,
+   "lon": 41.48,
+   "countries": "Netherlands",
+   "instruments": 2,
+   "deepest_m": 2650,
+   "current": 0,
+   "first_year": 2003,
+   "last_year": 2003,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 91,
+   "site": "KIOST_ADCP",
+   "lat": 2.0,
+   "lon": 165.0,
+   "countries": "Korea (Republic Of); United States",
+   "instruments": 2,
+   "deepest_m": 4500,
+   "current": 0,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 216,
+   "site": "SOG",
+   "lat": -18.54,
+   "lon": -25.1,
+   "countries": "United Kingdom",
+   "instruments": 2,
+   "deepest_m": 2600,
+   "current": 2,
+   "first_year": 2009,
+   "last_year": 2009,
+   "variables": [
+    "Ocean Current - Speed"
+   ]
+  },
+  {
+   "site_id": 272,
+   "site": "RAPID-EBH2",
+   "lat": 27.612,
+   "lon": -14.212,
+   "countries": "United Kingdom",
+   "instruments": 2,
+   "deepest_m": 2000,
+   "current": 1,
+   "first_year": 2018,
+   "last_year": 2020,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 305,
+   "site": "OFP",
+   "lat": 31.91,
+   "lon": -64.08,
+   "countries": "United States",
+   "instruments": 2,
+   "deepest_m": 4000,
+   "current": 2,
+   "first_year": 2020,
+   "last_year": 2020,
+   "variables": [
+    "Ocean salinity",
+    "Ocean suspended sediments concentration",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 1801,
+   "site": "GDWBC_M1",
+   "lat": 59.904,
+   "lon": -41.112,
+   "countries": "United Kingdom; United States",
+   "instruments": 2,
+   "deepest_m": 2046,
+   "current": 0,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed",
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 67,
+   "site": "LOCO-IRMINGSEA",
+   "lat": 59.2,
+   "lon": -39.5,
+   "countries": "Netherlands",
+   "instruments": 1,
+   "deepest_m": 3003,
+   "current": 1,
+   "first_year": 2010,
+   "last_year": 2010,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 68,
+   "site": "JAMSTEC-K2",
+   "lat": 47.0,
+   "lon": 160.0,
+   "countries": "Japan",
+   "instruments": 1,
+   "deepest_m": 5180,
+   "current": 1,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 96,
+   "site": "ATLAS-B",
+   "lat": -28.49,
+   "lon": -44.02,
+   "countries": "Brazil",
+   "instruments": 1,
+   "deepest_m": 4000,
+   "current": 1,
+   "first_year": 2013,
+   "last_year": 2013,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 99,
+   "site": "WEDDELAWI208",
+   "lat": -65.62,
+   "lon": -36.49,
+   "countries": "Germany",
+   "instruments": 1,
+   "deepest_m": 4758,
+   "current": 1,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 100,
+   "site": "WEDDELAWI209",
+   "lat": -66.615,
+   "lon": -27.12,
+   "countries": "Germany",
+   "instruments": 1,
+   "deepest_m": 3100,
+   "current": 0,
+   "first_year": 2017,
+   "last_year": 2017,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 104,
+   "site": "WEDDELAWI244",
+   "lat": -69.01,
+   "lon": -6.98,
+   "countries": "Germany",
+   "instruments": 1,
+   "deepest_m": 2903,
+   "current": 0,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 105,
+   "site": "WEDDELAWI245",
+   "lat": -69.06,
+   "lon": -17.39,
+   "countries": "Germany",
+   "instruments": 1,
+   "deepest_m": 4693,
+   "current": 1,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 137,
+   "site": "CM-EQCM2-83E",
+   "lat": 0.0,
+   "lon": 83.0,
+   "countries": "India",
+   "instruments": 1,
+   "deepest_m": 4410,
+   "current": 1,
+   "first_year": 2013,
+   "last_year": 2013,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 138,
+   "site": "CM-EQCM3-77E",
+   "lat": 1.0,
+   "lon": 77.0,
+   "countries": "India",
+   "instruments": 1,
+   "deepest_m": 4745,
+   "current": 1,
+   "first_year": 2013,
+   "last_year": 2013,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 139,
+   "site": "CM-EQCM3A-77E",
+   "lat": 0.0,
+   "lon": 77.0,
+   "countries": "India",
+   "instruments": 1,
+   "deepest_m": 4285,
+   "current": 1,
+   "first_year": 2013,
+   "last_year": 2013,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 140,
+   "site": "CM-EQCM3B-77E",
+   "lat": -1.0,
+   "lon": 77.0,
+   "countries": "India",
+   "instruments": 1,
+   "deepest_m": 4770,
+   "current": 1,
+   "first_year": 2013,
+   "last_year": 2013,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 243,
+   "site": "SWIR HYDROTHERMAL",
+   "lat": -38.8,
+   "lon": 49.9,
+   "countries": "China",
+   "instruments": 1,
+   "deepest_m": 2300,
+   "current": 1,
+   "first_year": null,
+   "last_year": null,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 298,
+   "site": "MOVE4",
+   "lat": 16.33,
+   "lon": -60.62,
+   "countries": "United States",
+   "instruments": 1,
+   "deepest_m": 2163,
+   "current": 0,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed"
+   ]
+  },
+  {
+   "site_id": 299,
+   "site": "NCOR-S1",
+   "lat": 30.0,
+   "lon": 145.0,
+   "countries": "Japan",
+   "instruments": 1,
+   "deepest_m": 5890,
+   "current": 0,
+   "first_year": 2010,
+   "last_year": 2010,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 314,
+   "site": "PAC-BASELINE",
+   "lat": 17.29,
+   "lon": 150.65,
+   "countries": "China",
+   "instruments": 1,
+   "deepest_m": 2800,
+   "current": 1,
+   "first_year": null,
+   "last_year": null,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 329,
+   "site": "T5N165E",
+   "lat": 5.0,
+   "lon": 165.0,
+   "countries": "United States",
+   "instruments": 1,
+   "deepest_m": 4500,
+   "current": 0,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 488,
+   "site": "FRAM",
+   "lat": 78.834,
+   "lon": 5.022,
+   "countries": "Germany",
+   "instruments": 1,
+   "deepest_m": 2401,
+   "current": 1,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean Current - Speed"
+   ]
+  },
+  {
+   "site_id": 512,
+   "site": "T2N165E",
+   "lat": 2.0,
+   "lon": 165.0,
+   "countries": "United States",
+   "instruments": 1,
+   "deepest_m": 4500,
+   "current": 0,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 582,
+   "site": "OSNAP_RT",
+   "lat": 58.421,
+   "lon": -35.763,
+   "countries": "United States; United Kingdom; Netherlands; Canada",
+   "instruments": 1,
+   "deepest_m": 3003,
+   "current": 1,
+   "first_year": 2010,
+   "last_year": 2010,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 1211,
+   "site": "A05",
+   "lat": 27.856,
+   "lon": -13.541,
+   "countries": "United Kingdom",
+   "instruments": 1,
+   "deepest_m": 2000,
+   "current": 0,
+   "first_year": 2018,
+   "last_year": 2018,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 1383,
+   "site": "WEDDELAWI248",
+   "lat": -65.97,
+   "lon": -12.23,
+   "countries": "Germany",
+   "instruments": 1,
+   "deepest_m": 5003,
+   "current": 1,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 1384,
+   "site": "WEDDELAWI249",
+   "lat": -70.89,
+   "lon": -28.89,
+   "countries": "Germany",
+   "instruments": 1,
+   "deepest_m": 4357,
+   "current": 1,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 1385,
+   "site": "WEDDELAWI250",
+   "lat": -68.48,
+   "lon": -44.11,
+   "countries": "Germany",
+   "instruments": 1,
+   "deepest_m": 4094,
+   "current": 1,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 1386,
+   "site": "WEDDELAWI257",
+   "lat": -64.22,
+   "lon": -47.49,
+   "countries": "Germany",
+   "instruments": 1,
+   "deepest_m": 4285,
+   "current": 1,
+   "first_year": 2019,
+   "last_year": 2019,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature"
+   ]
+  },
+  {
+   "site_id": 1432,
+   "site": "05N_23W_OMZ3",
+   "lat": 5.014,
+   "lon": -23.0,
+   "countries": "Germany",
+   "instruments": 1,
+   "deepest_m": 4184,
+   "current": 0,
+   "first_year": 2016,
+   "last_year": 2016,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  },
+  {
+   "site_id": 1434,
+   "site": "11N_21W_OMZ1",
+   "lat": 11.037,
+   "lon": -21.221,
+   "countries": "Germany",
+   "instruments": 1,
+   "deepest_m": 5044,
+   "current": 0,
+   "first_year": 2016,
+   "last_year": 2016,
+   "variables": [
+    "Ocean salinity",
+    "Ocean temperature",
+    "Pressure"
+   ]
+  }
  ]
 }

@@ -97,6 +97,62 @@
     });
   }
 
+
+  /* ---- 05b deep metrics ---- */
+  const VNAME = { "Ocean temperature": "Temperature", "Ocean salinity": "Salinity", "Ocean Current - Speed": "Currents",
+    "Pressure": "Pressure", "Ocean suspended sediments concentration": "Sediment traps", "Oxygen, dissolved": "Oxygen",
+    "Speed Of Sound In Sea Water": "Sound speed" };
+  const BANDS = ["2-3 km", "3-4 km", "4-5 km", ">5 km"], BCOL = ["#9fcbe0", "#3d8fbf", "#0a5a85", "#062f4d"];
+  let DEEP = null;
+  function drawDeepMap() {
+    const el = document.getElementById("dm-map"); if (!el || !DEEP) return;
+    const { g, proj } = worldMap(el);
+    const tip = tipper(el);
+    const pts = DEEP.by_site.filter((s) => s.lat != null && s.lon != null).sort((a, b) => b.instruments - a.instruments);
+    const r = d3.scaleSqrt([0, d3.max(pts, (d) => d.instruments)], [0, 13]);
+    g.append("g").selectAll("circle").data(pts).join("circle")
+      .attr("cx", (d) => proj([d.lon, d.lat])[0]).attr("cy", (d) => proj([d.lon, d.lat])[1]).attr("r", (d) => Math.max(2.5, r(d.instruments)))
+      .style("fill", (d) => (d.current ? "#18a6a0" : "#5b7f99")).style("fill-opacity", 0.8).style("stroke", "#fff").style("stroke-width", 0.8)
+      .on("pointermove", (ev, d) => tip.show(ev, `<b>${d.site}</b> · ${d.countries || ""}<br>${fmt(d.instruments)} deep instrument deployments<br>deepest ${fmt(d.deepest_m)} m · ${d.first_year}–${d.last_year}${d.current ? `<br>${d.current} on current deployments` : ""}`))
+      .on("pointerleave", () => tip.hide());
+  }
+  function drawDeepYears() {
+    const el = document.getElementById("dm-years"); if (!el || !DEEP) return; el.replaceChildren();
+    const W = Math.max(280, el.clientWidth), H = 220, m = { t: 8, r: 6, b: 24, l: 34 };
+    const years = d3.range(DEEP.by_year_band[0].year, d3.max(DEEP.by_year_band, (d) => d.year) + 1);
+    const tab = years.map((y) => { const o = { year: y }; BANDS.forEach((b) => (o[b] = 0)); return o; });
+    DEEP.by_year_band.forEach((d) => { tab[d.year - years[0]][d.band] += d.instruments; });
+    const st = d3.stack().keys(BANDS)(tab);
+    const x = d3.scaleBand(years, [m.l, W - m.r]).padding(0.15);
+    const y = d3.scaleLinear([0, d3.max(st[st.length - 1], (d) => d[1])], [H - m.b, m.t]).nice();
+    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("width", "100%");
+    svg.append("g").selectAll("line").data(y.ticks(4)).join("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y).attr("y2", y).attr("stroke", "#e3edf3");
+    svg.append("g").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(0).tickPadding(6)).call((g) => g.select(".domain").remove()).selectAll("text").style("font-size", "11px").style("fill", "#5b6f7c");
+    svg.append("g").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(years.filter((v) => v % 5 === 0)).tickSize(0).tickPadding(6)).call((g) => g.select(".domain").remove()).selectAll("text").style("font-size", "11px").style("fill", "#5b6f7c");
+    const tip = tipper(el);
+    svg.append("g").selectAll("g").data(st).join("g").style("fill", (d, i) => BCOL[i])
+      .selectAll("rect").data((d) => d.map((v) => Object.assign(v, { key: d.key }))).join("rect")
+      .attr("x", (d) => x(d.data.year)).attr("width", x.bandwidth()).attr("y", (d) => y(d[1])).attr("height", (d) => Math.max(0, y(d[0]) - y(d[1])))
+      .on("pointermove", (ev, d) => tip.show(ev, `<b>${d.data.year}</b><br>${BANDS.map((b) => `${b}: ${d.data[b]}`).join("<br>")}`))
+      .on("pointerleave", () => tip.hide());
+    document.getElementById("dm-years-leg").innerHTML = BANDS.map((b, i) => `<span><i style="background:${BCOL[i]};border-radius:2px"></i>${b.replace("-", "–")}</span>`).join("");
+  }
+  function drawDeepVars() {
+    const el = document.getElementById("dm-vars"); if (!el || !DEEP) return; el.replaceChildren();
+    const data = DEEP.by_variable.filter((d) => VNAME[d.variable]).map((d) => ({ k: VNAME[d.variable], v: d.instruments }));
+    const W = Math.max(280, el.clientWidth), bh = 20, gap = 8, l = 100, H = data.length * (bh + gap);
+    const x = d3.scaleLinear([0, d3.max(data, (d) => d.v)], [l, W - 44]);
+    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("width", "100%");
+    const row = svg.selectAll("g").data(data).join("g").attr("transform", (d, i) => `translate(0,${i * (bh + gap)})`);
+    row.append("text").attr("x", l - 8).attr("y", bh / 2 + 4).attr("text-anchor", "end").style("font", "500 12.5px Inter, sans-serif").style("fill", "#0b1e2b").text((d) => d.k);
+    row.append("rect").attr("x", l).attr("width", (d) => x(d.v) - l).attr("height", bh).attr("rx", 4).style("fill", (d, i) => (i < 2 ? "#00527A" : "#9fcbe0"));
+    row.append("text").attr("x", (d) => x(d.v) + 6).attr("y", bh / 2 + 4).style("font", "500 12px Inter, sans-serif").style("fill", "#5b6f7c").text((d) => fmt(d.v));
+  }
+  function fillDeepTable() {
+    const tb = document.querySelector("#dm-table tbody"); if (!tb || !DEEP) return;
+    tb.innerHTML = DEEP.by_site.slice(0, 12).map((s) => `<tr><td><a href="../sites/#site=${s.site_id}">${s.site}</a></td><td>${s.countries || ""}</td><td class="r">${fmt(s.instruments)}</td><td class="r">${fmt(s.deepest_m)}</td><td class="r">${s.first_year}–${s.last_year}</td><td class="r">${s.current || "–"}</td></tr>`).join("");
+  }
+
   drawBars();
   d3.json("../sites/data/sites.json").then((d) => {
     sites = d;
@@ -108,11 +164,15 @@
   }).catch(() => {});
   drawTMA();
   d3.json("../sites/data/deep.json").then((d) => {
-    const set = (id, v) => { const e = document.getElementById(id); if (e) e.textContent = v; };
+    const set = (id, v) => { const e = document.getElementById(id); if (e) e.innerHTML = v; };
     set("d-inst", fmt(d.deep_instruments)); if (d.by_deployment_year.length) set("d-inst-l", `instrument deployments below 2000 m since ${d.by_deployment_year[0].year}`); set("d-sites", fmt(d.deep_sites)); set("d-cur", fmt(d.deep_current));
     const pct = Math.round(100 * d.instruments_with_depth / d.instruments_total);
     const deep = d.by_depth.map((b) => `${fmt(b.instruments)} at ${b.from_m / 1000}–${Math.min(b.to_m, 6000) / 1000} km`).join(", ");
-    set("d-note", `One instrument is one sensor on one mooring deployment, so an instrument redeployed each year counts each time; ${fmt(d.deep_physical_sensors)} distinct serial numbers. By depth: ${deep}. “Current” means OceanOPS status operational, inactive or registered. Only ${pct}% of the instruments in OceanOPS have a depth recorded, so the true numbers are higher. Source: OceanOPS, updated daily (last ${d.retrieved.slice(0, 10)}).`);
+    set("d-note", `${fmt(d.deep_physical_sensors)} distinct sensors (serial numbers); an instrument redeployed each year counts once per deployment. Lower limits, see the <a href="#deep-metrics">numbers below</a>.`);
+    DEEP = d; drawDeepMap(); drawDeepYears(); drawDeepVars(); fillDeepTable();
+    const deepest = d3.max(d.by_site, (s) => s.deepest_m);
+    set("dm-sub", `${fmt(d.deep_instruments)} instrument deployments at ${fmt(d.deep_sites)} sites, down to ${fmt(deepest)} m. ${fmt(d.deep_current)} are on current deployments.`);
+    set("dm-note", `Counted from the instrument depths registered in OceanOPS (last update ${d.retrieved.slice(0, 10)}). One instrument deployment is one sensor on one mooring deployment. Only ${pct}% of OceanSITES instruments in OceanOPS have a depth recorded, so all numbers are lower limits; recent years may also be incomplete until metadata are entered. “Current” means OceanOPS status operational, inactive or registered.`);
   }).catch(() => {});
-  let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { drawGOW(); drawTMA(); }, 200); });
+  let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { drawGOW(); drawTMA(); drawDeepMap(); drawDeepYears(); drawDeepVars(); }, 200); });
 })();
