@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coordination themes · OceanSITES</title>
+<link rel="icon" href="../assets/logo/favicon.ico" sizes="any">
+<link rel="icon" href="../assets/logo/oceansites-mark.svg" type="image/svg+xml">
+<meta name="description" content="The six coordination themes of OceanSITES: best practices, global ocean watch, transport arrays, air–sea flux reference sites, deep ocean observing and the open ocean–coastal transition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#00527A;--ink:#0b1e2b;--muted:#5b6f7c;--bg:#e8f2f8;--panel:#ffffff;--line:#cfe0ea;--teal:#18a6a0;--cyan:#3cc6e6;--deep:#0a3352;--land:#d9d2c3;
+  --serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:linear-gradient(180deg,#d3e7f2 0,var(--bg) 380px) no-repeat,var(--bg);line-height:1.6}
+a{color:var(--brand)}
+.top{background:linear-gradient(90deg,#04121f,#0b3450 60%,#13597a);position:sticky;top:0;z-index:20}
+.top .in{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top a.home{text-decoration:none;color:#fff;font-weight:600}
+.top nav{display:flex;flex-wrap:wrap;justify-content:flex-end}
+.top nav a{font-size:13.5px;margin-left:14px;text-decoration:none;color:#b9d6e4}.top nav a:hover{color:#fff}
+main{max-width:1180px;margin:0 auto;padding:36px 24px 72px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4.4vw,50px);margin:0;line-height:1.08}
+.lede{font-size:19px;max-width:70ch;margin:14px 0 0;color:#23394a}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 8px}
+.chips a{font-size:14px;font-weight:600;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.chips a span{font-family:var(--mono);font-weight:500;color:var(--teal);margin-right:6px}
+.mission{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;padding:56px 0;border-top:1px solid var(--line);scroll-margin-top:70px}
+.mission:first-of-type{border-top:0}
+.mission.flip .txt{order:2}
+.num{font-family:var(--mono);font-size:13px;color:var(--teal);letter-spacing:.06em}
+.mission h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3vw,34px);line-height:1.15;margin:6px 0 14px}
+.mission p{margin:0 0 14px;color:#2a4152;font-size:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}
+.fact{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.fact .v{font-family:var(--serif);font-size:26px;line-height:1.1;color:var(--brand)}
+.fact .l{font-size:13px;color:var(--muted);margin-top:4px}
+ul.list{margin:4px 0 14px;padding-left:20px;color:#2a4152}ul.list li{margin:6px 0}
+.tag-goos{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.03em;color:#0b6b66;background:#d6f0ee;border-radius:999px;padding:1px 8px;margin-left:4px;vertical-align:1px}
+.more{display:flex;flex-direction:column;gap:6px;margin-top:8px;font-size:14.5px}
+.more a{font-weight:600;text-decoration:none}.more a:hover{text-decoration:underline}
+figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;position:sticky;top:80px}
+figure svg{display:block;width:100%;height:auto}
+figcaption{font-size:13.5px;color:var(--muted);margin-top:10px;line-height:1.5}
+.fig-label{font:500 11px var(--mono);fill:#5b6f7c}
+.fig-text{font:500 12.5px var(--sans);fill:#0b1e2b}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 6px 20px rgba(11,30,43,.15);border-radius:8px;padding:6px 9px;font-size:12.5px;white-space:nowrap;z-index:5}
+.mapbox{position:relative}
+@media(max-width:900px){.mission{grid-template-columns:1fr;gap:24px}.mission.flip .txt{order:0}figure{position:static}.top nav{display:none}}
+footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="home" href="../" aria-label="OceanSITES home" style="display:flex;align-items:center;gap:8px"><span aria-hidden="true">←</span><img src="../assets/logo/oceansites-logo-horizontal-white.svg" alt="OceanSITES" style="height:34px;width:auto;display:block"></a>
+  <nav><a href="#best-practices">Best practices</a><a href="#ocean-watch">Ocean watch</a><a href="#transport">Transports</a><a href="#air-sea">Air–sea fluxes</a><a href="#deep">Deep ocean</a><a href="#coastal">Coastal transition</a></nav>
+</div></header>
+
+<main>
+  <header>
+    <h1>Coordination themes</h1>
+    <p class="lede">OceanSITES coordinates its sites around six themes. Each site contributes to one or more of them, and together they turn a set of national moorings into a global reference system for the ocean, from the air above the sea surface to the seafloor.</p>
+    <nav class="chips" aria-label="Themes">
+      <a href="#best-practices"><span>01</span>Best practices</a>
+      <a href="#ocean-watch"><span>02</span>Global Ocean Watch</a>
+      <a href="#transport"><span>03</span>Ocean transport arrays</a>
+      <a href="#air-sea"><span>04</span>Air–sea flux reference sites</a>
+      <a href="#deep"><span>05</span>Deep ocean observing</a>
+      <a href="#coastal"><span>06</span>Open ocean–coastal transition</a>
+    </nav>
+  </header>
+
+  <!-- 01 BEST PRACTICES -->
+  <section class="mission" id="best-practices">
+    <div class="txt">
+      <div class="num">01</div>
+      <h2>Best practices and standardisation</h2>
+      <p>OceanSITES sites are run by many institutions in many countries with different instruments. Shared practices make their records comparable: how sensors are calibrated and deployed, how data are quality controlled, and how files and metadata are written.</p>
+      <p>The network publishes these practices in the Ocean Best Practices System, run by GOOS and IODE under the IOC of UNESCO. Practices that have passed community review and are fully supported by the GOOS observing networks are tagged “GOOS endorsed”.</p>
+      <ul class="list">
+        <li><a href="https://www.ocean-ops.org/oceansites/docs/oceansites_data_format_reference_manual.pdf">OceanSITES Data Format Reference Manual</a> <span class="tag-goos">GOOS endorsed</span><br><span style="color:var(--muted);font-size:14.5px">File format, naming conventions and metadata for all OceanSITES data.</span></li>
+        <li><a href="https://repository.oceanbestpractices.org/handle/11329/2053">Recommendations for plankton measurements on OceanSITES moorings</a> (Boss et al., 2022)<br><span style="color:var(--muted);font-size:14.5px">Mature technologies for biomass and diversity across the plankton size spectrum, and how to add them to time-series sites.</span></li>
+        <li>Air–sea flux observations<br><span style="color:var(--muted);font-size:14.5px">Community-recommended practices developed with the UN Ocean Decade task team OASIS, together with other networks.</span></li>
+      </ul>
+      <div class="more">
+        <a href="https://repository.oceanbestpractices.org/handle/11329/387">OceanSITES collection in the Ocean Best Practices repository →</a>
+        <a href="../documents/">Technical documents →</a>
+      </div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 520 360" role="img" aria-labelledby="f1t"><title id="f1t">From sensor to user: where best practices apply along the OceanSITES data chain</title>
+        <defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#18a6a0"/></marker><marker id="ar1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00527A"/></marker></defs>
+        <g font-family="Inter, sans-serif">
+          <!-- chain -->
+          <g>
+            <rect x="12" y="40" width="108" height="78" rx="12" fill="#e6f3f9" stroke="#9fcbe0"/>
+            <text x="66" y="70" text-anchor="middle" class="fig-text">Sensors</text><text x="66" y="90" text-anchor="middle" class="fig-label">calibration</text><text x="66" y="104" text-anchor="middle" class="fig-label">deployment</text>
+            <rect x="140" y="40" width="108" height="78" rx="12" fill="#e6f3f9" stroke="#9fcbe0"/>
+            <text x="194" y="70" text-anchor="middle" class="fig-text">Site operator</text><text x="194" y="90" text-anchor="middle" class="fig-label">quality control</text><text x="194" y="104" text-anchor="middle" class="fig-label">processing</text>
+            <rect x="268" y="40" width="108" height="78" rx="12" fill="#00527A"/>
+            <text x="322" y="70" text-anchor="middle" class="fig-text" fill="#fff" style="fill:#fff">OceanSITES</text><text x="322" y="88" text-anchor="middle" class="fig-text" style="fill:#fff">NetCDF</text><text x="322" y="106" text-anchor="middle" class="fig-label" style="fill:#bfe6f5;font-size:10px">format · metadata</text>
+            <rect x="396" y="40" width="112" height="78" rx="12" fill="#e6f3f9" stroke="#9fcbe0"/>
+            <text x="452" y="70" text-anchor="middle" class="fig-text">Data centres</text><text x="452" y="90" text-anchor="middle" class="fig-label">THREDDS · FTP</text><text x="452" y="104" text-anchor="middle" class="fig-label">open access</text>
+            <path d="M120 79H136M248 79H264M376 79H392" stroke="#00527A" stroke-width="2" marker-end="url(#ar1)"/>
+          </g>
+          <!-- users -->
+          <g>
+            <path d="M452 118 V150 H66 V170" stroke="#9fcbe0" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
+            <path d="M194 150V170M322 150V170M452 150V170" stroke="#9fcbe0" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
+            <g class="fig-text" text-anchor="middle">
+              <rect x="20" y="172" width="92" height="40" rx="20" fill="#fff" stroke="#cfe0ea"/><text x="66" y="197">Science</text>
+              <rect x="148" y="172" width="92" height="40" rx="20" fill="#fff" stroke="#cfe0ea"/><text x="194" y="197">Models</text>
+              <rect x="276" y="172" width="92" height="40" rx="20" fill="#fff" stroke="#cfe0ea"/><text x="322" y="197">Satellites</text>
+              <rect x="406" y="172" width="92" height="40" rx="20" fill="#fff" stroke="#cfe0ea"/><text x="452" y="197">Services</text>
+            </g>
+          </g>
+          <!-- best practice layer -->
+          <rect x="12" y="246" width="496" height="96" rx="14" fill="#d6f0ee" stroke="#18a6a0" stroke-dasharray="5 4"/>
+          <text x="28" y="270" class="fig-label" style="fill:#0b6b66">OCEAN BEST PRACTICES SYSTEM</text>
+          <g class="fig-text">
+            <rect x="28" y="282" width="150" height="44" rx="8" fill="#fff"/><text x="40" y="300" style="font-size:11.5px">Plankton</text><text x="40" y="316" class="fig-label">measurements</text>
+            <rect x="186" y="282" width="150" height="44" rx="8" fill="#fff"/><text x="198" y="300" style="font-size:11.5px">Data format</text><text x="198" y="316" class="fig-label" style="fill:#0b6b66">GOOS endorsed</text>
+            <rect x="344" y="282" width="150" height="44" rx="8" fill="#fff"/><text x="356" y="300" style="font-size:11.5px">Air–sea fluxes</text><text x="356" y="316" class="fig-label">recommended practice</text>
+          </g>
+          <path d="M260 246 V226" stroke="#18a6a0" stroke-width="1.6" marker-end="url(#ar2)"/><text x="268" y="238" class="fig-label" style="fill:#0b6b66">guide every step</text>
+        </g>
+      </svg>
+      <figcaption>Best practices apply along the whole chain from sensor to user. The data format is GOOS endorsed; plankton and air–sea flux practices guide measurements at the sites.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 02 GLOBAL OCEAN WATCH -->
+  <section class="mission flip" id="ocean-watch">
+    <div class="txt">
+      <div class="num">02</div>
+      <h2>Global Ocean Watch</h2>
+      <p>OceanSITES reference stations keep multidisciplinary ocean climate time series at fixed points: physics, biogeochemistry and biology, from the atmosphere above the sea surface down to the seafloor. Because the location never changes, these records can separate long-term trends from daily, seasonal and year-to-year variability.</p>
+      <p>The aim is an accredited reference network for global climate observing, as <a href="https://www.gruan.org/">GRUAN</a>, the GCOS Reference Upper-Air Network, is for the atmosphere. GRUAN sites produce long-term, high-quality climate records that are used to detect trends and to calibrate satellite and radiosonde data. OceanSITES reference stations can play the same role in the ocean: documented, traceable records against which satellites, floats and models are checked.</p>
+      <div class="facts" id="gow-facts">
+        <div class="fact"><div class="v" id="f-sites">–</div><div class="l">sites registered</div></div>
+        <div class="fact"><div class="v" id="f-20y">–</div><div class="l">with 20+ years of records</div></div>
+        <div class="fact"><div class="v" id="f-active">–</div><div class="l">active in 2025–26</div></div>
+      </div>
+      <div class="more"><a href="../sites/">All sites and their records →</a></div>
+    </div>
+    <figure>
+      <div class="mapbox" id="map-gow" aria-label="World map of OceanSITES sites coloured by record length"></div>
+      <div class="legend"><span><i style="background:#9fcbe0"></i>under 10 years</span><span><i style="background:#18a6a0"></i>10–20 years</span><span><i style="background:#00527A"></i>20 years or more</span></div>
+      <figcaption>OceanSITES sites by length of record (first to last year with a registered platform). Source: OceanOPS platform metadata, updated daily.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 03 TRANSPORT -->
+  <section class="mission" id="transport">
+    <div class="txt">
+      <div class="num">03</div>
+      <h2>Ocean transport arrays</h2>
+      <p>Lines of moorings across ocean basins, straits and boundary currents measure how much water, heat, freshwater and carbon the ocean moves. They show how the large-scale circulation changes, which ocean models and climate projections need to get right.</p>
+      <p><b>Atlantic.</b> Trans-basin arrays now monitor the Atlantic Meridional Overturning Circulation (AMOC) continuously, from SAMBA at 34.5°S through 11°S, MOVE at 16°N, RAPID–MOCHA–WBTS at 26.5°N and NOAC at 47°N, to OSNAP in the subpolar North Atlantic and the Greenland–Scotland Ridge (Frajka-Williams et al., 2019).</p>
+      <p><b>Pacific.</b> The East Australian Current array at about 27°S, run by IMOS and CSIRO, spans the western boundary current from the continental slope to the abyssal plain. Its velocity, temperature and salinity products cover 2012–2022 (Sloyan et al., 2024).</p>
+      <p><b>Gulf of Mexico.</b> The Canek mooring array, started in 1999, measures the flow through the Yucatan Channel that feeds the Loop Current. Pressure-sensing inverted echo sounders there may help predict how far the Loop Current extends into the Gulf (Manta et al., 2026).</p>
+      <div class="more">
+        <a href="https://doi.org/10.3389/fmars.2019.00260">Frajka-Williams et al. (2019): AMOC observed transport and variability →</a>
+        <a href="https://doi.org/10.1038/s41597-023-02857-x">Sloyan et al. (2024): East Australian Current data products →</a>
+        <a href="https://doi.org/10.1029/2026EA005115">Manta et al. (2026): Loop Current and the Yucatan Channel →</a>
+        <a href="../products/">Transport time series on the Products page →</a>
+      </div>
+    </div>
+    <figure>
+      <div class="mapbox" id="map-tma" aria-label="Map of ocean transport arrays"></div>
+      <figcaption>Transport arrays named on this page (positions approximate). Atlantic overturning arrays in dark blue, boundary-current arrays in teal.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 04 AIR-SEA -->
+  <section class="mission flip" id="air-sea">
+    <div class="txt">
+      <div class="num">04</div>
+      <h2>Air–sea flux reference sites</h2>
+      <p>The ocean and atmosphere exchange heat, freshwater, momentum and gases at the sea surface. These fluxes drive weather and climate, but they are hard to measure. On ships, the hull distorts the wind and the deck heats the air. Many of these errors are minimised on moored surface buoys.</p>
+      <p>With well-calibrated sensors, surface moorings measure net heat flux to about 8 W m⁻² in moderate conditions. A review of air–sea flux observing found that the accuracy target for global flux products is currently met only at OceanSITES reference moorings and research vessels that follow best practices (Cronin et al., 2019). The same review proposed a global in situ flux array built around an expanded OceanSITES network of reference moorings.</p>
+      <p>Buoys also carry direct (covariance) flux systems. Fifteen months of such measurements on a 3 m discus buoy, in winds from 0 to 23 m s⁻¹, were used to develop the COARE 3.5 bulk flux algorithm. Moorings must be serviced every 12–18 months; the cruises also allow repeat sections at key locations.</p>
+      <div class="more">
+        <a href="https://doi.org/10.3389/fmars.2019.00430">Cronin et al. (2019): Air–sea fluxes with a focus on heat and momentum →</a>
+      </div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 520 430" role="img" aria-labelledby="f4t"><title id="f4t">Air–sea fluxes measured at a surface mooring, and their typical accuracy</title>
+        <defs>
+          <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker>
+          <linearGradient id="sea4" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5fb7d8"/><stop offset="1" stop-color="#0a3352"/></linearGradient>
+        </defs>
+        <rect x="0" y="0" width="520" height="160" fill="#eef7fb"/>
+        <rect x="0" y="160" width="520" height="80" fill="url(#sea4)"/>
+        <path d="M0 160 Q 40 154 80 160 T 160 160 T 240 160 T 320 160 T 400 160 T 480 160 T 560 160" stroke="#fff" stroke-width="1.5" fill="none"/>
+        <!-- sun -->
+        <circle cx="46" cy="34" r="16" fill="#ffd36b"/>
+        <!-- buoy -->
+        <g transform="translate(260,0)">
+          <path d="M-10 150 L-6 104 M10 150 L6 104 M-6 104 H6 M-8 128 H8" stroke="#8fa3b0" stroke-width="2.2" fill="none"/>
+          <line x1="0" y1="104" x2="0" y2="84" stroke="#8fa3b0" stroke-width="1.8"/>
+          <circle cx="-14" cy="98" r="6" fill="none" stroke="#5b6f7c" stroke-width="1.2"/><line x1="-6" y1="104" x2="-12" y2="100" stroke="#5b6f7c"/>
+          <circle cx="14" cy="98" r="6" fill="none" stroke="#5b6f7c" stroke-width="1.2"/><line x1="6" y1="104" x2="12" y2="100" stroke="#5b6f7c"/>
+          <path d="M-34 150 H34 L30 162 H-30 Z" fill="#f2d33b"/>
+          <path d="M-30 162 H30 Q 26 176 0 178 Q -26 176 -30 162Z" fill="#2d63b0"/>
+          <line x1="0" y1="178" x2="0" y2="240" stroke="#dfe7ec" stroke-width="1.4"/>
+        </g>
+        <!-- arrows -->
+        <g stroke-width="2.4" fill="none">
+          <path d="M62 50 L132 140" stroke="#e8a317" marker-end="url(#aw)"/>
+          <path d="M150 60 L180 142" stroke="#c2410c" marker-end="url(#aw)"/>
+          <path d="M210 146 L198 66" stroke="#c2410c" stroke-dasharray="5 4" marker-end="url(#aw)"/>
+          <path d="M330 146 L346 70" stroke="#18a6a0" marker-end="url(#aw)"/>
+          <path d="M390 146 L404 70" stroke="#7c3aed" marker-end="url(#aw)"/>
+          <path d="M432 78 L500 78" stroke="#00527A" marker-end="url(#aw)"/>
+          <path d="M470 100 L470 142" stroke="#3b82f6" stroke-dasharray="2 5" marker-end="url(#aw)"/>
+        </g>
+        <g class="fig-label">
+          <text x="62" y="112" style="fill:#a16207">Shortwave</text>
+          <text x="134" y="54" style="fill:#c2410c">Longwave ↓↑</text>
+          <text x="286" y="62" style="fill:#0b6b66">Latent heat</text>
+          <text x="384" y="50" style="fill:#6d28d9">Sensible heat</text>
+          <text x="430" y="70" style="fill:#00527A">Wind stress</text>
+          <text x="478" y="122" style="fill:#1d4ed8">Rain</text>
+        </g>
+        <!-- accuracy bars -->
+        <text x="20" y="268" class="fig-text" style="font-weight:600">Typical error of long-term averages from a surface mooring</text>
+        <text x="20" y="284" class="fig-label">W m⁻², ASIMET system in the subtropics (after Colbo and Weller, 2009)</text>
+        <g id="bars4"></g>
+      </svg>
+      <figcaption>Heat, freshwater and momentum fluxes measured at a surface mooring (top) and the typical systematic error of their long-term averages (bottom), from the review by Cronin et al. (2019).</figcaption>
+    </figure>
+  </section>
+
+  <!-- 05 DEEP -->
+  <section class="mission" id="deep">
+    <div class="txt">
+      <div class="num">05</div>
+      <h2>Deep ocean observing</h2>
+      <p>The upper 2000 m of the ocean are now well sampled, mainly by Argo floats, which reach about 2000 m. Below that lies about half of the ocean's volume, and it is still sparsely observed. The deep ocean stores heat and carbon, carries the lower limb of the overturning circulation, and is home to the largest habitat on the planet.</p>
+      <p>Moorings reach the full water column. The OceanSITES “deep T/S challenge” added temperature and salinity sensors at existing sites and brought the network close to its goal of 100 moored sensors below 2000 m worldwide. Full-depth sites such as the Global Arrays of the Ocean Observatories Initiative combine fixed instruments and profilers from the surface to the seafloor in some of the stormiest regions on Earth.</p>
+      <p>These records serve three purposes:</p>
+      <ul class="list">
+        <li><b>Climate:</b> detecting warming, freshening and oxygen and carbon changes in deep and bottom waters.</li>
+        <li><b>Models:</b> model drift in the deep ocean limits how well ocean models monitor and forecast; long deep records test and constrain them.</li>
+        <li><b>Biodiversity:</b> the BBNJ High Seas Treaty entered into force on 17 January 2026. Protecting deep-sea life beyond national jurisdiction depends on long-term reference data on the deep environment.</li>
+      </ul>
+      <p>OceanSITES works with the GOOS Deep Ocean Observing Strategy (DOOS), which aims for a globally integrated deep observing network, with emphasis below 2000 m.</p>
+      <div class="more">
+        <a href="https://doi.org/10.3389/fmars.2019.00241">Levin et al. (2019): Global observing needs in the deep ocean →</a>
+        <a href="https://doi.org/10.3389/fmars.2019.00074">Trowbridge et al. (2019): The Ocean Observatories Initiative →</a>
+      </div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 520 440" role="img" aria-labelledby="f5t"><title id="f5t">Depth coverage of Argo floats and full-depth moorings</title>
+        <defs><linearGradient id="dg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5fb7d8"/><stop offset=".35" stop-color="#16679a"/><stop offset="1" stop-color="#041c2e"/></linearGradient></defs>
+        <rect x="70" y="20" width="430" height="380" fill="url(#dg)" rx="6"/>
+        <path d="M70 396 Q 180 386 260 392 T 500 388 V400 H70z" fill="#3a2d22"/>
+        <!-- depth axis -->
+        <g class="fig-label" text-anchor="end">
+          <text x="62" y="24">0 m</text><text x="62" y="89">1000</text><text x="62" y="152">2000</text><text x="62" y="215">3000</text><text x="62" y="278">4000</text><text x="62" y="341">5000</text><text x="62" y="404">6000</text>
+        </g>
+        <g stroke="rgba(255,255,255,.18)"><path d="M70 83H500M70 146H500M70 209H500M70 272H500M70 335H500"/></g>
+        <!-- 2000 m line -->
+        <path d="M70 146H500" stroke="#ffd36b" stroke-width="1.6" stroke-dasharray="6 4"/>
+        <text x="492" y="140" text-anchor="end" class="fig-label" style="fill:#ffd36b">2000 m · limit of most Argo floats</text>
+        <text x="492" y="178" text-anchor="end" class="fig-text" style="fill:#fff">about half the ocean's volume</text>
+        <text x="492" y="194" text-anchor="end" class="fig-text" style="fill:#fff">lies below this line</text>
+        <!-- argo float profile -->
+        <g>
+          <path d="M120 26 V146" stroke="#ffd36b" stroke-width="1.4" stroke-dasharray="2 3"/>
+          <rect x="114" y="80" width="12" height="30" rx="6" fill="#ffd36b"/>
+          <text x="120" y="420" text-anchor="middle" class="fig-label">Argo float</text>
+        </g>
+        <!-- full-depth mooring -->
+        <g>
+          <line x1="240" y1="24" x2="240" y2="388" stroke="#e6f0f5" stroke-width="1.4"/>
+          <path d="M222 24 H258 L254 32 H226Z" fill="#f2d33b"/>
+          <g fill="#e6f0f5"><rect x="236" y="60" width="8" height="14" rx="2"/><rect x="236" y="120" width="8" height="14" rx="2"/></g>
+          <g fill="#3cc6e6"><rect x="235" y="200" width="10" height="16" rx="2"/><rect x="235" y="260" width="10" height="16" rx="2"/><rect x="235" y="320" width="10" height="16" rx="2"/><rect x="235" y="366" width="10" height="14" rx="2"/></g>
+          <ellipse cx="240" cy="234" rx="7" ry="8" fill="#f08a2c"/>
+          <rect x="232" y="386" width="16" height="6" fill="#6e7a83"/>
+          <text x="240" y="420" text-anchor="middle" class="fig-label">full-depth mooring</text>
+          <g class="fig-label" style="fill:#bfe6f5"><text x="254" y="212">deep T/S sensors</text></g>
+        </g>
+        <!-- lander -->
+        <g><path d="M404 388 l8 -14 h16 l8 14z" fill="#a7e3c3"/><text x="420" y="420" text-anchor="middle" class="fig-label">seafloor lander</text></g>
+      </svg>
+      <figcaption>Most profiling floats stop at about 2000 m; moorings and seafloor instruments cover the half of the ocean below. Schematic, depths to scale.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 06 COASTAL -->
+  <section class="mission flip" id="coastal">
+    <div class="txt">
+      <div class="num">06</div>
+      <h2>Open ocean–coastal transition</h2>
+      <p>Where the continental shelf drops into the deep ocean, open-ocean and coastal waters meet. The shelf break is a transition zone between fresher, nutrient-poor water near shore and saltier, nutrient-rich water from the deep ocean, and it is often biologically productive.</p>
+      <p>Sites on the shelf break and continental slope record how boundary currents, eddies, fronts and upwelling carry heat, nutrients, oxygen and carbon between the two. These exchanges shape coastal ecosystems and fisheries, and they reach coasts as marine heatwaves or low-oxygen events. One example is the Pioneer Array of the Ocean Observatories Initiative, which measured the New England shelf-break front with moorings, gliders and autonomous vehicles.</p>
+      <p>Sites in this zone connect OceanSITES with coastal observing systems, so that changes seen in the open ocean can be followed onto the shelf.</p>
+    </div>
+    <figure>
+      <svg viewBox="0 0 520 330" role="img" aria-labelledby="f6t"><title id="f6t">Cross-section from coast to open ocean</title>
+        <defs><linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#7cc4d8"/><stop offset=".45" stop-color="#2f86b2"/><stop offset="1" stop-color="#0a3352"/></linearGradient>
+          <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffd36b"/></marker></defs>
+        <rect x="0" y="0" width="520" height="40" fill="#eef7fb"/>
+        <rect x="0" y="40" width="520" height="270" fill="url(#cg)"/>
+        <!-- bathymetry -->
+        <path d="M0 26 L40 40 L60 70 L210 92 Q 240 96 262 140 L330 280 Q 350 300 400 300 L520 304 V330 H0 Z" fill="#3a2d22"/>
+        <path d="M0 26 L40 40" stroke="#6b5440"/>
+        <!-- coast label -->
+        <text x="8" y="18" class="fig-label">COAST</text>
+        <text x="120" y="118" class="fig-label" style="fill:#e8dccb">continental shelf</text>
+        <text x="268" y="210" class="fig-label" style="fill:#e8dccb" transform="rotate(62 268 210)">slope</text>
+        <text x="400" y="322" class="fig-label" style="fill:#e8dccb">deep-ocean floor</text>
+        <!-- front -->
+        <path d="M232 40 Q 222 66 236 92" stroke="#fff" stroke-width="1.6" stroke-dasharray="4 3" fill="none"/>
+        <text x="200" y="58" class="fig-label" style="fill:#fff">front</text>
+        <!-- upwelling arrows -->
+        <path d="M330 250 Q 270 200 250 110" stroke="#ffd36b" stroke-width="2.2" fill="none" marker-end="url(#ac)"/>
+        <text x="330" y="232" class="fig-label" style="fill:#ffd36b">nutrient-rich water</text>
+        <path d="M120 60 Q 200 64 300 58" stroke="#bfe6f5" stroke-width="2" fill="none" marker-end="url(#ac)" style="stroke-dasharray:1 0"/>
+        <!-- boundary current symbol -->
+        <circle cx="330" cy="80" r="16" fill="none" stroke="#fff" stroke-width="1.4"/><circle cx="330" cy="80" r="3" fill="#fff"/>
+        <text x="352" y="84" class="fig-label" style="fill:#fff">boundary current</text>
+        <!-- moorings -->
+        <g>
+          <line x1="140" y1="40" x2="140" y2="86" stroke="#e6f0f5" stroke-width="1.2"/><path d="M130 40 H150 L147 46 H133Z" fill="#f2d33b"/><rect x="136" y="84" width="8" height="4" fill="#6e7a83"/>
+          <line x1="250" y1="40" x2="250" y2="120" stroke="#e6f0f5" stroke-width="1.2"/><path d="M240 40 H260 L257 46 H243Z" fill="#f2d33b"/><rect x="137" y="60" width="6" height="10" rx="2" fill="#3cc6e6"/><rect x="247" y="70" width="6" height="10" rx="2" fill="#3cc6e6"/><rect x="247" y="100" width="6" height="10" rx="2" fill="#3cc6e6"/><rect x="246" y="118" width="8" height="4" fill="#6e7a83"/>
+          <line x1="300" y1="70" x2="300" y2="216" stroke="#e6f0f5" stroke-width="1.2"/><ellipse cx="300" cy="72" rx="5" ry="6" fill="#f08a2c"/><rect x="297" y="130" width="6" height="10" rx="2" fill="#3cc6e6"/><rect x="297" y="180" width="6" height="10" rx="2" fill="#3cc6e6"/><rect x="296" y="214" width="8" height="4" fill="#6e7a83"/>
+          <line x1="460" y1="40" x2="460" y2="298" stroke="#e6f0f5" stroke-width="1.2"/><path d="M450 40 H470 L467 46 H453Z" fill="#f2d33b"/><rect x="457" y="120" width="6" height="10" rx="2" fill="#3cc6e6"/><rect x="457" y="220" width="6" height="10" rx="2" fill="#3cc6e6"/><rect x="456" y="296" width="8" height="4" fill="#6e7a83"/>
+        </g>
+        <text x="460" y="32" text-anchor="middle" class="fig-label">open-ocean site</text>
+        <text x="250" y="32" text-anchor="middle" class="fig-label">shelf-break sites</text>
+      </svg>
+      <figcaption>Schematic cross-section from coast to open ocean. Moorings on the shelf break and slope link open-ocean sites with coastal observing systems.</figcaption>
+    </figure>
+  </section>
+</main>
+
+<footer>OceanSITES Project Office · <a href="mailto:projectoffice@oceansites.org">projectoffice@oceansites.org</a></footer>
+
+<script src="../sites/vendor/d3.min.js"></script>
+<script src="../sites/land.js"></script>
+<script src="themes.js"></script>
+</body>
+</html>

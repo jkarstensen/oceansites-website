@@ -1,4 +1,4 @@
-/* Figures for the Missions page */
+/* Figures for the Coordination themes page */
 (function () {
   const fmt = d3.format(",");
   const LAND = window.OSM_LAND || [];
