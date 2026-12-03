@@ -94,6 +94,10 @@
   .card p{color:var(--muted);font-size:15.5px}
   .card a.more{display:inline-block;margin-top:18px;font-weight:600;font-size:14px;color:var(--shelf);text-decoration:none}
   .card a.more:hover{text-decoration:underline}
+  .card ul.bp{margin:12px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px}
+  .card ul.bp li{margin:6px 0}
+  .card ul.bp a{color:var(--brand)}
+  .tag-goos{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.03em;color:#0b6b66;background:#d6f0ee;border-radius:999px;padding:1px 8px;margin-left:4px;vertical-align:1px}
 
   /* water column */
   .column{background:var(--abyss);color:#fff}
@@ -457,8 +461,13 @@
       <div class="card reveal">
         <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l2 2 4-4"/><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 17h8"/></svg></div>
         <h3>Best practices and standardisation</h3>
-        <p>Common data formats, quality control and sensor practices make records from different operators comparable. The network develops and shares them through the Ocean Best Practices System.</p>
-        <a class="more" href="https://repository.oceanbestpractices.org/search?spc.page=1&amp;query=oceansites">OceanSITES in the Best Practices repository →</a>
+        <p>Common formats, quality control and sensor practices make records from different operators comparable. The network shares them through the Ocean Best Practices System:</p>
+        <ul class="bp">
+          <li><a href="https://www.ocean-ops.org/oceansites/docs/oceansites_data_format_reference_manual.pdf">OceanSITES Data Format Reference Manual</a> <span class="tag-goos">GOOS endorsed</span></li>
+          <li><a href="https://repository.oceanbestpractices.org/handle/11329/2053">Recommendations for plankton measurements on OceanSITES moorings</a> (Boss et al., 2022)</li>
+          <li>Air–sea flux observations: community-recommended practices with the OASIS task team</li>
+        </ul>
+        <a class="more" href="https://repository.oceanbestpractices.org/handle/11329/387">OceanSITES collection in the Best Practices repository →</a>
       </div>
       <div class="card reveal">
         <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
@@ -475,6 +484,7 @@
         <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h11a3 3 0 1 0-3-3M4 15h15a3 3 0 1 1-3 3"/></svg></div>
         <h3>Air–sea flux reference sites</h3>
         <p>Surface buoys measure the heat, freshwater, momentum and CO₂ exchange between ocean and atmosphere with fewer errors than ships. In moderate conditions net heat flux is accurate to about 8 W m⁻², and year-long direct flux records from buoys helped develop the widely used COARE 3.5 bulk flux algorithm.</p>
+        <a class="more" href="https://doi.org/10.3389/fmars.2019.00430">Air–sea fluxes with a focus on heat and momentum →</a>
       </div>
       <div class="card reveal">
         <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v14M7 12l5 5 5-5M4 21h16"/></svg></div>
