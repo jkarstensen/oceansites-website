@@ -219,6 +219,10 @@ ns = (Im.variable == 'Ocean temperature') & Im.height.between(-5, 1)
 Im.loc[ns, 'met'] = 'Sea surface temperature'
 Im.loc[(Im.variable == 'pCO2') & (Im.height < -10), 'met'] = None
 Im = Im[Im.met.notna()]
+# keep only deployments with at least one atmospheric sensor (drops moorings with sea surface temperature only)
+OCEAN_ONLY = {'Sea surface temperature', 'Sea surface salinity', 'pCO2'}
+has_atm = Im.groupby('id').met.agg(lambda s: bool(set(s) - OCEAN_ONLY))
+Im = Im[Im.id.isin(has_atm[has_atm].index)]
 TURB = {'Wind', 'Air temperature', 'Humidity', 'Sea surface temperature'}
 HEAT = TURB | {'Shortwave radiation', 'Longwave radiation'}
 FULL = HEAT | {'Rain', 'Air pressure'}

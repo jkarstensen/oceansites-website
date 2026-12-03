@@ -1,8 +1,8 @@
 {
  "retrieved": "2026-11-23T10:51:47.349Z",
- "met_instruments": 17144,
- "met_platforms": 3360,
- "sites": 191,
+ "met_instruments": 16931,
+ "met_platforms": 3282,
+ "sites": 183,
  "sites_heat": 90,
  "sites_full": 89,
  "sites_current_heat": 51,
@@ -17,7 +17,7 @@
   },
   {
    "variable": "Sea surface temperature",
-   "instruments": 3672
+   "instruments": 3477
   },
   {
    "variable": "Air pressure",
@@ -41,7 +41,7 @@
   },
   {
    "variable": "pCO2",
-   "instruments": 57
+   "instruments": 39
   },
   {
    "variable": "Sea surface salinity",
@@ -201,182 +201,182 @@
    "full": 0,
    "heat": 0,
    "turbulent": 12,
-   "partial": 67
+   "partial": 65
   },
   {
    "year": 2002,
    "full": 0,
    "heat": 0,
    "turbulent": 12,
-   "partial": 69
+   "partial": 65
   },
   {
    "year": 2003,
    "full": 0,
    "heat": 0,
    "turbulent": 13,
-   "partial": 70
+   "partial": 66
   },
   {
    "year": 2004,
    "full": 0,
    "heat": 0,
    "turbulent": 13,
-   "partial": 74
+   "partial": 69
   },
   {
    "year": 2005,
    "full": 0,
    "heat": 0,
    "turbulent": 12,
-   "partial": 77
+   "partial": 72
   },
   {
    "year": 2006,
    "full": 0,
    "heat": 0,
    "turbulent": 13,
-   "partial": 78
+   "partial": 74
   },
   {
    "year": 2007,
    "full": 1,
    "heat": 0,
    "turbulent": 13,
-   "partial": 81
+   "partial": 77
   },
   {
    "year": 2008,
    "full": 1,
    "heat": 0,
    "turbulent": 15,
-   "partial": 84
+   "partial": 81
   },
   {
    "year": 2009,
    "full": 0,
    "heat": 1,
    "turbulent": 17,
-   "partial": 86
+   "partial": 82
   },
   {
    "year": 2010,
    "full": 0,
    "heat": 1,
    "turbulent": 22,
-   "partial": 88
+   "partial": 84
   },
   {
    "year": 2011,
    "full": 5,
    "heat": 1,
    "turbulent": 25,
-   "partial": 87
+   "partial": 84
   },
   {
    "year": 2012,
    "full": 12,
    "heat": 1,
    "turbulent": 22,
-   "partial": 88
+   "partial": 85
   },
   {
    "year": 2013,
    "full": 13,
    "heat": 1,
    "turbulent": 23,
-   "partial": 89
+   "partial": 86
   },
   {
    "year": 2014,
    "full": 12,
    "heat": 1,
    "turbulent": 22,
-   "partial": 87
+   "partial": 85
   },
   {
    "year": 2015,
    "full": 12,
    "heat": 1,
    "turbulent": 21,
-   "partial": 92
+   "partial": 91
   },
   {
    "year": 2016,
    "full": 12,
    "heat": 1,
    "turbulent": 23,
-   "partial": 90
+   "partial": 89
   },
   {
    "year": 2017,
    "full": 20,
    "heat": 0,
    "turbulent": 48,
-   "partial": 53
+   "partial": 48
   },
   {
    "year": 2018,
    "full": 33,
    "heat": 0,
    "turbulent": 72,
-   "partial": 34
+   "partial": 24
   },
   {
    "year": 2019,
    "full": 31,
    "heat": 1,
    "turbulent": 84,
-   "partial": 30
+   "partial": 22
   },
   {
    "year": 2020,
    "full": 27,
    "heat": 1,
    "turbulent": 93,
-   "partial": 30
+   "partial": 22
   },
   {
    "year": 2021,
    "full": 20,
    "heat": 1,
    "turbulent": 86,
-   "partial": 18
+   "partial": 15
   },
   {
    "year": 2022,
    "full": 15,
    "heat": 0,
    "turbulent": 77,
-   "partial": 15
+   "partial": 12
   },
   {
    "year": 2023,
    "full": 17,
    "heat": 1,
    "turbulent": 76,
-   "partial": 17
+   "partial": 14
   },
   {
    "year": 2024,
    "full": 16,
    "heat": 0,
    "turbulent": 70,
-   "partial": 15
+   "partial": 12
   },
   {
    "year": 2025,
    "full": 37,
    "heat": 0,
    "turbulent": 48,
-   "partial": 16
+   "partial": 13
   },
   {
    "year": 2026,
    "full": 51,
    "heat": 0,
    "turbulent": 33,
-   "partial": 16
+   "partial": 13
   }
  ],
  "by_site": [
@@ -774,7 +774,7 @@
    "lon": -145.0,
    "countries": "United States",
    "best_suite": "full",
-   "met_platforms": 8,
+   "met_platforms": 7,
    "heat_platforms": 6,
    "current": 1,
    "current_heat": 1,
@@ -2072,31 +2072,6 @@
    ]
   },
   {
-   "site_id": 313,
-   "site": "WHOTS",
-   "lat": 22.766,
-   "lon": -157.906,
-   "countries": "United States",
-   "best_suite": "full",
-   "met_platforms": 20,
-   "heat_platforms": 1,
-   "current": 1,
-   "current_heat": 0,
-   "first_year": 2004,
-   "last_year": 2026,
-   "variables": [
-    "Air pressure",
-    "Air temperature",
-    "Humidity",
-    "Longwave radiation",
-    "Rain",
-    "Sea surface temperature",
-    "Shortwave radiation",
-    "Wind",
-    "pCO2"
-   ]
-  },
-  {
    "site_id": 503,
    "site": "P8N38W",
    "lat": 8.0,
@@ -2343,7 +2318,7 @@
    "lon": 144.577,
    "countries": "United States; Japan",
    "best_suite": "full",
-   "met_platforms": 5,
+   "met_platforms": 4,
    "heat_platforms": 1,
    "current": 0,
    "current_heat": 0,
@@ -2358,6 +2333,31 @@
     "Sea surface temperature",
     "Shortwave radiation",
     "Wind"
+   ]
+  },
+  {
+   "site_id": 313,
+   "site": "WHOTS",
+   "lat": 22.766,
+   "lon": -157.906,
+   "countries": "United States",
+   "best_suite": "full",
+   "met_platforms": 3,
+   "heat_platforms": 1,
+   "current": 1,
+   "current_heat": 0,
+   "first_year": 2021,
+   "last_year": 2026,
+   "variables": [
+    "Air pressure",
+    "Air temperature",
+    "Humidity",
+    "Longwave radiation",
+    "Rain",
+    "Sea surface temperature",
+    "Shortwave radiation",
+    "Wind",
+    "pCO2"
    ]
   },
   {
@@ -2805,28 +2805,6 @@
    ]
   },
   {
-   "site_id": 311,
-   "site": "PAP",
-   "lat": 49.0,
-   "lon": -16.5,
-   "countries": "United Kingdom",
-   "best_suite": "turbulent",
-   "met_platforms": 20,
-   "heat_platforms": 0,
-   "current": 1,
-   "current_heat": 0,
-   "first_year": 2003,
-   "last_year": 2026,
-   "variables": [
-    "Air pressure",
-    "Air temperature",
-    "Humidity",
-    "Sea surface temperature",
-    "Wind",
-    "pCO2"
-   ]
-  },
-  {
    "site_id": 500,
    "site": "P4N38W",
    "lat": 4.0,
@@ -3074,29 +3052,6 @@
    ]
   },
   {
-   "site_id": 949,
-   "site": "0N138E",
-   "lat": 0.0,
-   "lon": 138.0,
-   "countries": "Japan",
-   "best_suite": "turbulent",
-   "met_platforms": 12,
-   "heat_platforms": 0,
-   "current": 0,
-   "current_heat": 0,
-   "first_year": 1999,
-   "last_year": 2013,
-   "variables": [
-    "Air pressure",
-    "Air temperature",
-    "Humidity",
-    "Rain",
-    "Sea surface temperature",
-    "Shortwave radiation",
-    "Wind"
-   ]
-  },
-  {
    "site_id": 951,
    "site": "8N156E",
    "lat": 8.0,
@@ -3209,29 +3164,6 @@
    ]
   },
   {
-   "site_id": 943,
-   "site": "8N130E",
-   "lat": 8.0,
-   "lon": 130.0,
-   "countries": "Japan",
-   "best_suite": "turbulent",
-   "met_platforms": 9,
-   "heat_platforms": 0,
-   "current": 0,
-   "current_heat": 0,
-   "first_year": 2002,
-   "last_year": 2013,
-   "variables": [
-    "Air pressure",
-    "Air temperature",
-    "Humidity",
-    "Rain",
-    "Sea surface temperature",
-    "Shortwave radiation",
-    "Wind"
-   ]
-  },
-  {
    "site_id": 922,
    "site": "2S90E",
    "lat": -1.5,
@@ -3252,28 +3184,6 @@
     "Sea surface temperature",
     "Shortwave radiation",
     "Wind"
-   ]
-  },
-  {
-   "site_id": 312,
-   "site": "Stratus",
-   "lat": -20.0,
-   "lon": -85.0,
-   "countries": "United States",
-   "best_suite": "turbulent",
-   "met_platforms": 7,
-   "heat_platforms": 0,
-   "current": 1,
-   "current_heat": 0,
-   "first_year": 2018,
-   "last_year": 2026,
-   "variables": [
-    "Air pressure",
-    "Air temperature",
-    "Humidity",
-    "Sea surface temperature",
-    "Wind",
-    "pCO2"
    ]
   },
   {
@@ -3339,6 +3249,50 @@
     "Air temperature",
     "Humidity",
     "Sea surface temperature",
+    "Wind"
+   ]
+  },
+  {
+   "site_id": 311,
+   "site": "PAP",
+   "lat": 49.0,
+   "lon": -16.5,
+   "countries": "United Kingdom",
+   "best_suite": "turbulent",
+   "met_platforms": 4,
+   "heat_platforms": 0,
+   "current": 0,
+   "current_heat": 0,
+   "first_year": 2010,
+   "last_year": 2019,
+   "variables": [
+    "Air pressure",
+    "Air temperature",
+    "Humidity",
+    "Sea surface temperature",
+    "Wind"
+   ]
+  },
+  {
+   "site_id": 943,
+   "site": "8N130E",
+   "lat": 8.0,
+   "lon": 130.0,
+   "countries": "Japan",
+   "best_suite": "turbulent",
+   "met_platforms": 4,
+   "heat_platforms": 0,
+   "current": 0,
+   "current_heat": 0,
+   "first_year": 2008,
+   "last_year": 2013,
+   "variables": [
+    "Air pressure",
+    "Air temperature",
+    "Humidity",
+    "Rain",
+    "Sea surface temperature",
+    "Shortwave radiation",
     "Wind"
    ]
   },
@@ -3431,6 +3385,28 @@
     "Sea surface temperature",
     "Shortwave radiation",
     "Wind"
+   ]
+  },
+  {
+   "site_id": 312,
+   "site": "Stratus",
+   "lat": -20.0,
+   "lon": -85.0,
+   "countries": "United States",
+   "best_suite": "turbulent",
+   "met_platforms": 3,
+   "heat_platforms": 0,
+   "current": 1,
+   "current_heat": 0,
+   "first_year": 2021,
+   "last_year": 2026,
+   "variables": [
+    "Air pressure",
+    "Air temperature",
+    "Humidity",
+    "Sea surface temperature",
+    "Wind",
+    "pCO2"
    ]
   },
   {
@@ -4013,6 +3989,29 @@
    ]
   },
   {
+   "site_id": 949,
+   "site": "0N138E",
+   "lat": 0.0,
+   "lon": 138.0,
+   "countries": "Japan",
+   "best_suite": "turbulent",
+   "met_platforms": 1,
+   "heat_platforms": 0,
+   "current": 0,
+   "current_heat": 0,
+   "first_year": 1999,
+   "last_year": 2000,
+   "variables": [
+    "Air pressure",
+    "Air temperature",
+    "Humidity",
+    "Rain",
+    "Sea surface temperature",
+    "Shortwave radiation",
+    "Wind"
+   ]
+  },
+  {
    "site_id": 1341,
    "site": "R4S57E",
    "lat": -4.112,
@@ -4077,9 +4076,9 @@
    "lon": -122.03,
    "countries": "United States",
    "best_suite": "partial",
-   "met_platforms": 18,
+   "met_platforms": 17,
    "heat_platforms": 0,
-   "current": 4,
+   "current": 3,
    "current_heat": 0,
    "first_year": 2004,
    "last_year": 2026,
@@ -4136,30 +4135,6 @@
    ]
   },
   {
-   "site_id": 175,
-   "site": "SOTS",
-   "lat": -46.825,
-   "lon": 141.812,
-   "countries": "Australia",
-   "best_suite": "partial",
-   "met_platforms": 11,
-   "heat_platforms": 0,
-   "current": 1,
-   "current_heat": 0,
-   "first_year": 2010,
-   "last_year": 2026,
-   "variables": [
-    "Air pressure",
-    "Air temperature",
-    "Longwave radiation",
-    "Rain",
-    "Sea surface temperature",
-    "Shortwave radiation",
-    "Wind",
-    "pCO2"
-   ]
-  },
-  {
    "site_id": 148,
    "site": "E1M3A",
    "lat": 35.79,
@@ -4179,37 +4154,25 @@
    ]
   },
   {
-   "site_id": 944,
-   "site": "2N130E",
-   "lat": 2.0,
-   "lon": 130.0,
-   "countries": "Japan",
+   "site_id": 175,
+   "site": "SOTS",
+   "lat": -46.825,
+   "lon": 141.812,
+   "countries": "Australia",
    "best_suite": "partial",
    "met_platforms": 10,
    "heat_platforms": 0,
-   "current": 0,
+   "current": 1,
    "current_heat": 0,
-   "first_year": 2001,
-   "last_year": 2013,
-   "variables": [
-    "Sea surface temperature"
-   ]
-  },
-  {
-   "site_id": 132,
-   "site": "CCE2",
-   "lat": 34.303,
-   "lon": -120.81,
-   "countries": "United States",
-   "best_suite": "partial",
-   "met_platforms": 9,
-   "heat_platforms": 0,
-   "current": 0,
-   "current_heat": 0,
-   "first_year": 2019,
+   "first_year": 2011,
    "last_year": 2026,
    "variables": [
+    "Air pressure",
+    "Air temperature",
+    "Longwave radiation",
+    "Rain",
     "Sea surface temperature",
+    "Shortwave radiation",
     "Wind",
     "pCO2"
    ]
@@ -4229,6 +4192,25 @@
    "last_year": 2015,
    "variables": [
     "Air temperature"
+   ]
+  },
+  {
+   "site_id": 132,
+   "site": "CCE2",
+   "lat": 34.303,
+   "lon": -120.81,
+   "countries": "United States",
+   "best_suite": "partial",
+   "met_platforms": 8,
+   "heat_platforms": 0,
+   "current": 0,
+   "current_heat": 0,
+   "first_year": 2020,
+   "last_year": 2026,
+   "variables": [
+    "Sea surface temperature",
+    "Wind",
+    "pCO2"
    ]
   },
   {
@@ -4311,25 +4293,6 @@
    ]
   },
   {
-   "site_id": 301,
-   "site": "NTAS",
-   "lat": 15.0,
-   "lon": -51.0,
-   "countries": "United States",
-   "best_suite": "partial",
-   "met_platforms": 4,
-   "heat_platforms": 0,
-   "current": 1,
-   "current_heat": 0,
-   "first_year": 2017,
-   "last_year": 2026,
-   "variables": [
-    "Air pressure",
-    "Rain",
-    "Sea surface temperature"
-   ]
-  },
-  {
    "site_id": 146,
    "site": "DYFAMED",
    "lat": 43.4,
@@ -4350,44 +4313,6 @@
    ]
   },
   {
-   "site_id": 131,
-   "site": "CCE1",
-   "lat": 33.5,
-   "lon": -122.5,
-   "countries": "United States",
-   "best_suite": "partial",
-   "met_platforms": 2,
-   "heat_platforms": 0,
-   "current": 1,
-   "current_heat": 0,
-   "first_year": 2019,
-   "last_year": 2026,
-   "variables": [
-    "Air pressure",
-    "Air temperature",
-    "Sea surface temperature",
-    "Wind",
-    "pCO2"
-   ]
-  },
-  {
-   "site_id": 149,
-   "site": "E2M3A",
-   "lat": 41.532,
-   "lon": 18.086,
-   "countries": "Italy",
-   "best_suite": "partial",
-   "met_platforms": 2,
-   "heat_platforms": 0,
-   "current": 0,
-   "current_heat": 0,
-   "first_year": 2018,
-   "last_year": 2021,
-   "variables": [
-    "Sea surface temperature"
-   ]
-  },
-  {
    "site_id": 150,
    "site": "EC1",
    "lat": 37.34,
@@ -4402,26 +4327,6 @@
    "last_year": 2010,
    "variables": [
     "Air temperature"
-   ]
-  },
-  {
-   "site_id": 1142,
-   "site": "KORS I-ORS",
-   "lat": 32.123,
-   "lon": 125.182,
-   "countries": "Korea (Republic Of)",
-   "best_suite": "partial",
-   "met_platforms": 2,
-   "heat_platforms": 0,
-   "current": 1,
-   "current_heat": 0,
-   "first_year": 2003,
-   "last_year": 2026,
-   "variables": [
-    "Air pressure",
-    "Air temperature",
-    "Sea surface temperature",
-    "Wind"
    ]
   },
   {
@@ -4463,20 +4368,24 @@
    ]
   },
   {
-   "site_id": 141,
-   "site": "18N_24W_CVOO",
-   "lat": 17.607,
-   "lon": -24.25,
-   "countries": "Germany",
+   "site_id": 131,
+   "site": "CCE1",
+   "lat": 33.5,
+   "lon": -122.5,
+   "countries": "United States",
    "best_suite": "partial",
    "met_platforms": 1,
    "heat_platforms": 0,
    "current": 0,
    "current_heat": 0,
-   "first_year": 2021,
-   "last_year": 2023,
+   "first_year": 2019,
+   "last_year": 2020,
    "variables": [
-    "Sea surface temperature"
+    "Air pressure",
+    "Air temperature",
+    "Sea surface temperature",
+    "Wind",
+    "pCO2"
    ]
   },
   {
@@ -4498,74 +4407,6 @@
    ]
   },
   {
-   "site_id": 194,
-   "site": "RAPID-MAR1",
-   "lat": 24.179,
-   "lon": -49.731,
-   "countries": "United Kingdom",
-   "best_suite": "partial",
-   "met_platforms": 1,
-   "heat_platforms": 0,
-   "current": 0,
-   "current_heat": 0,
-   "first_year": 2018,
-   "last_year": 2020,
-   "variables": [
-    "Sea surface temperature"
-   ]
-  },
-  {
-   "site_id": 195,
-   "site": "RAPID-MAR2",
-   "lat": 24.181,
-   "lon": -49.75,
-   "countries": "United Kingdom",
-   "best_suite": "partial",
-   "met_platforms": 1,
-   "heat_platforms": 0,
-   "current": 0,
-   "current_heat": 0,
-   "first_year": 2018,
-   "last_year": 2020,
-   "variables": [
-    "Sea surface temperature"
-   ]
-  },
-  {
-   "site_id": 197,
-   "site": "RAPID-MAR1L",
-   "lat": 24.198,
-   "lon": -49.73,
-   "countries": "United Kingdom",
-   "best_suite": "partial",
-   "met_platforms": 1,
-   "heat_platforms": 0,
-   "current": 0,
-   "current_heat": 0,
-   "first_year": 2018,
-   "last_year": 2020,
-   "variables": [
-    "Sea surface temperature"
-   ]
-  },
-  {
-   "site_id": 199,
-   "site": "RAPID-MAR3L",
-   "lat": 23.862,
-   "lon": -41.094,
-   "countries": "United Kingdom",
-   "best_suite": "partial",
-   "met_platforms": 1,
-   "heat_platforms": 0,
-   "current": 0,
-   "current_heat": 0,
-   "first_year": 2018,
-   "last_year": 2020,
-   "variables": [
-    "Sea surface temperature"
-   ]
-  },
-  {
    "site_id": 268,
    "site": "R25S100E",
    "lat": -25.0,
@@ -4581,6 +4422,25 @@
    "variables": [
     "Air temperature",
     "Humidity",
+    "Sea surface temperature"
+   ]
+  },
+  {
+   "site_id": 301,
+   "site": "NTAS",
+   "lat": 15.0,
+   "lon": -51.0,
+   "countries": "United States",
+   "best_suite": "partial",
+   "met_platforms": 1,
+   "heat_platforms": 0,
+   "current": 0,
+   "current_heat": 0,
+   "first_year": 2020,
+   "last_year": 2021,
+   "variables": [
+    "Air pressure",
+    "Rain",
     "Sea surface temperature"
    ]
   },
@@ -4604,20 +4464,22 @@
    ]
   },
   {
-   "site_id": 942,
-   "site": "5N130E",
-   "lat": 5.0,
-   "lon": 130.0,
-   "countries": "Japan",
+   "site_id": 1142,
+   "site": "KORS I-ORS",
+   "lat": 32.123,
+   "lon": 125.182,
+   "countries": "Korea (Republic Of)",
    "best_suite": "partial",
    "met_platforms": 1,
    "heat_platforms": 0,
-   "current": 0,
+   "current": 1,
    "current_heat": 0,
-   "first_year": 2002,
-   "last_year": 2002,
+   "first_year": 2003,
+   "last_year": 2026,
    "variables": [
-    "Sea surface temperature"
+    "Air pressure",
+    "Air temperature",
+    "Wind"
    ]
   },
   {
