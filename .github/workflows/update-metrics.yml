@@ -1,4 +1,4 @@
-name: Update OceanSITES metrics and publications
+name: Update OceanSITES metrics, publications and PANGAEA list
 
 on:
   schedule:
@@ -38,15 +38,24 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python scripts/fetch_openalex.py publications/data
 
+      - name: Update the PANGAEA dataset list (Mondays and manual runs)
+        continue-on-error: true   # a failed PANGAEA harvest keeps the old list
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%u)" = "1" ]; then
+            python scripts/fetch_pangaea.py sites/data/sites.json data/pangaea.json
+          else
+            echo "PANGAEA list is refreshed on Mondays only."
+          fi
+
       - name: Commit if anything changed
         run: |
           git config user.name "oceansites-metrics-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add sites/data/*.json publications/data/*.json
+          git add sites/data/*.json publications/data/*.json data/pangaea.json
           # the meta files always carry a new date; only commit when the data themselves changed
-          if git diff --cached --quiet -- sites/data publications/data ':!sites/data/meta.json' ':!publications/data/publications_meta.json'; then
+          if git diff --cached --quiet -- sites/data publications/data data/pangaea.json ':!sites/data/meta.json' ':!publications/data/publications_meta.json'; then
             echo "No change in the metrics or publications."
           else
-            git commit -m "Update OceanSITES metrics and publications ($(date -u +%Y-%m-%d))"
+            git commit -m "Update OceanSITES metrics, publications and PANGAEA list ($(date -u +%Y-%m-%d))"
             git push
           fi
