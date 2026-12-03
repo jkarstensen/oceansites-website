@@ -63,6 +63,8 @@
   .pulse{animation:pulse 2.4s ease-out infinite;transform-origin:center}
   @keyframes pulse{0%{r:4;opacity:1}100%{r:18;opacity:0}}
   .bob{animation:bob 4s ease-in-out infinite}
+  .hm-wfp{animation:hmcrawl 8s ease-in-out infinite}
+  @keyframes hmcrawl{50%{transform:translateY(40px)}}
   @keyframes bob{50%{transform:translateY(5px)}}
 
   .waves{position:absolute;left:0;right:0;top:0;height:60px;z-index:1;opacity:.35}
@@ -174,8 +176,6 @@
   .anat-nav button:hover{background:rgba(255,255,255,.16)}
   .profiler{animation:crawl 9s ease-in-out infinite}
   @keyframes crawl{50%{transform:translateY(300px)}}
-  .glider{animation:glide 16s linear infinite}
-  @keyframes glide{0%{transform:translate(-40px,0)}25%{transform:translate(60px,120px)}50%{transform:translate(160px,0)}75%{transform:translate(260px,120px)}100%{transform:translate(360px,0)}}
   .ping{animation:ping 2.5s ease-out infinite}
   @keyframes ping{0%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:-60;opacity:.2}}
 
@@ -310,29 +310,96 @@
     </div>
     <div class="mooring" aria-hidden="true">
       <svg viewBox="0 0 300 440">
-        <defs><linearGradient id="line" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity=".2"/></linearGradient></defs>
-        <line x1="150" y1="40" x2="150" y2="410" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-dasharray="1 0"/>
+        <defs>
+          <linearGradient id="hm-hull" x1="0" x2="1"><stop offset="0" stop-color="#c9b12a"/><stop offset=".35" stop-color="#f3dc4a"/><stop offset=".7" stop-color="#e4c93a"/><stop offset="1" stop-color="#a98f1c"/></linearGradient>
+          <linearGradient id="hm-base" x1="0" x2="1"><stop offset="0" stop-color="#173f7a"/><stop offset=".4" stop-color="#2d63b0"/><stop offset="1" stop-color="#122f5e"/></linearGradient>
+          <radialGradient id="hm-float" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffc07a"/><stop offset=".55" stop-color="#f08a2c"/><stop offset="1" stop-color="#b8561a"/></radialGradient>
+          <linearGradient id="hm-steel" x1="0" x2="1"><stop offset="0" stop-color="#8fa3b0"/><stop offset=".5" stop-color="#e3ebf0"/><stop offset="1" stop-color="#7d919e"/></linearGradient>
+          <linearGradient id="hm-yel" x1="0" x2="1"><stop offset="0" stop-color="#d7c23a"/><stop offset=".45" stop-color="#fff0a0"/><stop offset="1" stop-color="#c2aa25"/></linearGradient>
+          <linearGradient id="hm-hfade" x1="0" x2="1"><stop offset="0" stop-color="#000"/><stop offset=".18" stop-color="#fff"/><stop offset=".82" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+          <mask id="hm-fade"><rect x="0" y="0" width="300" height="440" fill="url(#hm-hfade)"/></mask>
+          <linearGradient id="hm-sea" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5fb7d8" stop-opacity=".35"/><stop offset="1" stop-color="#5fb7d8" stop-opacity="0"/></linearGradient>
+        </defs>
+
+        <!-- sea surface -->
+        <g mask="url(#hm-fade)"><rect x="0" y="74" width="300" height="60" fill="url(#hm-sea)"/>
+        <path d="M0 74 Q 25 70 50 74 T 100 74 T 150 74 T 200 74 T 250 74 T 300 74" stroke="#8fd3e6" stroke-width="1.2" fill="none" opacity=".8"/></g>
+
+        <!-- mooring line: chain, EM cable, wire -->
+        <line x1="105" y1="92" x2="105" y2="118" stroke="#cfd8de" stroke-width="2.4" stroke-dasharray="3 2"/>
+        <line x1="105" y1="150" x2="105" y2="404" stroke="rgba(230,240,246,.7)" stroke-width="1.3"/>
+
+        <!-- surface buoy (bobbing) -->
         <g class="bob">
-          <path d="M120 40 h60 l-8 16 h-44z" fill="#ff8a3d"/>
-          <rect x="146" y="10" width="8" height="30" fill="#fff" opacity=".85"/>
-          <circle cx="150" cy="8" r="4" fill="#3ddc97"/><circle class="pulse" cx="150" cy="8" r="4" fill="none" stroke="#3ddc97" stroke-width="1.5"/>
+          <!-- tower -->
+          <path d="M92 64 L97 26 M118 64 L113 26 M97 26 H113 M94 48 H116" stroke="url(#hm-steel)" stroke-width="2" fill="none"/>
+          <line x1="105" y1="26" x2="105" y2="6" stroke="#dfe7ec" stroke-width="1.6"/>
+          <circle cx="105" cy="8" r="3.2" fill="#3ddc97"/><circle class="pulse" cx="105" cy="8" r="4" fill="none" stroke="#3ddc97" stroke-width="1.5"/>
+          <!-- wind sensors -->
+          <line x1="90" y1="30" x2="82" y2="22" stroke="#dfe7ec" stroke-width="1.2"/>
+          <g transform="translate(80,20)"><circle r="5.5" fill="none" stroke="#dfe7ec" stroke-width="1"/><path d="M0 -5.5 V5.5 M-5.5 0 H5.5" stroke="#dfe7ec" stroke-width=".8"/></g>
+          <line x1="120" y1="30" x2="128" y2="22" stroke="#dfe7ec" stroke-width="1.2"/>
+          <g transform="translate(130,20)"><circle r="5.5" fill="none" stroke="#dfe7ec" stroke-width="1"/><path d="M0 -5.5 V5.5 M-5.5 0 H5.5" stroke="#dfe7ec" stroke-width=".8"/></g>
+          <rect x="99" y="36" width="12" height="7" rx="1.5" fill="#9fb3bf"/>
+          <!-- hull: foam ring and base -->
+          <path d="M70 64 H140 L136 76 H74 Z" fill="url(#hm-hull)"/>
+          <ellipse cx="105" cy="64" rx="35" ry="3.5" fill="#f8e97a"/>
+          <path d="M74 76 H136 Q 132 90 105 92 Q 78 90 74 76 Z" fill="url(#hm-base)"/>
+          <!-- bridle -->
+          <path d="M92 90 L105 100 L118 90" stroke="url(#hm-steel)" stroke-width="2" fill="none"/>
         </g>
-        <g fill="#8fd3e6">
-          <rect x="143" y="110" width="14" height="22" rx="3"/>
-          <rect x="143" y="190" width="14" height="22" rx="3"/>
-          <rect x="141" y="270" width="18" height="26" rx="4" fill="#ffd2b3"/>
-          <rect x="143" y="350" width="14" height="22" rx="3"/>
+
+        <!-- instrument frame (NSIF) -->
+        <g>
+          <rect x="93" y="118" width="24" height="32" rx="2" fill="none" stroke="#7fb0e0" stroke-width="1.6"/>
+          <path d="M93 128 H117 M93 140 H117" stroke="#7fb0e0" stroke-width="1"/>
+          <rect x="98" y="121" width="5" height="17" rx="2" fill="#dfe7ec"/>
+          <rect x="107" y="124" width="5" height="22" rx="2" fill="#ffd36b"/>
         </g>
-        <rect x="128" y="408" width="44" height="14" rx="2" fill="#3a2d22"/>
+
+        <!-- clamped current meter -->
+        <rect x="100" y="182" width="10" height="20" rx="3" fill="url(#hm-steel)"/>
+        <path d="M100 186 h-5 M110 186 h5" stroke="#cfd8de" stroke-width="1.2"/>
+
+        <!-- wire-following profiler, crawling -->
+        <g class="hm-wfp">
+          <rect x="98" y="214" width="14" height="26" rx="7" fill="url(#hm-yel)"/>
+          <path d="M98 222 h-6 M112 222 h6" stroke="#e8d98a" stroke-width="1.4"/>
+          <path d="M105 210 v-4 M105 244 v4" stroke="#fff4b8" stroke-width="1.2" opacity=".8"/>
+        </g>
+
+        <!-- ADCP in cage -->
+        <g>
+          <path d="M96 300 L100 286 H110 L114 300 Z" fill="none" stroke="#c7d3db" stroke-width="1.2"/>
+          <rect x="99" y="288" width="12" height="11" rx="2" fill="#e9eef1"/>
+          <path d="M99 288 l3 -4 h6 l3 4" fill="#ffd36b"/>
+        </g>
+
+        <!-- buoyancy floats -->
+        <ellipse cx="105" cy="322" rx="11" ry="13" fill="url(#hm-float)"/>
+        <ellipse cx="105" cy="374" rx="11" ry="13" fill="url(#hm-float)"/>
+
+        <!-- acoustic release -->
+        <rect x="101" y="345" width="8" height="16" rx="2" fill="url(#hm-yel)"/>
+
+        <!-- anchor -->
+        <rect x="96" y="392" width="18" height="6" rx="1.5" fill="#8b97a0"/>
+        <rect x="94" y="398" width="22" height="7" rx="1.5" fill="#6e7a83"/>
+        <rect x="92" y="405" width="26" height="7" rx="1.5" fill="#5b666e"/>
+
         <g class="depth-label">
-          <text x="175" y="125">Met sensors · telemetry</text>
-          <text x="175" y="205">Current meter · T/S</text>
-          <text x="175" y="287">ADCP · O₂ · nutrients</text>
-          <text x="175" y="365">Sediment trap · deep T/S</text>
-          <text x="30" y="60">AIR</text>
-          <text x="30" y="420">SEAFLOOR</text>
+          <line x1="140" y1="40" x2="168" y2="40" stroke="#6fa6bb" stroke-width=".6"/><text x="172" y="43">Met sensors · telemetry</text>
+          <line x1="122" y1="134" x2="168" y2="134" stroke="#6fa6bb" stroke-width=".6"/><text x="172" y="137">Instrument frame · T/S · O₂</text>
+          <line x1="116" y1="192" x2="168" y2="192" stroke="#6fa6bb" stroke-width=".6"/><text x="172" y="195">Current meter</text>
+          <line x1="120" y1="236" x2="168" y2="236" stroke="#6fa6bb" stroke-width=".6"/><text x="172" y="239">Moored profiler</text>
+          <line x1="118" y1="294" x2="168" y2="294" stroke="#6fa6bb" stroke-width=".6"/><text x="172" y="297">ADCP</text>
+          <line x1="120" y1="348" x2="168" y2="348" stroke="#6fa6bb" stroke-width=".6"/><text x="172" y="351">Floats · acoustic release</text>
+          <line x1="122" y1="402" x2="168" y2="402" stroke="#6fa6bb" stroke-width=".6"/><text x="172" y="405">Anchor</text>
+          <text x="10" y="60">AIR</text>
+          <text x="10" y="425">SEAFLOOR</text>
         </g>
-        <path d="M0 425 Q 80 415 150 422 T 300 418 V440 H0z" fill="#2a2018"/>
+        <g mask="url(#hm-fade)"><path d="M0 414 Q 70 408 140 413 T 300 410 V440 H0z" fill="#3a2d22"/>
+        <path d="M0 414 Q 70 408 140 413 T 300 410" stroke="#6b5440" stroke-width="1" fill="none"/></g>
       </svg>
     </div>
   </div>
@@ -384,7 +451,7 @@
     <div class="sec-head reveal">
       <div class="eyebrow">Anatomy of an OceanSITES station</div>
       <h2>Inside a mooring: tap a number to explore.</h2>
-      <p>A typical site pairs a surface buoy mooring with a subsurface "sister" mooring, plus instruments on the seafloor and robotic gliders passing by.</p>
+      <p>A typical site pairs a surface buoy mooring with a subsurface "sister" mooring, plus instruments on the seafloor.</p>
     </div>
     <div class="anat">
       <div class="anat-fig reveal">
@@ -438,15 +505,12 @@
             <path class="ping" d="M560 572 C 520 400, 300 200, 222 74" stroke="#ff8a3d" stroke-width="1.4" stroke-dasharray="4 8" fill="none" opacity=".8"/></g>
           <g><rect x="80" y="580" width="30" height="14" rx="3" fill="#a7e3c3"/><path d="M84 580 v-8 M95 580 v-12 M106 580 v-6" stroke="#a7e3c3" stroke-width="2"/></g>
 
-          <!-- glider -->
-          <g class="bob"><g transform="translate(330,276)"><ellipse cx="0" cy="0" rx="18" ry="4" fill="#fff"/><path d="M-4 0 l-6 -10 h4 l8 10z" fill="#ffd2b3"/><path d="M14 -2 l6 -4" stroke="#fff" stroke-width="1.5"/></g></g>
-
           <!-- HOTSPOTS -->
           <g id="hotspots"></g>
         </svg>
       </div>
       <aside class="anat-panel reveal" aria-live="polite">
-        <div class="num" id="an-num">01 / 11</div>
+        <div class="num" id="an-num">01 / 10</div>
         <h3 id="an-title">Surface buoy</h3>
         <p id="an-text">A self-powered buoy (batteries, sometimes solar panels). Its meteorological sensors feed weather and wave forecasts and are used to compute air–sea exchanges of heat, freshwater, momentum and CO₂. Data go ashore by satellite, often in near real time; GPS tracks the buoy.</p>
         <div class="facts chips" id="an-facts"></div>
@@ -711,7 +775,6 @@
    {x:460,y:300,t:"Moored profiler",d:"A profiler crawls up and down the mooring cable measuring temperature, salinity and currents. It often runs on a sister mooring next to one carrying instruments at fixed depths.",f:["Full-depth profiles","T · S · currents"]},
    {x:590,y:560,t:"Bottom pressure recorder",d:"Sensitive pressure gauges on the seafloor detect passing tsunami waves and send an acoustic alert to the surface buoy, which relays it by satellite.",f:["Tsunami warning"]},
    {x:95,y:552,t:"Seismometer & magnetometer",d:"Seafloor seismometers record earthquakes; magnetometers pick up magnetic changes during quakes.",f:["Geophysics"]},
-   {x:330,y:250,t:"Robotic glider",d:"Gliders dive and surface like Argo floats, but wings and a rudder let them steer along chosen routes. They fix their position by GPS and send data by satellite, and can collect data from subsurface moorings.",f:["Steerable","GPS + satellite"]}
   ];
   const g=document.getElementById('hotspots'); let cur=0;
   H.forEach((h,i)=>{g.insertAdjacentHTML('beforeend',`<g class="hs" data-i="${i}" tabindex="0" role="button" aria-label="${h.t}"><circle class="halo" cx="${h.x}" cy="${h.y}" r="10"/><circle class="ring" cx="${h.x}" cy="${h.y}" r="11"/><text x="${h.x}" y="${h.y+4}" text-anchor="middle">${i+1}</text></g>`)});
