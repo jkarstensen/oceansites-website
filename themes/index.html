@@ -249,6 +249,22 @@ footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
     </figure>
   </section>
 
+
+  <!-- 04b AIR-SEA METRICS -->
+  <section class="metrics" id="air-sea-metrics" aria-labelledby="am-h">
+    <div class="num">04 · in numbers</div>
+    <h3 id="am-h">Surface meteorology in OceanOPS</h3>
+    <p class="dm-sub" id="am-sub">Meteorological and sea-surface sensors registered on OceanSITES moorings.</p>
+    <div class="dm-grid">
+      <div class="dm-card wide"><h4>Which sites can compute air–sea fluxes</h4><div class="mapbox" id="am-map"></div>
+        <div class="legend"><span><i style="background:#00527A"></i>complete suite: wind, air temperature, humidity, sea surface temperature and short- and longwave radiation</span><span><i style="background:#18a6a0"></i>turbulent fluxes only: no radiation registered</span><span><i style="background:#b9c7cf"></i>some meteorological sensors</span><span>circle size: number of deployments with met sensors</span></div></div>
+      <div class="dm-card"><h4>Sites in operation per year</h4><div id="am-years"></div><div class="legend" id="am-years-leg"></div></div>
+      <div class="dm-card"><h4>Registered sensors by variable</h4><div id="am-vars"></div></div>
+      <div class="dm-card wide"><h4>Sites with a complete flux suite on current deployments</h4><div class="scroll"><table class="dm-table" id="am-table"><thead><tr><th>Site</th><th>Country</th><th class="r">Since</th><th class="r">Deployments with complete suite</th><th>Also measured</th></tr></thead><tbody></tbody></table></div></div>
+    </div>
+    <p class="fine" id="am-note"></p>
+  </section>
+
   <!-- 05 DEEP -->
   <section class="mission" id="deep">
     <div class="txt">

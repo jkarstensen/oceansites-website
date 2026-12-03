@@ -203,6 +203,65 @@ for sid, g in ds.groupby('site_id'):
                        variables=sorted(set(x for v in g.variables for x in v))))
 deep['by_site'] = sorted(srows_, key=lambda r: -r['instruments'])
 
+
+# ---------- air-sea flux sensors at the surface ----------
+MET = {'Air temperature': 'Air temperature', 'Relative humidity (with respect to water)': 'Humidity',
+       'Horizontal wind speed at specified distance from reference surface': 'Wind',
+       'Horizontal wind direction at specified distance from reference surface': 'Wind',
+       'Atmospheric pressure': 'Air pressure', 'Downwelling Shortwave Flux In Air': 'Shortwave radiation',
+       'Surface Downwelling Shortwave Flux In Air': 'Shortwave radiation',
+       'Long-wave radiation (downwelling)': 'Longwave radiation', 'Rain': 'Rain', 'pCO2': 'pCO2',
+       'Sea surface temperature': 'Sea surface temperature', 'Sea surface salinity': 'Sea surface salinity'}
+Im = I.drop_duplicates(['id', 'inst_key', 'variable']).copy()
+Im['met'] = Im.variable.map(MET)
+# near-surface ocean temperature (upper 5 m) counts as sea surface temperature
+ns = (Im.variable == 'Ocean temperature') & Im.height.between(-5, 1)
+Im.loc[ns, 'met'] = 'Sea surface temperature'
+Im.loc[(Im.variable == 'pCO2') & (Im.height < -10), 'met'] = None
+Im = Im[Im.met.notna()]
+TURB = {'Wind', 'Air temperature', 'Humidity', 'Sea surface temperature'}
+HEAT = TURB | {'Shortwave radiation', 'Longwave radiation'}
+FULL = HEAT | {'Rain', 'Air pressure'}
+pv = Im.groupby('id').met.agg(lambda s: set(s))
+pf = P_unique.set_index('id')
+def suite(v):
+    return 'full' if FULL <= v else 'heat' if HEAT <= v else 'turbulent' if TURB <= v else 'partial'
+plat = pd.DataFrame(dict(id=pv.index, vars=pv.values))
+plat['suite'] = plat.vars.map(suite)
+plat = plat.merge(P_unique[['id', 'status', 'y0', 'y1']], on='id', how='left')
+RANK = {'partial': 0, 'turbulent': 1, 'heat': 2, 'full': 3}
+ps = I[['id', 'site_id']].drop_duplicates().merge(plat, on='id')
+srow = []
+for sid, g in ps.groupby('site_id'):
+    best = max(g.suite, key=RANK.get)
+    ll = sites.set_index('site_id').loc[sid] if sid in set(sites.site_id) else None
+    srow.append(dict(site_id=int(sid), site=names.get(sid, f'Site {sid}'),
+                     lat=None if ll is None or pd.isna(ll.lat) else float(ll.lat), lon=None if ll is None or pd.isna(ll.lon) else float(ll.lon),
+                     countries=None if ll is None else ll.countries, best_suite=best,
+                     met_platforms=int(g.id.nunique()), heat_platforms=int(g.suite.isin(['heat', 'full']).sum()),
+                     current=int(g.status.isin(CURRENT).sum()), current_heat=int((g.status.isin(CURRENT) & g.suite.isin(['heat', 'full'])).sum()),
+                     first_year=None if g.y0.dropna().empty else int(g.y0.min()), last_year=None if g.y1.dropna().empty else int(g.y1.max()),
+                     variables=sorted(set().union(*g.vars))))
+yrows = []
+for y in range(1980, SNAP_YEAR + 1):
+    a = ps[(ps.y0 <= y) & (ps.y1 >= y)]
+    if not len(a): continue
+    best = a.groupby('site_id').suite.agg(lambda s: max(s, key=RANK.get))
+    yrows.append(dict(year=y, **{k: int((best == k).sum()) for k in ('full', 'heat', 'turbulent', 'partial')}))
+airsea = dict(
+    retrieved=d['retrieved'],
+    met_instruments=int(Im.drop_duplicates(['id', 'inst_key']).shape[0]),
+    met_platforms=int(plat.id.nunique()),
+    sites=len(srow),
+    sites_heat=sum(r['best_suite'] in ('heat', 'full') for r in srow),
+    sites_full=sum(r['best_suite'] == 'full' for r in srow),
+    sites_current_heat=sum(r['current_heat'] > 0 for r in srow),
+    by_variable=[dict(variable=k, instruments=int(v)) for k, v in
+                 Im.drop_duplicates(['id', 'inst_key', 'met']).met.value_counts().items()],
+    by_year=yrows,
+    by_site=sorted(srow, key=lambda r: (-RANK[r['best_suite']], -r['heat_platforms'], -r['met_platforms'])),
+)
+
 meta = dict(retrieved=d['retrieved'], platforms=len(P_unique), sites=len(sites), countries=int(cty.shape[0]),
             ptf_with_instruments=int(I.id.nunique()), instrument_rows=len(I),
             deployments_with_ship=int(E[(E.kind == 'deployment')].ship_code.notna().sum()),
@@ -216,6 +275,8 @@ def records(df):
 for name, df in [('network_yearly', net), ('countries', cty), ('sites', sites), ('site_yearly', site_year), ('site_ships', ships), ('site_variables_sensors', vs)]:
     with open(os.path.join(OUT, f'{name}.json'), 'w') as f:
         json.dump(records(df), f, separators=(',', ':'))
+with open(os.path.join(OUT, 'airsea.json'), 'w') as f:
+    json.dump(airsea, f, indent=1)
 with open(os.path.join(OUT, 'deep.json'), 'w') as f:
     json.dump(deep, f, indent=1)
 with open(os.path.join(OUT, 'meta.json'), 'w') as f:

@@ -153,6 +153,74 @@
     tb.innerHTML = DEEP.by_site.slice(0, 12).map((s) => `<tr><td><a href="../sites/#site=${s.site_id}">${s.site}</a></td><td>${s.countries || ""}</td><td class="r">${fmt(s.instruments)}</td><td class="r">${fmt(s.deepest_m)}</td><td class="r">${s.first_year}–${s.last_year}</td><td class="r">${s.current || "–"}</td></tr>`).join("");
   }
 
+
+  /* ---- 04b air–sea metrics ---- */
+  const SUITE = { full: "Complete suite", heat: "Complete suite", turbulent: "Turbulent only", partial: "Some met sensors" };
+  const SCOL = { full: "#00527A", heat: "#00527A", turbulent: "#18a6a0", partial: "#b9c7cf" };
+  let AS = null;
+  function drawASMap() {
+    const el = document.getElementById("am-map"); if (!el || !AS) return;
+    const { g, proj } = worldMap(el);
+    const tip = tipper(el);
+    const order = { partial: 0, turbulent: 1, heat: 2, full: 2 };
+    const pts = AS.by_site.filter((s) => s.lat != null && s.lon != null).sort((a, b) => order[a.best_suite] - order[b.best_suite]);
+    const r = d3.scaleSqrt([0, d3.max(pts, (d) => d.met_platforms)], [0, 11]);
+    g.append("g").selectAll("circle").data(pts).join("circle")
+      .attr("cx", (d) => proj([d.lon, d.lat])[0]).attr("cy", (d) => proj([d.lon, d.lat])[1]).attr("r", (d) => Math.max(2.5, r(d.met_platforms)))
+      .style("fill", (d) => SCOL[d.best_suite]).style("fill-opacity", 0.85).style("stroke", "#fff").style("stroke-width", 0.8)
+      .on("pointermove", (ev, d) => tip.show(ev, `<b>${d.site}</b> · ${d.countries || ""}<br>${SUITE[d.best_suite]} · ${d.first_year}–${d.last_year}<br>${d.met_platforms} deployments with met sensors${d.current_heat ? `<br>${d.current_heat} current with complete suite` : ""}`))
+      .on("pointerleave", () => tip.hide());
+  }
+  function drawASYears() {
+    const el = document.getElementById("am-years"); if (!el || !AS) return; el.replaceChildren();
+    const K = ["full", "turbulent", "partial"], C = [SCOL.full, SCOL.turbulent, SCOL.partial];
+    const tab = AS.by_year.map((d) => ({ year: d.year, full: d.full + d.heat, turbulent: d.turbulent, partial: d.partial }));
+    const W = Math.max(280, el.clientWidth), H = 220, m = { t: 8, r: 6, b: 24, l: 34 };
+    const st = d3.stack().keys(K)(tab);
+    const x = d3.scaleBand(tab.map((d) => d.year), [m.l, W - m.r]).padding(0.15);
+    const y = d3.scaleLinear([0, d3.max(st[st.length - 1], (d) => d[1])], [H - m.b, m.t]).nice();
+    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("width", "100%");
+    svg.append("g").selectAll("line").data(y.ticks(4)).join("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y).attr("y2", y).attr("stroke", "#e3edf3");
+    svg.append("g").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(0).tickPadding(6)).call((g) => g.select(".domain").remove()).selectAll("text").style("font-size", "11px").style("fill", "#5b6f7c");
+    svg.append("g").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(tab.map((d) => d.year).filter((v) => v % 10 === 0)).tickSize(0).tickPadding(6)).call((g) => g.select(".domain").remove()).selectAll("text").style("font-size", "11px").style("fill", "#5b6f7c");
+    const tip = tipper(el);
+    svg.append("g").selectAll("g").data(st).join("g").style("fill", (d, i) => C[i])
+      .selectAll("rect").data((d) => d).join("rect")
+      .attr("x", (d) => x(d.data.year)).attr("width", x.bandwidth()).attr("y", (d) => y(d[1])).attr("height", (d) => Math.max(0, y(d[0]) - y(d[1])))
+      .on("pointermove", (ev, d) => tip.show(ev, `<b>${d.data.year}</b><br>Complete suite: ${d.data.full}<br>Turbulent only: ${d.data.turbulent}<br>Some met sensors: ${d.data.partial}`))
+      .on("pointerleave", () => tip.hide());
+    document.getElementById("am-years-leg").innerHTML = K.map((k, i) => `<span><i style="background:${C[i]};border-radius:2px"></i>${SUITE[k]}</span>`).join("");
+  }
+  function drawASVars() {
+    const el = document.getElementById("am-vars"); if (!el || !AS) return; el.replaceChildren();
+    const data = AS.by_variable.filter((d) => d.instruments >= 10).map((d) => ({ k: d.variable, v: d.instruments }));
+    const W = Math.max(280, el.clientWidth), bh = 18, gap = 7, l = 178, H = data.length * (bh + gap);
+    const x = d3.scaleLinear([0, d3.max(data, (d) => d.v)], [l, W - 50]);
+    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("width", "100%");
+    const row = svg.selectAll("g").data(data).join("g").attr("transform", (d, i) => `translate(0,${i * (bh + gap)})`);
+    row.append("text").attr("x", l - 8).attr("y", bh / 2 + 4).attr("text-anchor", "end").style("font", "500 12.5px Inter, sans-serif").style("fill", "#0b1e2b").text((d) => d.k);
+    row.append("rect").attr("x", l).attr("width", (d) => x(d.v) - l).attr("height", bh).attr("rx", 4).style("fill", (d) => (/radiation/.test(d.k) ? "#18a6a0" : "#9fcbe0"));
+    row.append("text").attr("x", (d) => x(d.v) + 6).attr("y", bh / 2 + 4).style("font", "500 12px Inter, sans-serif").style("fill", "#5b6f7c").text((d) => fmt(d.v));
+  }
+  function fillASTable() {
+    const tb = document.querySelector("#am-table tbody"); if (!tb || !AS) return;
+    const core = new Set(["Wind", "Air temperature", "Humidity", "Sea surface temperature", "Shortwave radiation", "Longwave radiation"]);
+    const ARRAYS = [[/^T\d/, "TAO/TRITON array, tropical Pacific"], [/^P\d/, "PIRATA array, tropical Atlantic"], [/^R\d|^RAMA/, "RAMA array, Indian Ocean"], [/^NDBP/, "NDBP buoys, Indian Ocean"]];
+    const groups = new Map();
+    AS.by_site.filter((s) => s.current_heat > 0).forEach((s) => {
+      const a = ARRAYS.find(([re]) => re.test(s.site));
+      const key = a ? a[1] : s.site;
+      const g = groups.get(key) || { name: key, link: a ? null : s.site_id, countries: new Set(), first: s.first_year, n: 0, heat: 0, vars: new Set(), one: s };
+      g.n += 1; g.heat += s.heat_platforms; g.first = Math.min(g.first, s.first_year);
+      (s.countries || "").split(/;\s*/).filter(Boolean).forEach((c) => g.countries.add(c));
+      s.variables.filter((v) => !core.has(v)).forEach((v) => g.vars.add(v));
+      groups.set(key, g);
+    });
+    const rows = [...groups.values()].map((g) => (g.n === 1 ? { ...g, name: g.one.site, link: g.one.site_id } : g)).sort((a, b) => a.first - b.first);
+    tb.innerHTML = rows.map((g) => `<tr><td>${g.link != null ? `<a href="../sites/#site=${g.link}">${g.name}</a>` : `${g.name} <span style="color:var(--muted)">(${g.n} moorings)</span>`}</td><td>${[...g.countries].join(", ")}</td><td class="r">${g.first}</td><td class="r">${g.heat}</td><td>${[...g.vars].sort().join(", ")}</td></tr>`).join("");
+  }
+
+
   drawBars();
   d3.json("../sites/data/sites.json").then((d) => {
     sites = d;
@@ -174,5 +242,11 @@
     set("dm-sub", `${fmt(d.deep_instruments)} instrument deployments at ${fmt(d.deep_sites)} sites, down to ${fmt(deepest)} m. ${fmt(d.deep_current)} are on current deployments.`);
     set("dm-note", `Counted from the instrument depths registered in OceanOPS (last update ${d.retrieved.slice(0, 10)}). One instrument deployment is one sensor on one mooring deployment. Only ${pct}% of OceanSITES instruments in OceanOPS have a depth recorded, so all numbers are lower limits; recent years may also be incomplete until metadata are entered. “Current” means OceanOPS status operational, inactive or registered.`);
   }).catch(() => {});
-  let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { drawGOW(); drawTMA(); drawDeepMap(); drawDeepYears(); drawDeepVars(); }, 200); });
+  d3.json("../sites/data/airsea.json").then((d) => {
+    AS = d; drawASMap(); drawASYears(); drawASVars(); fillASTable();
+    const e = (id, v) => { const x = document.getElementById(id); if (x) x.innerHTML = v; };
+    e("am-sub", `${fmt(d.met_instruments)} meteorological and sea-surface sensors on ${fmt(d.met_platforms)} deployments at ${fmt(d.sites)} sites. ${fmt(d.sites_full + d.sites_heat)} sites have had a complete flux suite registered at some time; ${fmt(d.sites_current_heat)} have one on a current deployment.`);
+    e("am-note", `Counted from the sensors registered in OceanOPS (last update ${d.retrieved.slice(0, 10)}). A deployment counts as a complete suite when wind, air temperature, humidity, sea surface temperature (or ocean temperature in the upper 5 m) and short- and longwave radiation are all registered on it; “turbulent only” lacks the radiation sensors. The classes show what is registered, not what is measured: several reference sites known to carry complete flux packages appear here with incomplete sensor lists. “Current” means OceanOPS status operational, inactive or registered.`);
+  }).catch(() => {});
+  let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { drawGOW(); drawTMA(); drawDeepMap(); drawDeepYears(); drawDeepVars(); drawASMap(); drawASYears(); drawASVars(); }, 200); });
 })();
