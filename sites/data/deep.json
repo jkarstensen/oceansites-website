@@ -1,13 +1,13 @@
 {
- "retrieved": "2026-11-23T10:51:47.349Z",
+ "retrieved": "2026-12-03T11:18:57.508877Z",
  "instruments_with_depth": 21705,
  "instruments_total": 44696,
  "deep_instruments": 1199,
  "deep_physical_sensors": 835,
  "deep_platforms": 371,
  "deep_sites": 111,
- "deep_current": 242,
- "deep_operational": 30,
+ "deep_current": 239,
+ "deep_operational": 21,
  "by_depth": [
   {
    "from_m": 2000,
@@ -1164,7 +1164,7 @@
    "countries": "India",
    "instruments": 15,
    "deepest_m": 4000,
-   "current": 3,
+   "current": 0,
    "first_year": 2018,
    "last_year": 2023,
    "variables": [
@@ -1363,7 +1363,7 @@
   },
   {
    "site_id": 106,
-   "site": "MOCHA-BL",
+   "site": "MOCHA-B",
    "lat": 26.492,
    "lon": -76.485,
    "countries": "United States",
@@ -1396,7 +1396,7 @@
   },
   {
    "site_id": 212,
-   "site": "MOCHA-BL",
+   "site": "MOCHA-B",
    "lat": 26.492,
    "lon": -76.485,
    "countries": "United States",

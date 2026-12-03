@@ -1,11 +1,11 @@
 {
- "retrieved": "2026-11-23T10:51:47.349Z",
+ "retrieved": "2026-12-03T11:18:57.508877Z",
  "met_instruments": 16931,
  "met_platforms": 3282,
  "sites": 183,
  "sites_heat": 90,
  "sites_full": 89,
- "sites_current_heat": 51,
+ "sites_current_heat": 50,
  "by_variable": [
   {
    "variable": "Air temperature",
@@ -366,14 +366,14 @@
   },
   {
    "year": 2025,
-   "full": 37,
+   "full": 36,
    "heat": 0,
    "turbulent": 48,
    "partial": 13
   },
   {
    "year": 2026,
-   "full": 51,
+   "full": 50,
    "heat": 0,
    "turbulent": 33,
    "partial": 13
@@ -413,10 +413,10 @@
    "best_suite": "full",
    "met_platforms": 14,
    "heat_platforms": 14,
-   "current": 1,
-   "current_heat": 1,
+   "current": 0,
+   "current_heat": 0,
    "first_year": 2012,
-   "last_year": 2026,
+   "last_year": 2024,
    "variables": [
     "Air pressure",
     "Air temperature",
@@ -3860,7 +3860,7 @@
   },
   {
    "site_id": 191,
-   "site": "R12S81E",
+   "site": "R12S80.5E",
    "lat": -12.0,
    "lon": 81.0,
    "countries": "United States",
