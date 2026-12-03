@@ -6,7 +6,7 @@
 <title>Get OceanSITES data</title>
 <link rel="icon" href="../assets/logo/favicon.ico" sizes="any">
 <link rel="icon" href="../assets/logo/oceansites-mark.svg" type="image/svg+xml">
-<meta name="description" content="Where to download OceanSITES data: the two Global Data Assembly Centres, the NetCDF format documentation, how to contribute data, and the data policy.">
+<meta name="description" content="Where to download OceanSITES data: the global data centres and THREDDS servers, OceanSITES datasets in PANGAEA, the NetCDF format documentation, how to contribute data, and the data policy.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -38,13 +38,30 @@ h3{font-size:17px;font-weight:600;margin:0 0 2px}
 code{font-size:13.5px;background:#e1eef5;border-radius:5px;padding:1px 5px}
 ol.steps{margin:0;padding-left:20px}ol.steps li{margin:6px 0}
 .note{font-size:14px;color:var(--muted);max-width:80ch;margin:12px 0 0}
+.pg-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px}
+.pg-tools select,.pg-tools input{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.pg-tools input{flex:1;min-width:220px}
+.btn{font:inherit;font-size:14px;padding:7px 12px;border:1px solid var(--brand);color:var(--brand);background:#fff;border-radius:8px;cursor:pointer}
+.btn:hover{background:var(--brand);color:#fff}
+.tw{overflow:auto;max-height:560px;border:1px solid var(--line);border-radius:10px;background:#fff}
+table.t{border-collapse:collapse;width:100%;font-size:13.5px}
+table.t th{position:sticky;top:0;background:#f1f7fb;text-align:left;font-weight:600;padding:7px 10px;border-bottom:1px solid var(--line)}
+table.t td{padding:6px 10px;border-top:1px solid #e6eff5;vertical-align:top}
+table.t td.r{text-align:right}
+table.t td:nth-child(3),table.t td:nth-child(4){white-space:nowrap}
+table.t .pp{color:var(--muted);font-size:12.5px;min-width:220px}
+table.t .au{color:var(--muted);font-size:12px}
+table.t .dl a{font-size:12px;font-weight:600;text-decoration:none}
+.more{background:#e1eef5;border-radius:4px;padding:0 4px;cursor:help}
+pre.py{background:#05243a;color:#d6eef8;border-radius:10px;padding:12px 14px;font-size:12.5px;overflow:auto;margin:10px 0 0}
+details.sum summary{cursor:pointer;font-weight:600;margin:0 0 8px}
 footer{max-width:1080px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
 <header class="top"><div class="in">
   <a class="home" href="../" aria-label="OceanSITES home" style="display:flex;align-items:center;gap:8px"><span aria-hidden="true">←</span><img src="../assets/logo/oceansites-logo-horizontal-white.svg" alt="OceanSITES" style="height:34px;width:auto;display:block"></a>
-  <nav><a href="#download">Download</a><a href="#format">Format</a><a href="#contribute">Contribute</a><a href="#policy">Policy</a></nav>
+  <nav><a href="#download">Download</a><a href="#pangaea">PANGAEA</a><a href="#format">Format</a><a href="#contribute">Contribute</a><a href="#policy">Policy</a></nav>
 </div></header>
 
 <main>
@@ -77,6 +94,44 @@ footer{max-width:1080px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
       </div>
     </div>
     <p class="note">To find which sites exist and where they are, see the <a href="../sites/">Sites page</a> or <a href="https://www.ocean-ops.org/board/?t=oceansites">OceanOPS</a>.</p>
+  </section>
+
+  <section id="pangaea">
+    <h2>Data in PANGAEA</h2>
+    <p style="max-width:75ch;margin:0">Many older and project-funded OceanSITES time series were archived in <a href="https://www.pangaea.de">PANGAEA</a>, the World Data Center for environmental data, and are not (yet) at the global data centres. We list <strong id="pg-n">…</strong> PANGAEA datasets at <strong id="pg-s">…</strong> OceanSITES sites, with their time coverage, depth range and parameters. Each has its own DOI.</p>
+    <div class="grid2" style="margin-top:14px">
+      <div class="card">
+        <h3>How to get the data</h3>
+        <ul class="links" style="margin-top:8px">
+          <li><span class="k">Browse</span><span>Every dataset has a DOI landing page with metadata, citation and a download button.</span></li>
+          <li><span class="k">Text file</span><span>Add <code>?format=textfile</code> to a DOI link for the tab-separated data (the TXT links below).</span></li>
+          <li><span class="k">Python</span><span><a href="https://pypi.org/project/pangaeapy/">pangaeapy</a> loads a dataset straight into a pandas DataFrame; R users have <a href="https://docs.ropensci.org/pangaear/">pangaear</a>.</span></li>
+          <li><span class="k">Lists</span><span>Download the list of the datasets you selected (CSV with DOIs and text-file links) and fetch them in a script.</span></li>
+          <li><span class="k">Machines</span><span>PANGAEA metadata are open through <a href="https://wiki.pangaea.de/wiki/OAI-PMH">OAI-PMH</a> and its public Elasticsearch index, which this list was built from. See PANGAEA's guide to <a href="https://wiki.pangaea.de/wiki/Data_Access_and_Reuse">data access and reuse</a>.</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What is included</h3>
+        <p class="hold" style="margin-top:8px">Datasets within about 50 km of an OceanSITES site that come from moorings, sediment traps, current meters and other moored instruments. Ship-based cruise data are left out, with two exceptions: the HOT programme at ALOHA and all observatory data at OBSEA. Global compilations are excluded. The match is by position, so a few datasets near a site may belong to other projects.</p>
+        <p class="note">Metadata retrieved from PANGAEA on <span id="pg-date">…</span>. Missing a dataset? Write to <a href="mailto:projectoffice@oceansites.org">projectoffice@oceansites.org</a>.</p>
+      </div>
+    </div>
+
+    <details class="sum" style="margin-top:18px" open>
+      <summary>Sites with PANGAEA data</summary>
+      <div class="tw" style="max-height:340px"><table class="t"><thead><tr><th>Site</th><th class="r">Datasets</th><th>Years</th><th>Depth</th><th>Main parameters</th></tr></thead><tbody id="pg-sites"></tbody></table></div>
+    </details>
+
+    <div id="pg-list" style="margin-top:18px">
+      <div class="pg-tools" id="pg-app">
+        <select id="pg-site" aria-label="Site"></select>
+        <input id="pg-q" type="search" placeholder="Filter by parameter, title or author, e.g. oxygen, flux, salinity" aria-label="Filter">
+        <button class="btn" id="pg-csv" type="button">Download list (CSV)</button>
+      </div>
+      <p class="note" id="pg-info" style="margin:0 0 8px"></p>
+      <div class="tw"><table class="t"><thead><tr><th>Site</th><th>Dataset</th><th>Period</th><th>Depth</th><th>Parameters</th><th>Data</th></tr></thead><tbody id="pg-rows"></tbody></table></div>
+      <pre class="py" id="pg-py"></pre>
+    </div>
   </section>
 
   <section id="format">
@@ -118,6 +173,7 @@ footer{max-width:1080px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
     </div>
   </section>
 </main>
+<script src="pangaea.js"></script>
 
 <footer>OceanSITES Project Office · <a href="mailto:projectoffice@oceansites.org">projectoffice@oceansites.org</a></footer>
 </body>
