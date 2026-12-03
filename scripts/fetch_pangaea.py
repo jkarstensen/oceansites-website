@@ -54,8 +54,7 @@ def keep(name, x):
     m = lst(x.get('agg-method'))
     if name == 'OBSEA':
         return True
-    if name == 'ALOHA' and (any('HOT' in v for v in m) or
-                            re.search('HOT|ALOHA', ' '.join(lst(x.get('agg-campaign')) + lst(x.get('agg-project'))))):
+    if name == 'ALOHA' and any('HOT' in v for v in m):  # HOT programme data (JGOFS/HOT methods)
         return True
     strong = any(STRONG.search(v) and not NOT_MOORED.search(v) for v in m)
     ship = any(SHIP.search(v) for v in m)
