@@ -50,6 +50,14 @@ figcaption{font-size:13.5px;color:var(--muted);margin-top:10px;line-height:1.5}
 .tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 6px 20px rgba(11,30,43,.15);border-radius:8px;padding:6px 9px;font-size:12.5px;white-space:nowrap;z-index:5}
 .mapbox{position:relative}
 @media(max-width:900px){.mission{grid-template-columns:1fr;gap:24px}.mission.flip .txt{order:0}figure{position:static}.top nav{display:none}}
+.design{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:-24px 0 0;padding:0 0 48px}
+.dcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.dcard h3{margin:0 0 4px;font-size:13px;font-family:var(--mono);font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.dcard .sub{margin:0 0 10px;font-size:14px;color:var(--muted)}
+.dcard ul{margin:0;padding-left:18px;color:#2a4152;font-size:15px}.dcard li{margin:7px 0}
+.dcard.wide{grid-column:1/-1}
+.dcard figure{position:static;border:0;padding:0;margin-top:6px}
+@media(max-width:900px){.design{grid-template-columns:1fr}}
 .metrics{padding:8px 0 56px;scroll-margin-top:70px}
 .metrics h3{font-family:var(--serif);font-weight:400;font-size:26px;margin:6px 0 4px}
 .dm-sub{color:var(--muted);margin:0 0 18px}
@@ -166,13 +174,62 @@ footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
       <figcaption>OceanSITES sites by length of record (first to last year with a registered platform). Source: OceanOPS platform metadata, updated daily.</figcaption>
     </figure>
   </section>
+    <div class="design">
+      <div class="dcard"><h3>Product portfolio</h3><p class="sub">What the Global Ocean Watch delivers</p><ul>
+        <li><b>Indicators for the high seas (BBNJ):</b> ecosystem, biogeochemical, physical and anthropogenic indicators that support the new agreement on marine biodiversity beyond national jurisdiction, including its priority areas for protection.</li>
+        <li><b>Climate change in vulnerable regions:</b> long records at the gateways to the polar oceans, where change is fastest and reaches the deep ocean first.</li>
+        <li><b>Climate reference records:</b> multidisciplinary time series to detect trends, test satellites and models and anchor other networks.</li>
+      </ul></div>
+      <div class="dcard"><h3>Observing approach</h3><p class="sub">How the sites are chosen and equipped</p><ul>
+        <li><b>Representative sites:</b> stations placed in regions that stand for larger areas, such as biogeochemical provinces, subtropical gyres and subpolar seas.</li>
+        <li><b>Polar gateways:</b> sites where water enters and leaves the Arctic and Southern Ocean.</li>
+        <li><b>Full set of variables:</b> physics, biogeochemistry, biodiversity and omics (DNA-based methods), measured together so that indicators can be built from them.</li>
+      </ul></div>
+      <div class="dcard wide"><h3>Example: an ecosystem reference site</h3>
+        <figure>
+          <svg viewBox="0 0 900 330" role="img" aria-labelledby="ecot"><title id="ecot">What a multidisciplinary reference site measures, after the Southern Ocean Time Series (SOTS)</title>
+            <defs><marker id="ae" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0a5a85"/></marker>
+              <linearGradient id="ew" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e3f3fa"/><stop offset="1" stop-color="#bfe0ef"/></linearGradient></defs>
+            <rect x="0" y="0" width="900" height="60" fill="#f4f9fc"/>
+            <rect x="0" y="60" width="900" height="270" fill="url(#ew)"/>
+            <path d="M0 60 Q 30 54 60 60 T 120 60 T 180 60 T 240 60 T 300 60 T 360 60 T 420 60 T 480 60 T 540 60 T 600 60 T 660 60 T 720 60 T 780 60 T 840 60 T 900 60" stroke="#3d8fbf" stroke-width="1.6" fill="none"/>
+            <g transform="translate(866,30)"><circle r="12" fill="#ffd36b"/><g stroke="#f2b84b" stroke-width="2"><path d="M0 -20V-16M0 16V20M-20 0H-16M16 0H20M-14 -14l3 3M11 11l3 3M-14 14l3 -3M11 -11l3 -3"/></g></g>
+            <text x="834" y="25" text-anchor="end" class="fig-text">shortwave and longwave radiation</text><text x="834" y="42" text-anchor="end" class="fig-text">evaporation and precipitation</text>
+            <path d="M26 12 V 70" stroke="#0a5a85" stroke-width="2" marker-end="url(#ae)"/><path d="M38 70 V 12" stroke="#0a5a85" stroke-width="2" marker-end="url(#ae)"/>
+            <text x="52" y="25" class="fig-text" font-weight="600">CO₂ exchange</text><text x="52" y="42" class="fig-label">pCO₂ in air and water, pH</text>
+            <g class="fig-label" text-anchor="middle">
+              <text x="165" y="96">nitrate sensor</text><text x="165" y="111">sampler: N, P, Si, alkalinity, DIC</text><text x="165" y="126">trace metals: Fe, Zn</text>
+              <text x="430" y="96">fluorescence, backscatter, light (PAR)</text><text x="430" y="111">O₂ and N₂ gas: net community production</text><text x="430" y="126">samples for microscopy and DNA</text>
+              <text x="735" y="111">multi-frequency acoustics</text>
+            </g>
+            <g class="fig-text">
+              <rect x="117" y="145" width="96" height="44" rx="10" fill="#fff" stroke="#3d8fbf"/><text x="165" y="172" text-anchor="middle" font-weight="600">Nutrients</text>
+              <rect x="375" y="145" width="110" height="44" rx="10" fill="#fff" stroke="#18a6a0"/><text x="430" y="172" text-anchor="middle" font-weight="600">Phytoplankton</text>
+              <rect x="680" y="145" width="110" height="44" rx="10" fill="#fff" stroke="#18a6a0"/><text x="735" y="172" text-anchor="middle" font-weight="600">Zooplankton</text>
+              <rect x="535" y="232" width="96" height="40" rx="10" fill="#fff" stroke="#7a6a55"/><text x="583" y="257" text-anchor="middle" font-weight="600">Detritus</text>
+            </g>
+            <g stroke="#0a5a85" stroke-width="1.8" fill="none">
+              <path d="M213 167 H 371" marker-end="url(#ae)"/><path d="M485 167 H 676" marker-end="url(#ae)"/>
+              <path d="M460 189 L 548 230" marker-end="url(#ae)"/><path d="M720 189 L 620 230" marker-end="url(#ae)"/>
+              <path d="M583 272 V 322" marker-end="url(#ae)"/>
+            </g>
+            <path d="M0 210 Q 60 202 120 212 T 240 208 T 360 214 T 480 206 T 680 212 T 900 208" stroke="#0b1e2b" stroke-width="1.2" stroke-dasharray="5 4" fill="none"/>
+            <text x="20" y="232" class="fig-label">mixed layer depth</text>
+            <text x="572" y="306" text-anchor="end" class="fig-label">sediment traps: export flux</text>
+            <text x="886" y="256" text-anchor="end" class="fig-label">winds, waves, currents,</text><text x="886" y="272" text-anchor="end" class="fig-label">temperature and salinity profiles</text>
+          </svg>
+          <figcaption>One mooring site can follow the flow of carbon and nutrients from the air above the sea surface through the plankton food web to the deep ocean. Schematic after the instrumentation of the Southern Ocean Time Series (SOTS), Australia.</figcaption>
+        </figure>
+      </div>
+    </div>
+
 
   <!-- 03 TRANSPORT -->
   <section class="mission" id="transport">
     <div class="txt">
       <div class="num">03</div>
       <h2>Ocean transport arrays</h2>
-      <p>Lines of moorings across ocean basins, straits and boundary currents measure how much water, heat, freshwater and carbon the ocean moves. They show how the large-scale circulation changes, which ocean models and climate projections need to get right.</p>
+      <p>Lines of moorings across ocean basins, straits, deep passages and boundary currents measure how much water, heat, freshwater and carbon the ocean moves. They show how the large-scale circulation changes, which ocean models and climate projections need to get right.</p>
       <p><b>Atlantic.</b> Trans-basin arrays now monitor the Atlantic Meridional Overturning Circulation (AMOC) continuously, from SAMBA at 34.5°S through 11°S, MOVE at 16°N, RAPID–MOCHA–WBTS at 26.5°N and NOAC at 47°N, to OSNAP in the subpolar North Atlantic and the Greenland–Scotland Ridge (Frajka-Williams et al., 2019).</p>
       <p><b>Pacific.</b> The East Australian Current array at about 27°S, run by IMOS and CSIRO, spans the western boundary current from the continental slope to the abyssal plain. Its velocity, temperature and salinity products cover 2012–2022 (Sloyan et al., 2024).</p>
       <p><b>Gulf of Mexico.</b> The Canek mooring array, started in 1999, measures the flow through the Yucatan Channel that feeds the Loop Current. Pressure-sensing inverted echo sounders there may help predict how far the Loop Current extends into the Gulf (Manta et al., 2026).</p>
@@ -185,9 +242,22 @@ footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
     </div>
     <figure>
       <div class="mapbox" id="map-tma" aria-label="Map of ocean transport arrays"></div>
-      <figcaption>Transport arrays named on this page (positions approximate). Atlantic overturning arrays in dark blue, boundary-current arrays in teal.</figcaption>
+      <div class="legend"><span><i style="background:#00527A;border-radius:2px;height:4px;vertical-align:2px"></i>overturning arrays</span><span><i style="background:#18a6a0;border-radius:2px;height:4px;vertical-align:2px"></i>boundary currents</span><span><i style="background:#6b6b1f"></i>straits</span><span><i style="background:#9b2fae"></i>deep passages</span></div>
+      <figcaption>Overturning and boundary-current arrays named on this page, with examples of straits and deep passages where transports have been measured with moorings. Positions approximate; hover for names.</figcaption>
     </figure>
   </section>
+    <div class="design">
+      <div class="dcard"><h3>Product portfolio</h3><p class="sub">What the transport arrays deliver</p><ul>
+        <li><b>Meridional transports:</b> time series of how much volume, heat, salt (freshwater), carbon, nutrients and other dissolved substances the ocean carries north or south across a basin.</li>
+        <li><b>Transports through straits and passages:</b> the same quantities for the narrow gateways between ocean basins and the deep passages that carry bottom water.</li>
+      </ul></div>
+      <div class="dcard"><h3>Observing approach</h3><p class="sub">Three kinds of arrays</p><ul>
+        <li><b>Major straits and passages:</b> the gateways to the Arctic and the marginal seas, the Indonesian Throughflow and the deep passages of the abyssal circulation.</li>
+        <li><b>Overturning arrays:</b> trans-basin lines that measure the full overturning circulation, as in the Atlantic.</li>
+        <li><b>Western and eastern boundary currents:</b> the narrow, fast currents at the edges of the basins. Many are part of the overturning arrays.</li>
+      </ul></div>
+    </div>
+
 
   <!-- 04 AIR-SEA -->
   <section class="mission flip" id="air-sea">
@@ -248,6 +318,20 @@ footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
       <figcaption>Heat, freshwater and momentum fluxes measured at a surface mooring (top) and the typical systematic error of their long-term averages (bottom), from the review by Cronin et al. (2019).</figcaption>
     </figure>
   </section>
+    <div class="design">
+      <div class="dcard"><h3>Product portfolio</h3><p class="sub">What the flux reference sites deliver</p><ul>
+        <li><b>Model bias detection:</b> reference fluxes that reveal systematic errors in weather and climate models, reanalyses and satellite flux products.</li>
+        <li><b>Weather forecasting:</b> real-time surface data sent over the WMO Global Telecommunication System (GTS) for numerical weather prediction.</li>
+        <li><b>CO₂ flux:</b> long pCO₂ and pH records. Data from 40 surface buoys already show the rise of ocean carbon from human emissions at several sites (Sutton et al., 2019).</li>
+      </ul></div>
+      <div class="dcard"><h3>Observing approach</h3><p class="sub">Where the reference sites are</p><ul>
+        <li><b>Tropical moored arrays:</b> TAO/TRITON in the Pacific, PIRATA in the Atlantic and RAMA in the Indian Ocean.</li>
+        <li><b>Flux reference sites in key regimes:</b> the stratus cloud decks of the eastern boundaries, the western boundary currents with their large heat loss, and the Southern Ocean.</li>
+        <li><b>Joint operation with the atmosphere:</b> joint operations with GRUAN, the GCOS Reference Upper-Air Network, are anticipated, linking the ocean surface to atmospheric profiles at the same places.</li>
+      </ul>
+      <div class="more" style="margin-top:12px"><a href="https://doi.org/10.5194/essd-11-421-2019">Sutton et al. (2019): pCO₂ and pH time series from 40 surface buoys →</a></div></div>
+    </div>
+
 
 
   <!-- 04b AIR-SEA METRICS -->
@@ -279,12 +363,6 @@ footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
         <div class="fact"><div class="v" id="d-cur">–</div><div class="l">on current deployments</div></div>
       </div>
       <p class="fine" id="d-note" style="font-size:13.5px;color:var(--muted)"></p>
-      <p>These records serve three purposes:</p>
-      <ul class="list">
-        <li><b>Climate:</b> detecting warming, freshening and oxygen and carbon changes in deep and bottom waters.</li>
-        <li><b>Models:</b> model drift in the deep ocean limits how well ocean models monitor and forecast; long deep records test and constrain them.</li>
-        <li><b>Biodiversity:</b> the BBNJ High Seas Treaty entered into force on 17 January 2026. Protecting deep-sea life beyond national jurisdiction depends on long-term reference data on the deep environment.</li>
-      </ul>
       <p>OceanSITES works with the GOOS Deep Ocean Observing Strategy (DOOS), which aims for a globally integrated deep observing network, with emphasis below 2000 m.</p>
       <div class="more">
         <a href="https://doi.org/10.3389/fmars.2019.00241">Levin et al. (2019): Global observing needs in the deep ocean →</a>
@@ -329,6 +407,24 @@ footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
       <figcaption>Most profiling floats stop at about 2000 m; moorings and seafloor instruments cover the half of the ocean below. Schematic, depths to scale.</figcaption>
     </figure>
   </section>
+    <div class="design">
+      <div class="dcard"><h3>Product portfolio</h3><p class="sub">Why observe below 2000 m</p><ul>
+        <li><b>Heat storage:</b> the deep ocean takes up a large share of the excess heat trapped by greenhouse gases. Tracking deep warming shows the true pace of climate change and helps project sea-level rise.</li>
+        <li><b>Carbon sequestration:</b> cold, dense waters carry carbon dioxide from the surface into the deep ocean and store it for centuries to millennia. Deep records show whether this natural sink is changing.</li>
+        <li><b>Biodiversity and discovery:</b> the bathypelagic and abyssal zones are the largest living space on Earth, yet most species there are undescribed. Long-term reference data also support protection under the BBNJ High Seas Treaty, in force since 17 January 2026.</li>
+        <li><b>Medical and industrial value:</b> deep-sea organisms make unusual enzymes and compounds to survive high pressure, cold and darkness, which have led to advances in medicine and biotechnology.</li>
+        <li><b>Natural hazards:</b> earthquakes, submarine landslides and volcanic activity can trigger tsunamis. Deep-ocean sensors improve early warning and help map tectonic risks.</li>
+        <li><b>Models:</b> drift in the deep ocean limits how well models monitor and forecast; long deep records test and constrain them.</li>
+        <li><b>A historical blind spot:</b> the deep ocean has always been the least observed part of the climate system.</li>
+      </ul></div>
+      <div class="dcard"><h3>Observing approach</h3><p class="sub">Building on the existing sites</p><ul>
+        <li><b>Add deep instruments to existing observatories:</b> extend Global Ocean Watch sites, air–sea flux reference sites and transport arrays to the full water column, rather than building separate deep sites.</li>
+        <li><b>Core variables:</b> temperature, salinity, pressure, currents and oxygen, with sediment traps and biological sensors where possible.</li>
+        <li><b>Calibration:</b> deep sensors need very high accuracy; the deep T/S challenge includes shared calibration and intercalibration between sites.</li>
+        <li><b>Coordination with DOOS:</b> the GOOS Deep Ocean Observing Strategy, which aims for an integrated deep observing network.</li>
+      </ul></div>
+    </div>
+
 
 
   <!-- 05b DEEP METRICS -->

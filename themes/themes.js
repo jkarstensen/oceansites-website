@@ -59,12 +59,20 @@
     { n: "NOAC 47°N", kind: 0, line: [[-50, 47], [-38, 47]], lab: [-36, 46] },
     { n: "OSNAP", kind: 0, line: [[-56, 52.5], [-48, 60.5], [-44, 60], [-30, 58], [-6, 57]], lab: [-28, 54.5] },
     { n: "Greenland–Scotland Ridge", kind: 0, line: [[-30, 67], [-14, 65], [-7, 62], [-4, 59]], lab: [-1, 64] },
-    { n: "East Australian Current", kind: 1, line: [[153.6, -27.3], [155.4, -27.3]], lab: [93, -38], pt: true },
-    { n: "Canek · Yucatan Channel", kind: 1, line: [[-86.8, 21.6], [-85, 21.9]], lab: [-109, 33], pt: true },
+    { n: "East Australian Current", kind: 1, line: [[153.6, -27.3], [155.4, -27.3]], lab: [96, -45], pt: true },
+    { n: "Canek · Yucatan Channel", kind: 1, line: [[-86.8, 21.6], [-85, 21.9]], lab: [-132, 3], pt: true },
+  ];
+  // straits (0) and deep passages (1): examples with moored transport records, positions approximate
+  const GATES = [
+    ["Bering Strait", 0, -168.9, 65.8], ["Fram Strait", 0, 0, 78.8], ["Davis Strait", 0, -58, 66.8], ["Denmark Strait", 0, -27, 66.2],
+    ["Faroe–Shetland Channel", 0, -4, 61], ["Strait of Gibraltar", 0, -5.9, 35.9], ["Mozambique Channel", 0, 40.5, -17],
+    ["Lombok Strait", 0, 115.8, -8.6], ["Ombai Strait", 0, 125, -8.4], ["Timor Passage", 0, 122, -11.3], ["Drake Passage", 0, -63, -58],
+    ["Faroe Bank Channel", 1, -8.4, 61.4], ["Charlie-Gibbs Fracture Zone", 1, -35, 52.6], ["Romanche Fracture Zone", 1, -14, -0.2],
+    ["Vema Channel", 1, -39.3, -31.2], ["Samoan Passage", 1, -168.7, -9.5], ["Amirante Passage", 1, 52.5, -9], ["Kane Gap", 1, -17.5, 9.5],
   ];
   function drawTMA() {
     const el = document.getElementById("map-tma"); if (!el) return;
-    const { svg, g, proj, W } = worldMap(el, { lonMin: -110, lonMax: 175, latMin: -50, latMax: 72 });
+    const { svg, g, proj, W } = worldMap(el, { lonMin: -180, lonMax: 180, latMin: -62, latMax: 82 });
     const tip = tipper(el);
     const C = ["#00527A", "#18a6a0"];
     const ln = d3.line();
@@ -81,6 +89,11 @@
         .style("font", `500 ${W < 520 ? 9 : 10.5}px Inter, sans-serif`).style("fill", "#0b1e2b")
         .style("paint-order", "stroke").style("stroke", "#d6e9f3").style("stroke-width", 3);
     });
+    const GC = ["#6b6b1f", "#9b2fae"];
+    g.append("g").selectAll("circle").data(GATES).join("circle")
+      .attr("cx", (d) => proj([d[2], d[3]])[0]).attr("cy", (d) => proj([d[2], d[3]])[1]).attr("r", W < 520 ? 3.6 : 4.6)
+      .style("fill", (d) => GC[d[1]]).style("stroke", "#fff").style("stroke-width", 1.2)
+      .on("pointermove", (ev, d) => tip.show(ev, `<b>${d[0]}</b><br>${d[1] ? "deep passage" : "strait"}`)).on("pointerleave", () => tip.hide());
   }
 
   /* ---- 04 Air–sea: typical error bars (Cronin et al. 2019, Table 2; after Colbo & Weller 2009) ---- */
