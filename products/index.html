@@ -42,20 +42,53 @@ code{font-size:13.5px}
 .where{color:var(--muted);font-size:14px;margin:0 0 12px}
 .go{margin:0;font-weight:600}.go .host{font-weight:400;font-size:13px;color:var(--muted);margin-left:6px}
 .hold{font-size:14.5px;margin:12px 0 0}
+.eov-wrap{display:grid;grid-template-columns:1fr;gap:14px}
+#eov-flow{min-width:0;overflow-x:auto}
+#eov-info{font-size:14.5px;min-height:96px;background:#f4f9fc}
+#eov-info h3{margin:0 0 4px}#eov-info p{margin:8px 0}#eov-info ul{margin:6px 0;padding-left:18px}
+#eov-info .tag{color:var(--muted);font-size:13px;margin:0 0 8px}
+.loc{font-size:12px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted);margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:14px 0 0}
+.steps div{background:#f4f9fc;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
+.steps b{display:block;font-size:13px;color:var(--brand);margin-bottom:2px}
 footer{max-width:1080px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
 <header class="top"><div class="in">
   <a class="home" href="../" aria-label="OceanSITES home" style="display:flex;align-items:center;gap:8px"><span aria-hidden="true">←</span><img src="../assets/logo/oceansites-logo-horizontal-white.svg" alt="OceanSITES" style="height:34px;width:auto;display:block"></a>
-  <nav><a href="#amoc">AMOC transports</a><a href="#arrays">Arrays</a><a href="#estimates">Estimates</a><a href="#use">Use</a><a href="#software">Software</a></nav>
+  <nav><a href="#eov">EOVs</a><a href="#amoc">AMOC transports</a><a href="#arrays">Arrays</a><a href="#estimates">Estimates</a><a href="#use">Use</a><a href="#software">Software</a></nav>
 </div></header>
 
 <main>
   <header>
     <h1>Products</h1>
-    <p class="lede">Derived, analysis-ready products built from OceanSITES moorings and related observations, starting with transport time series of the Atlantic overturning circulation.</p>
+    <p class="lede">Derived, analysis-ready products built from OceanSITES moorings and related observations: Essential Ocean Variables with documented uncertainties, and transport time series of the Atlantic overturning circulation.</p>
   </header>
+
+  <section id="eov">
+    <h2>Essential Ocean Variables</h2>
+    <p class="sub">The first product of a mooring is not a raw sensor record but an <b>Essential Ocean Variable (EOV)</b>, as defined by the Global Ocean Observing System (GOOS). Many EOVs are also <b>Essential Climate Variables (ECVs)</b> of the Global Climate Observing System. An EOV combines several measurements: almost always a position in the water column (pressure or depth) plus the quantity itself, and for some EOVs many more. Ocean surface stress, for example, comes either from turbulent fluxes measured directly or from wind, surface current and a chosen drag coefficient.</p>
+    <div class="steps">
+      <div><b>1 · Instruments</b>One instrument often measures several quantities: an SBE37 MicroCAT records temperature, conductivity and pressure.</div>
+      <div><b>2 · Measured quantities</b>Each quantity has its own standard operating procedure (SOP) or best practice, and its own uncertainty, ideally traceable to a reference standard.</div>
+      <div><b>3 · EOVs and ECVs</b>The EOV combines the quantities it needs and carries the combined uncertainty, so users know how far to trust it.</div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <div class="eov-wrap">
+        <div id="eov-flow" aria-label="Flow diagram from instruments to Essential Ocean Variables"></div>
+        <aside class="card" id="eov-info" style="padding:16px 18px"></aside>
+      </div>
+      <div class="legend">
+        <span><i style="background:#0a5a85"></i>subsurface</span><span><i style="background:#18a6a0"></i>surface</span><span><i style="background:#7a6a55"></i>seafloor</span>
+        <span><i style="background:#1f3f8f"></i>physical EOV</span><span><i style="background:#e8892b"></i>biogeochemical EOV</span>
+        <span><i style="background:#fff;border:2px dashed #e5604f"></i>also an ECV</span>
+      </div>
+      <p class="note">Hover over a box or click it to follow its connections. Measured quantities to EOVs: OceanSITES EOV mapping. The direct turbulent-flux route to surface stress and heat flux is added as the alternative to the bulk formulae. Instruments are typical classes on OceanSITES moorings, with the number of matching sensors registered in <a href="https://www.ocean-ops.org">OceanOPS</a>. EOV list and ECV status: <a href="https://goosocean.org/eov">GOOS</a> and <a href="https://doi.org/10.3389/fmars.2026.1737002">the GOOS EOV review (Frontiers in Marine Science, 2026)</a>. Biological and ecosystem EOVs, inorganic carbon and other biogeochemical EOVs will follow.</p>
+    </div>
+  </section>
 
   <section id="amoc">
     <h2>Atlantic overturning and transport time series</h2>
@@ -141,5 +174,7 @@ move  = read.move()     # 16°N</code></pre>
 </main>
 
 <footer>Product list from <a href="https://github.com/AMOCcommunity/amocatlas">AMOCatlas</a> (MIT licence), December 2026. Each dataset keeps its own licence and citation.</footer>
+<script src="../sites/vendor/d3.min.js"></script>
+<script src="eov.js"></script>
 </body>
 </html>
