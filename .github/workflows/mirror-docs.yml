@@ -17,7 +17,7 @@ jobs:
             [ -z "$url" ] && continue
             rel=$(python3 -c "import sys,urllib.parse;print(urllib.parse.unquote(sys.argv[1].split('/oceansites/',1)[1]))" "$url")
             mkdir -p "assets/docs/$(dirname "$rel")"
-            if curl -fsSL --retry 3 -o "assets/docs/$rel" "$url"; then echo "OK   $rel"; else echo "FAIL $url"; rm -f "assets/docs/$rel"; fi
+            sleep 3; if curl -fsSL --retry 5 --retry-delay 5 -A "Mozilla/5.0 (OceanSITES website mirror)" -o "assets/docs/$rel" "$url"; then echo "OK   $rel"; else echo "FAIL $url"; rm -f "assets/docs/$rel"; fi
           done < scripts/mirror_docs.txt
       - name: Commit
         run: |
