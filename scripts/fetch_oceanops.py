@@ -27,6 +27,7 @@ INCLUDE = [
     "program.nameShort", "program.country.name", "ptfModel.name", "ptfModel.ptfType.name",
     {"sitePtfs": ["siteId"]}, {"ptfVariables": ["serialNo", "height"]},
     "ptfVariables.variable.name", "ptfVariables.sensorModel.name",
+    "networkPtfs.network.nameShort",
 ]
 PAGE = 500
 

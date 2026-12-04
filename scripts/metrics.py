@@ -63,8 +63,9 @@ for p in d['platforms']:
     y1 = year(p.get('endingDate')) or year(rt.get('startDate')) or (SNAP_YEAR if st in CURRENT else y0)
     prog = p.get('program') or {}
     sites = [x['siteId'] for x in p.get('sitePtfs') or []] or [None]
+    nets = sorted({((n.get('network') or {}).get('nameShort') or '') for n in p.get('networkPtfs') or []} - {'', 'OceanSITES', 'Eulerian'})
     for sid in sites:
-        P.append(dict(id=p['id'], site_id=sid, status=st, y0=y0, y1=y1, lat=de.get('lat'), lon=de.get('lon'),
+        P.append(dict(id=p['id'], site_id=sid, status=st, y0=y0, y1=y1, lat=de.get('lat'), lon=de.get('lon'), nets=nets,
                       country=(prog.get('country') or {}).get('name') or 'unknown', programme=prog.get('nameShort') or 'unknown',
                       ptype=((p.get('ptfModel') or {}).get('ptfType') or {}).get('name') or 'unknown'))
     for kind, ev, yy in (('deployment', de, y0), ('recovery', rt, year(rt.get('startDate')))):
@@ -283,6 +284,33 @@ with open(os.path.join(OUT, 'airsea.json'), 'w') as f:
     json.dump(airsea, f, indent=1)
 with open(os.path.join(OUT, 'deep.json'), 'w') as f:
     json.dump(deep, f, indent=1)
+
+# ---------- design goals: per-site networks, disciplines and transport arrays ----------
+BGC = {'Oxygen, dissolved', 'pCO2', 'pH', 'NO3- (nitrate)', 'Nutrient concentration', 'PO4= (phosphate)', 'NO2- (nitrite)',
+       'SiO3= (metasilicate)', 'Total alkalinity (TA)', 'Chlorophyll concentration', 'Fluorescence (DOM)', 'Bisulfide',
+       'Total Dissolved Gas Pressure', 'Sea water oxidation', 'Ocean suspended sediments concentration', 'Particle size',
+       'Particle settling velocity', 'Backscatter', 'Diffuse attenuation coefficient (DAC), turbidity'}
+BIO = {'Plankton', 'Video footage', 'Ambient noise/sound'}
+# OceanOPS network tags that mark transport arrays, by kind
+T_KIND = [('strait', {'DAVIS STRAIT', 'BERING STRAIT', 'DENMARKSTRAIT', 'ASOF', 'NACLIM', 'THOR', 'INDONESIAN THROUGHFLOW', 'INSTANT'}),
+          ('overturning', {'RAPID-MOC', 'MOVE', 'OSNAP', 'WBTS', 'OVIDE'}),
+          ('boundary', {'EAST AUSTRALIAN CURRENT'}),
+          ('transport', {'OS-TRANSPORT'})]
+goals = []
+for sid, g in P.groupby('site_id'):
+    nets = collections.Counter(n for ns in g.nets for n in ns)
+    vars_ = set(I[I.site_id == sid].variable)
+    kind = next((k for k, tags in T_KIND if tags & set(nets)), None)
+    goals.append(dict(site_id=int(sid), site=names[sid],
+                      lat=round(float(g.lat.median()), 3) if g.lat.notna().any() else None,
+                      lon=round(float(g.lon.median()), 3) if g.lon.notna().any() else None,
+                      first_year=int(g.y0.min()) if g.y0.notna().any() else None,
+                      last_year=int(g.y1.max()) if g.y1.notna().any() else None,
+                      current=int(g.status.isin(CURRENT).sum()), platforms=int(g.id.nunique()),
+                      networks=[k for k, _ in nets.most_common()],
+                      bgc=sorted(vars_ & BGC), bio=sorted(vars_ & BIO), transport=kind))
+with open(os.path.join(OUT, 'goals.json'), 'w') as f:
+    json.dump(goals, f, separators=(',', ':'))
 with open(os.path.join(OUT, 'meta.json'), 'w') as f:
     json.dump(meta, f, indent=1)
 print(json.dumps(meta, indent=1))
