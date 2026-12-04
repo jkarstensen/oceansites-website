@@ -35,10 +35,28 @@
   /* ---- 02 Global Ocean Watch: sites by record length ---- */
   let sites = [];
   const col = (n) => (n >= 20 ? "#00527A" : n >= 10 ? "#18a6a0" : "#9fcbe0");
+  let GOALS = null, gowView = "disc";
+  const DCOL = { phys: "#9fcbe0", bgc: "#18a6a0", bio: "#c2410c" };
   function drawGOW() {
     const el = document.getElementById("map-gow"); if (!el) return;
     const { g, proj } = worldMap(el);
     const tip = tipper(el);
+    const leg = document.getElementById("gow-leg"), cap = document.getElementById("gow-cap");
+    if (gowView === "disc" && GOALS) {
+      const lvl = (d) => (d.bio.length ? "bio" : d.bgc.length ? "bgc" : "phys");
+      const pts = GOALS.filter((d) => d.lat != null && d.lon != null).map((d) => ({ ...d, l: lvl(d) }))
+        .sort((a, b) => ["phys", "bgc", "bio"].indexOf(a.l) - ["phys", "bgc", "bio"].indexOf(b.l));
+      const n = (k) => pts.filter((d) => d.l === k).length;
+      g.append("g").selectAll("circle").data(pts).join("circle")
+        .attr("cx", (d) => proj([d.lon, d.lat])[0]).attr("cy", (d) => proj([d.lon, d.lat])[1])
+        .attr("r", (d) => (d.l === "phys" ? 2.6 : 4.2))
+        .style("fill", (d) => DCOL[d.l]).style("stroke", (d) => (d.current ? "#05243a" : "#fff")).style("stroke-width", (d) => (d.current ? 1.1 : 0.6))
+        .on("pointermove", (ev, d) => tip.show(ev, `<b>${d.site}</b> · ${d.first_year}–${d.last_year}${d.bgc.length ? `<br>Biogeochemistry: ${d.bgc.join(", ")}` : ""}${d.bio.length ? `<br>Biology: ${d.bio.join(", ")}` : ""}${!d.bgc.length && !d.bio.length ? "<br>Physical and meteorological sensors" : ""}`))
+        .on("pointerleave", () => tip.hide());
+      leg.innerHTML = `<span><i style="background:${DCOL.phys}"></i>physics only (${n("phys")})</span><span><i style="background:${DCOL.bgc}"></i>with biogeochemistry (${n("bgc")})</span><span><i style="background:${DCOL.bio}"></i>with biology or acoustics (${n("bio")})</span><span><i style="background:#fff;border:1.5px solid #05243a"></i>platform in water or planned</span>`;
+      cap.textContent = "OceanSITES sites by the disciplines of the sensors registered in OceanOPS. Biogeochemistry: oxygen, carbon, nutrients, optics, particle flux. Biology: plankton samplers, cameras, passive acoustics. Many sites take samples that are not registered as sensors, so the multidisciplinary sites are undercounted.";
+      return;
+    }
     const pts = sites.filter((s) => s.lat != null && s.lon != null && s.first_year)
       .map((s) => ({ ...s, n: (s.last_year || s.first_year) - s.first_year + 1 }))
       .sort((a, b) => a.n - b.n);
@@ -48,7 +66,12 @@
       .style("fill", (d) => col(d.n)).style("stroke", "#fff").style("stroke-width", 0.6)
       .on("pointermove", (ev, d) => tip.show(ev, `<b>${d.site}</b><br>${d.first_year}–${d.last_year} · ${d.n} years<br>${d.countries || ""}`))
       .on("pointerleave", () => tip.hide());
+    leg.innerHTML = '<span><i style="background:#9fcbe0"></i>under 10 years</span><span><i style="background:#18a6a0"></i>10–20 years</span><span><i style="background:#00527A"></i>20 years or more</span>';
+    cap.textContent = "OceanSITES sites by length of record (first to last year with a registered platform). Source: OceanOPS platform metadata, updated daily.";
   }
+  document.querySelectorAll("#ocean-watch .seg button").forEach((b) => b.addEventListener("click", () => {
+    gowView = b.dataset.v; document.querySelectorAll("#ocean-watch .seg button").forEach((x) => x.classList.toggle("on", x === b)); drawGOW();
+  }));
 
   /* ---- 03 Transport arrays ---- */
   const ARR = [
@@ -62,38 +85,31 @@
     { n: "East Australian Current", kind: 1, line: [[153.6, -27.3], [155.4, -27.3]], lab: [96, -45], pt: true },
     { n: "Canek · Yucatan Channel", kind: 1, line: [[-86.8, 21.6], [-85, 21.9]], lab: [-132, 3], pt: true },
   ];
-  // straits (0) and deep passages (1): examples with moored transport records, positions approximate
-  const GATES = [
-    ["Bering Strait", 0, -168.9, 65.8], ["Fram Strait", 0, 0, 78.8], ["Davis Strait", 0, -58, 66.8], ["Denmark Strait", 0, -27, 66.2],
-    ["Faroe–Shetland Channel", 0, -4, 61], ["Strait of Gibraltar", 0, -5.9, 35.9], ["Mozambique Channel", 0, 40.5, -17],
-    ["Lombok Strait", 0, 115.8, -8.6], ["Ombai Strait", 0, 125, -8.4], ["Timor Passage", 0, 122, -11.3], ["Drake Passage", 0, -63, -58],
-    ["Faroe Bank Channel", 1, -8.4, 61.4], ["Charlie-Gibbs Fracture Zone", 1, -35, 52.6], ["Romanche Fracture Zone", 1, -14, -0.2],
-    ["Vema Channel", 1, -39.3, -31.2], ["Samoan Passage", 1, -168.7, -9.5], ["Amirante Passage", 1, 52.5, -9], ["Kane Gap", 1, -17.5, 9.5],
-  ];
+  const TCOL = { overturning: "#0a5a85", strait: "#c27c0e", boundary: "#18a6a0", transport: "#8fa3ad" };
+  const TNAME = { overturning: "overturning array", strait: "strait or passage", boundary: "boundary current", transport: "transport site" };
   function drawTMA() {
     const el = document.getElementById("map-tma"); if (!el) return;
-    const { svg, g, proj, W } = worldMap(el, { lonMin: -180, lonMax: 180, latMin: -62, latMax: 82 });
+    const { g, proj, W } = worldMap(el, { lonMin: -180, lonMax: 180, latMin: -62, latMax: 82 });
     const tip = tipper(el);
-    const C = ["#00527A", "#18a6a0"];
     const ln = d3.line();
     ARR.forEach((a) => {
-      const pts = a.line.map((p) => proj(p));
-      g.append("path").attr("d", ln(pts)).style("fill", "none").style("stroke", C[a.kind]).style("stroke-width", 3.2).style("stroke-linecap", "round")
-        .on("pointermove", (ev) => tip.show(ev, `<b>${a.n}</b>`)).on("pointerleave", () => tip.hide());
-      if (a.pt) {
-        const [x, y] = pts[0];
-        g.append("circle").attr("cx", x).attr("cy", y).attr("r", 7).style("fill", "none").style("stroke", C[a.kind]).style("stroke-width", 1.6);
-      }
+      g.append("path").attr("d", ln(a.line.map((p) => proj(p)))).style("fill", "none").style("stroke", "#0a5a85").style("stroke-opacity", 0.28).style("stroke-width", 6).style("stroke-linecap", "round");
       const [lx, ly] = proj(a.lab);
       g.append("text").attr("x", lx).attr("y", ly).text(a.n)
-        .style("font", `500 ${W < 520 ? 9 : 10.5}px Inter, sans-serif`).style("fill", "#0b1e2b")
+        .style("font", `500 ${W < 520 ? 8.5 : 9.5}px Inter, sans-serif`).style("fill", "#33505f")
         .style("paint-order", "stroke").style("stroke", "#d6e9f3").style("stroke-width", 3);
     });
-    const GC = ["#6b6b1f", "#9b2fae"];
-    g.append("g").selectAll("circle").data(GATES).join("circle")
-      .attr("cx", (d) => proj([d[2], d[3]])[0]).attr("cy", (d) => proj([d[2], d[3]])[1]).attr("r", W < 520 ? 3.6 : 4.6)
-      .style("fill", (d) => GC[d[1]]).style("stroke", "#fff").style("stroke-width", 1.2)
-      .on("pointermove", (ev, d) => tip.show(ev, `<b>${d[0]}</b><br>${d[1] ? "deep passage" : "strait"}`)).on("pointerleave", () => tip.hide());
+    if (!GOALS) return;
+    const pts = GOALS.filter((d) => d.transport && d.lat != null && d.lon != null);
+    const order = ["transport", "boundary", "strait", "overturning"];
+    pts.sort((a, b) => order.indexOf(a.transport) - order.indexOf(b.transport));
+    g.append("g").selectAll("circle").data(pts).join("circle")
+      .attr("cx", (d) => proj([d.lon, d.lat])[0]).attr("cy", (d) => proj([d.lon, d.lat])[1]).attr("r", W < 520 ? 3 : 3.6)
+      .style("fill", (d) => TCOL[d.transport]).style("stroke", (d) => (d.current ? "#05243a" : "#fff")).style("stroke-width", (d) => (d.current ? 1.2 : 0.7))
+      .on("pointermove", (ev, d) => tip.show(ev, `<b>${d.site}</b> · ${TNAME[d.transport]}<br>${d.first_year}–${d.last_year} · ${d.platforms} deployments<br>${d.networks.filter((n) => !/^(DBCP|MBN|EOOS|ATLANTOS)$/.test(n)).slice(0, 4).join(", ")}`))
+      .on("pointerleave", () => tip.hide());
+    const c = (k) => pts.filter((d) => d.transport === k).length;
+    document.getElementById("tma-cap").textContent = `${pts.length} OceanSITES sites tagged as transport moorings in OceanOPS: ${c("overturning")} in overturning arrays, ${c("strait")} in straits and passages, ${c("boundary")} in boundary-current arrays and ${c("transport")} other transport sites. Shaded lines show the arrays named on this page. Hover for names.`;
   }
 
   /* ---- 04 Air–sea: typical error bars (Cronin et al. 2019, Table 2; after Colbo & Weller 2009) ---- */
@@ -243,7 +259,7 @@
     document.getElementById("f-active").textContent = fmt(d.filter((s) => (s.last_year || 0) >= 2025).length);
     drawGOW();
   }).catch(() => {});
-  drawTMA();
+  d3.json("../sites/data/goals.json").then((d) => { GOALS = d; drawGOW(); drawTMA(); }).catch(() => { gowView = "rec"; drawGOW(); drawTMA(); });
   d3.json("../sites/data/deep.json").then((d) => {
     const set = (id, v) => { const e = document.getElementById(id); if (e) e.innerHTML = v; };
     set("d-inst", fmt(d.deep_instruments)); if (d.by_deployment_year.length) set("d-inst-l", `instrument deployments below 2000 m since ${d.by_deployment_year[0].year}`); set("d-sites", fmt(d.deep_sites)); set("d-cur", fmt(d.deep_current));
