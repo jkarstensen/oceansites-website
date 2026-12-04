@@ -525,8 +525,7 @@
         <div class="ctrl">
           <button class="tog" data-s="OPERATIONAL"><span class="dot" style="background:var(--live)"></span>In water</button>
           <button class="tog" data-s="REGISTERED"><span class="dot" style="background:var(--plan)"></span>Planned</button>
-          <button class="tog" data-s="INACTIVE"><span class="dot" style="background:#8fa3ad"></span>Data retrieved</button>
-          <button class="tog off" data-s="CLOSED"><span class="dot" style="background:var(--off)"></span>Historical</button>
+          <button class="tog" data-s="RETRIEVED"><span class="dot" style="background:#8fa3ad"></span>Data retrieved</button>
           <input id="q" type="search" placeholder="Search name, programme, network, country…" aria-label="Search platforms">
           <button class="dl" id="dl" title="Download the platforms currently shown as CSV">CSV ↓</button>
         </div>
@@ -855,11 +854,12 @@
     const API='https://www.ocean-ops.org/api/1/data/platform';
     const INC=["ref","name","endingDate","ptfStatus.name","ptfDepl.lat","ptfDepl.lon","ptfDepl.deplDate","ptfDepl.maxMooringDepth","program.nameShort","program.country.name","ptfModel.name","networkPtfs.network.nameShort","networkPtfs.network.name"];
     const url=statusClause=>API+'?exp='+encodeURIComponent(JSON.stringify(["networkPtfs.network.name='OceanSITES' and "+statusClause]))+'&include='+encodeURIComponent(JSON.stringify(INC));
-    const COL={OPERATIONAL:'#3ddc97',REGISTERED:'#f2b84b',INACTIVE:'#8fa3ad',CLOSED:'#e5604f'};
-    const LAB={OPERATIONAL:'In water',REGISTERED:'Planned',INACTIVE:'Data retrieved',CLOSED:'Historical'};
-    const on=new Set(['OPERATIONAL','REGISTERED','INACTIVE']);
+    const COL={OPERATIONAL:'#3ddc97',REGISTERED:'#f2b84b',RETRIEVED:'#8fa3ad'};
+    const LAB={OPERATIONAL:'In water',REGISTERED:'Planned',RETRIEVED:'Data retrieved'};
+    const ST=x=>(x==='INACTIVE'||x==='CLOSED')?'RETRIEVED':x;  // OceanOPS inactive and closed both mean the mooring is recovered
+    const on=new Set(['OPERATIONAL','REGISTERED','RETRIEVED']);
     const msg=document.getElementById('map-msg');
-    let all=[], closedLoaded=false, progFilter=null, netFilter=null, group='prog', shown=[];
+    let all=[], progFilter=null, netFilter=null, group='prog', shown=[];
     const SKIPNET=new Set(['OceanSITES']);
     if(!window.L){msg.textContent='Map library could not load.';fallback();return;}
     document.getElementById('osmap').innerHTML='';
@@ -869,7 +869,7 @@
     const layer=L.layerGroup().addTo(map);
     const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
     const d=t=>t?t.slice(0,10):'–';
-    const norm=p=>{const de=p.ptfDepl||{};let lon=de.lon;if(lon>180)lon-=360;return{ref:p.ref,name:p.name||p.ref,status:(p.ptfStatus||{}).name||'',lat:de.lat,lon,depl:de.deplDate,end:p.endingDate,depth:de.maxMooringDepth,prog:(p.program||{}).nameShort||'–',country:((p.program||{}).country||{}).name||'–',model:(p.ptfModel||{}).name||'–',nets:(p.networkPtfs||[]).map(n=>n.network||{}).filter(n=>n.nameShort&&!SKIPNET.has(n.nameShort)).map(n=>n.nameShort),netNames:Object.fromEntries((p.networkPtfs||[]).map(n=>n.network||{}).filter(n=>n.nameShort).map(n=>[n.nameShort,n.name||n.nameShort]))}};
+    const norm=p=>{const de=p.ptfDepl||{};let lon=de.lon;if(lon>180)lon-=360;return{ref:p.ref,name:p.name||p.ref,status:ST((p.ptfStatus||{}).name||''),lat:de.lat,lon,depl:de.deplDate,end:p.endingDate,depth:de.maxMooringDepth,prog:(p.program||{}).nameShort||'–',country:((p.program||{}).country||{}).name||'–',model:(p.ptfModel||{}).name||'–',nets:(p.networkPtfs||[]).map(n=>n.network||{}).filter(n=>n.nameShort&&!SKIPNET.has(n.nameShort)).map(n=>n.nameShort),netNames:Object.fromEntries((p.networkPtfs||[]).map(n=>n.network||{}).filter(n=>n.nameShort).map(n=>[n.nameShort,n.name||n.nameShort]))}};
     function fallback(){document.getElementById('osmap').innerHTML='<img src="https://www.ocean-ops.org/share/OceanSITES/maps/OS_STATUS.png" alt="OceanSITES status map" style="width:100%;height:100%;object-fit:contain">';}
     async function load(clause){const r=await fetch(url(clause));if(!r.ok)throw new Error(r.status);return (await r.json()).data.map(norm).filter(p=>p.lat!=null&&p.lon!=null);}
     function popup(p){return `<div class="pp"><h4>${esc(p.name)}</h4><div class="st" style="color:${COL[p.status]||'#888'}">${esc(LAB[p.status]||p.status)}</div><table>
@@ -882,10 +882,11 @@
       const q=document.getElementById('q').value.trim().toLowerCase();
       shown=all.filter(p=>on.has(p.status)&&(!progFilter||p.prog===progFilter)&&(!netFilter||p.nets.includes(netFilter))&&(!q||(p.name+' '+p.prog+' '+p.country+' '+p.ref+' '+p.nets.join(' ')).toLowerCase().includes(q)));
       layer.clearLayers();
-      // draw closed first so current platforms sit on top
-      [...shown].sort((a,b)=>(a.status==='CLOSED')===(b.status==='CLOSED')?0:a.status==='CLOSED'?-1:1).forEach(p=>{
-        const c=p.status==='CLOSED';
-        L.circleMarker([p.lat,p.lon],{radius:c?3:5.5,color:c?COL.CLOSED:'#fff',weight:c?0:1.2,fillColor:COL[p.status]||'#888',fillOpacity:c?.45:.95}).bindPopup(()=>popup(p)).addTo(layer);
+      // draw retrieved first so platforms in water sit on top
+      const RANK={RETRIEVED:0,REGISTERED:1,OPERATIONAL:2};
+      [...shown].sort((a,b)=>(RANK[a.status]??0)-(RANK[b.status]??0)).forEach(p=>{
+        const c=p.status==='RETRIEVED';
+        L.circleMarker([p.lat,p.lon],{radius:c?4:5.5,color:'#fff',weight:c?.6:1.2,fillColor:COL[p.status]||'#888',fillOpacity:c?.7:.95}).bindPopup(()=>popup(p)).addTo(layer);
       });
       const pc={},nm={};
       if(group==='prog') shown.forEach(p=>pc[p.prog]=(pc[p.prog]||0)+1);
@@ -898,14 +899,12 @@
     function counts(cur){
       const set=(id,v)=>{const e=document.getElementById(id);e.textContent=v;e.classList.remove('sk')};
       set('c-op',cur.filter(p=>p.status==='OPERATIONAL').length);set('c-reg',cur.filter(p=>p.status==='REGISTERED').length);
-      set('c-in',cur.filter(p=>p.status==='INACTIVE').length);set('c-cty',new Set(cur.map(p=>p.country)).size);set('c-prog',new Set(cur.map(p=>p.prog)).size);
+      set('c-in',cur.filter(p=>p.status==='RETRIEVED').length);set('c-cty',new Set(cur.map(p=>p.country)).size);set('c-prog',new Set(cur.map(p=>p.prog)).size);
       document.getElementById('src').textContent='Source: OceanOPS API · loaded '+new Date().toLocaleString();
     }
     document.querySelectorAll('.tog').forEach(b=>b.addEventListener('click',async()=>{
       const s=b.dataset.s; if(on.has(s)){on.delete(s);b.classList.add('off');render();return;}
       on.add(s);b.classList.remove('off');
-      if(s==='CLOSED'&&!closedLoaded){msg.style.display='block';msg.textContent='Loading historical deployments…';
-        try{all=all.concat(await load("ptfStatus.name='CLOSED'"));closedLoaded=true;}catch(e){msg.textContent='Could not load historical deployments.';return;}}
       render();}));
     document.getElementById('q').addEventListener('input',render);
     document.getElementById('progs').addEventListener('click',e=>{const li=e.target.closest('li');if(!li||li.dataset.p===undefined)return;if(li.dataset.g==='net')netFilter=li.dataset.p||null;else progFilter=li.dataset.p||null;render();});
@@ -915,7 +914,7 @@
       const cols=['ref','name','status','prog','nets','country','model','lat','lon','depl','end','depth'];
       const csv=[['ref','name','status','programme','networks','country','platform_model','lat','lon','deployed','ended','max_depth_m'].join(',')].concat(shown.map(p=>cols.map(c=>'"'+String(Array.isArray(p[c])?p[c].join('; '):c==='status'?(LAB[p[c]]||p[c]):(p[c]??'')).replace(/"/g,'""')+'"').join(','))).join('\n');
       const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='oceansites_platforms.csv';a.click();});
-    load("ptfStatus.name in ('OPERATIONAL','REGISTERED','INACTIVE')").then(cur=>{all=cur;counts(cur);render();})
+    load("ptfStatus.name in ('OPERATIONAL','REGISTERED','INACTIVE','CLOSED')").then(cur=>{all=cur;counts(cur);render();})
       .catch(()=>{msg.textContent='Live data unavailable. Showing the static status map.';fallback();});
   })();
 </script>
