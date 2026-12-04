@@ -1,0 +1,27 @@
+name: Mirror OceanSITES documents from ocean-ops.org (one-off)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download documents into assets/docs
+        run: |
+          while read -r url; do
+            [ -z "$url" ] && continue
+            rel=$(python3 -c "import sys,urllib.parse;print(urllib.parse.unquote(sys.argv[1].split('/oceansites/',1)[1]))" "$url")
+            mkdir -p "assets/docs/$(dirname "$rel")"
+            if curl -fsSL --retry 3 -o "assets/docs/$rel" "$url"; then echo "OK   $rel"; else echo "FAIL $url"; rm -f "assets/docs/$rel"; fi
+          done < scripts/mirror_docs.txt
+      - name: Commit
+        run: |
+          git config user.name "oceansites-metrics-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add assets/docs
+          git diff --cached --quiet || (git commit -m "Mirror OceanSITES documents from ocean-ops.org" && git push)
