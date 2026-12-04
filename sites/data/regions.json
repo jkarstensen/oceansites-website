@@ -28,6 +28,20 @@
   ]
  },
  {
+  "id": "mediterranean",
+  "name": "Mediterranean & Black Sea",
+  "basin": "Atlantic",
+  "zone": "Marginal seas",
+  "lat_min": 30,
+  "lat_max": 47,
+  "lon_ranges": [
+   [
+    -6,
+    42
+   ]
+  ]
+ },
+ {
   "id": "subpolar_north_atlantic",
   "name": "Subpolar North Atlantic",
   "basin": "Atlantic",
@@ -51,7 +65,7 @@
   "lon_ranges": [
    [
     -98,
-    20
+    -6
    ]
   ]
  },

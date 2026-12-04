@@ -129,47 +129,139 @@
   }
 
   // ---------- region map ----------
-  function drawMap() {
-    const el = $('region_map'); el.replaceChildren();
-    const W = Math.max(300, el.clientWidth), H = Math.round((84 + 78) * W / 360);
-    const proj = d3.geoEquirectangular().scale(W / (2 * Math.PI)).translate([W / 2, 84 * W / 360]);
-    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
-      .attr('aria-label', 'World map of OceanSITES sites grouped into ocean regions; choose a region or a site');
-    svg.append('rect').attr('width', W).attr('height', H).style('fill', '#d6e9f3');
-    const tip = tipper(el);
-    const reg = curRegion();
-    const cnt = d3.rollup(D.siteRegions, (v) => v.length, (d) => d.region_id);
-    D.regions.forEach((r) => r.lon_ranges.forEach(([a, b]) => {
-      const [x0, y0] = proj([a, r.lat_max]), [x1, y1] = proj([b, r.lat_min]);
-      svg.append('rect').attr('x', x0).attr('y', y0).attr('width', Math.max(0, x1 - x0)).attr('height', Math.max(0, y1 - y0))
-        .style('fill', r.id === reg ? COL[1] : COL[0]).style('fill-opacity', r.id === reg ? 0.28 : 0.07)
-        .style('stroke', '#fff').style('stroke-width', 1.5).style('cursor', 'pointer')
-        .on('pointermove', (ev) => tip.show(ev, [[r.name], ['Sites', String(cnt.get(r.id) || 0)], ['Click', 'show its sites']]))
-        .on('pointerleave', () => tip.hide())
-        .on('click', () => selectRegion(r.id));
-    }));
+  // Equirectangular map cut at 20°E, so its east and west edges fall on land (Africa, Europe, Antarctica)
+  // and the Pacific is whole. The Mediterranean gets its own panel; the main map can be zoomed.
+  const CUT = 20, LAT_TOP = 84, LAT_BOT = -78;
+  const MED = {lon0: -7, lon1: 43, lat0: 29.5, lat1: 47.5};
+  let zoomT = null, medT = null;
+  function landPaths(g, X, Y, copies, W, land) {
     const line = d3.line();
-    svg.append('g').style('pointer-events', 'none').selectAll('path').data(window.OSM_LAND || []).join('path')
-      .attr('d', (f) => { const pts = []; for (let i = 0; i < f.length; i += 2) pts.push(proj([f[i], f[i + 1]])); return line(pts) + 'Z'; })
-      .style('fill', 'var(--land)').style('stroke', 'none');
-    const dots = D.siteRegions.filter((d) => d.lat != null && d.lon != null)
-      .sort((a, b) => (a.region_id === reg) - (b.region_id === reg) || (a.site_id === state.site) - (b.site_id === state.site));
-    svg.append('g').selectAll('circle').data(dots).join('circle')
-      .attr('cx', (d) => proj([d.lon, d.lat])[0]).attr('cy', (d) => proj([d.lon, d.lat])[1])
-      .attr('r', (d) => (d.site_id === state.site ? 7 : d.region_id === reg ? 4 : 2.5))
+    const ds = (land || window.OSM_LAND || []).map((f) => {
+      const pts = []; let prev = null;
+      for (let i = 0; i < f.length; i += 2) {
+        let x = X(f[i]);
+        if (prev != null) { while (x - prev > W / 2) x -= W; while (prev - x > W / 2) x += W; }
+        pts.push([x, Y(f[i + 1])]); prev = x;
+      }
+      return line(pts) + 'Z';
+    });
+    copies.forEach((dx) => g.append('g').attr('transform', `translate(${dx},0)`).style('pointer-events', 'none')
+      .selectAll('path').data(ds).join('path').attr('d', (d) => d).style('fill', 'var(--land)').style('stroke', 'none'));
+  }
+  function dotStyle(sel, reg, k) {
+    sel.attr('r', (d) => (d.site_id === state.site ? 7 : d.region_id === reg ? 4 : 2.6) / k)
+      .style('stroke-width', (d) => (d.site_id === state.site ? 2 : 0.8) / k);
+  }
+  function drawDots(g, dots, X, Y, reg, tip, k) {
+    const c = g.append('g').selectAll('circle').data(dots).join('circle')
+      .attr('cx', (d) => X(d.lon)).attr('cy', (d) => Y(d.lat))
       .style('fill', (d) => (d.site_id === state.site ? COL[1] : d.region_id === reg ? COL[0] : '#9aa7ae'))
-      .style('stroke', (d) => (d.site_id === state.site ? 'var(--ink)' : '#fff')).style('stroke-width', (d) => (d.site_id === state.site ? 2 : 0.8))
+      .style('stroke', (d) => (d.site_id === state.site ? 'var(--ink)' : '#fff'))
       .style('cursor', 'pointer')
       .on('pointermove', (ev, d) => tip.show(ev, [[d.site], ['Region', d.region], ['Platforms', fmt(d.platforms)]]))
       .on('pointerleave', () => tip.hide())
       .on('click', (ev, d) => selectSite(d.site_id));
-    D.regions.forEach((r) => {
-      if (W < 560 && r.id !== reg) return;
-      const [a, b] = r.lon_ranges.reduce((m, x) => (x[1] - x[0] > m[1] - m[0] ? x : m), [0, 0]);
-      const [x, y] = proj([(a + b) / 2, (Math.max(r.lat_min, -78) + Math.min(r.lat_max, 84)) / 2]);
-      svg.append('text').attr('class', 'rl').attr('x', x).attr('y', y).attr('text-anchor', 'middle').attr('dy', '0.35em')
-        .style('font-weight', r.id === reg ? 600 : 400).text(`${r.name} · ${cnt.get(r.id) || 0}`);
+    dotStyle(c, reg, k); return c;
+  }
+  function addZoom(svg, g, wrap, W, H, onZoom) {
+    const zoom = d3.zoom().scaleExtent([1, 10]).translateExtent([[0, 0], [W, H]])
+      .filter((ev) => (ev.type === 'wheel' ? ev.ctrlKey || ev.metaKey : !ev.button))
+      .on('zoom', (ev) => { g.attr('transform', ev.transform); onZoom(ev.transform); });
+    svg.call(zoom).on('dblclick.zoom', null);
+    const ctl = wrap.append('div').attr('class', 'zctl');
+    [['+', 'Zoom in', () => svg.transition().duration(250).call(zoom.scaleBy, 2)],
+     ['−', 'Zoom out', () => svg.transition().duration(250).call(zoom.scaleBy, 0.5)],
+     ['⟲', 'Reset view', () => svg.transition().duration(250).call(zoom.transform, d3.zoomIdentity)]]
+      .forEach(([t, l, f]) => ctl.append('button').attr('type', 'button').attr('aria-label', l).attr('title', l).text(t).on('click', f));
+    return zoom;
+  }
+  function declutter(texts, keepFirst) {
+    const placed = [];
+    texts.each(function () {
+      const b = this.getBBox(); const hit = placed.some((p) => b.x < p.x + p.width && b.x + b.width > p.x && b.y < p.y + p.height && b.y + b.height > p.y);
+      this.style.display = hit ? 'none' : null; if (!hit) placed.push(b);
     });
+  }
+  function drawMap() {
+    const el = $('region_map'); el.replaceChildren();
+    const W = Math.max(300, el.clientWidth), kx = W / 360, H = Math.round((LAT_TOP - LAT_BOT) * kx);
+    const X = (lon) => ((((lon - CUT) % 360) + 360) % 360) * kx;
+    const Y = (lat) => (LAT_TOP - lat) * kx;
+    const wrap = d3.select(el).append('div').style('position', 'relative');
+    const svg = wrap.append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').style('display', 'block').style('touch-action', 'none')
+      .attr('aria-label', 'World map of OceanSITES sites grouped into ocean regions; choose a region or a site');
+    svg.append('rect').attr('width', W).attr('height', H).style('fill', '#d6e9f3');
+    const g = svg.append('g');
+    const tip = tipper(el);
+    const reg = curRegion();
+    const cnt = d3.rollup(D.siteRegions, (v) => v.length, (d) => d.region_id);
+    const boxes = (gg, Xf, Yf, copies, only) => D.regions.forEach((r) => {
+      if (only && !only(r)) return;
+      r.lon_ranges.forEach(([a, b]) => copies.forEach((dx) => {
+        const lt = Math.min(r.lat_max, LAT_TOP), lb = Math.max(r.lat_min, LAT_BOT);
+        gg.append('rect').attr('x', Xf(a) + dx).attr('y', Yf(lt)).attr('width', Math.max(0, (b - a) * kx))
+          .attr('height', Math.max(0, Yf(lb) - Yf(lt)))
+          .style('fill', r.id === reg ? COL[1] : COL[0]).style('fill-opacity', r.id === reg ? 0.28 : 0.07)
+          .style('stroke', '#fff').style('stroke-width', 1.5).attr('vector-effect', 'non-scaling-stroke').style('cursor', 'pointer')
+          .on('pointermove', (ev) => tip.show(ev, [[r.name], ['Sites', String(cnt.get(r.id) || 0)], ['Click', 'show its sites']]))
+          .on('pointerleave', () => tip.hide())
+          .on('click', () => selectRegion(r.id));
+      }));
+    });
+    boxes(g, X, Y, [0, -W]);
+    landPaths(g, X, Y, [0, -W, W], W);
+    const dots = D.siteRegions.filter((d) => d.lat != null && d.lon != null)
+      .sort((a, b) => (a.region_id === reg) - (b.region_id === reg) || (a.site_id === state.site) - (b.site_id === state.site));
+    const k0 = zoomT ? zoomT.k : 1;
+    const circ = drawDots(g, dots, X, Y, reg, tip, k0);
+    // region labels at the middle of their widest stretch of ocean
+    const labs = g.append('g');
+    D.regions.forEach((r) => {
+      if (r.id === 'mediterranean') return;
+      const segs = r.lon_ranges.map(([a, b]) => [X(a), X(a) + (b - a) * kx]).sort((p, q) => p[0] - q[0]);
+      const m = []; segs.forEach((sg) => { const l = m[m.length - 1]; if (l && sg[0] <= l[1] + 1) l[1] = Math.max(l[1], sg[1]); else m.push(sg.slice()); });
+      const best = m.reduce((p, q) => (q[1] - q[0] > p[1] - p[0] ? q : p));
+      let x = (best[0] + best[1]) / 2; if (x > W) x -= W;
+      const y = Y((Math.max(r.lat_min, LAT_BOT) + Math.min(r.lat_max, LAT_TOP)) / 2);
+      labs.append('text').attr('class', 'rl').attr('x', x).attr('y', y).attr('text-anchor', 'middle').attr('dy', '0.35em')
+        .style('font-weight', r.id === reg ? 600 : 400).style('display', W < 560 && r.id !== reg ? 'none' : null)
+        .text(`${r.name} · ${cnt.get(r.id) || 0}`);
+    });
+    const zm = addZoom(svg, g, wrap, W, H, (t) => {
+      zoomT = t; dotStyle(circ, reg, t.k);
+      labs.selectAll('text').style('font-size', `${12 / t.k}px`).style('stroke-width', `${3 / t.k}px`);
+    });
+    if (zoomT) svg.call(zm.transform, zoomT);
+    wrap.append('div').attr('class', 'zhint').text('Zoom with the + and − buttons, by pinching or with Ctrl/⌘ + scroll; drag to pan. The same works on the Mediterranean map.');
+
+    // Mediterranean & Black Sea panel
+    const mw = W, mk = mw / (MED.lon1 - MED.lon0), mh = Math.round((MED.lat1 - MED.lat0) * mk);
+    const MX = (lon) => (lon - MED.lon0) * mk, MY = (lat) => (MED.lat1 - lat) * mk;
+    const box = d3.select(el).append('div').attr('class', 'medbox');
+    box.append('div').attr('class', 'medh').text(`Mediterranean & Black Sea · ${cnt.get('mediterranean') || 0} sites`);
+    const mwrap = box.append('div').style('position', 'relative');
+    const ms = mwrap.append('svg').attr('width', '100%').attr('viewBox', `0 0 ${mw} ${mh}`).style('display', 'block').style('touch-action', 'none')
+      .attr('role', 'img').attr('aria-label', 'Map of OceanSITES sites in the Mediterranean and Black Sea');
+    ms.append('rect').attr('width', mw).attr('height', mh).style('fill', '#d6e9f3');
+    const mg = ms.append('g');
+    const mr = D.regions.find((r) => r.id === 'mediterranean');
+    if (mr) mg.append('rect').attr('x', MX(mr.lon_ranges[0][0])).attr('y', MY(mr.lat_max)).attr('width', MX(mr.lon_ranges[0][1]) - MX(mr.lon_ranges[0][0])).attr('height', MY(mr.lat_min) - MY(mr.lat_max))
+      .style('fill', mr.id === reg ? COL[1] : COL[0]).style('fill-opacity', mr.id === reg ? 0.2 : 0.07);
+    landPaths(mg, MX, MY, [0], 1e9, window.MED_LAND);
+    const mtip = tipper(mwrap.node());
+    const md = dots.filter((d) => d.lon >= MED.lon0 && d.lon <= MED.lon1 && d.lat >= MED.lat0 && d.lat <= MED.lat1);
+    const mc = drawDots(mg, md, MX, MY, reg, mtip, 1);
+    const order = [...md].sort((p, q) => (q.site_id === state.site) - (p.site_id === state.site) || q.platforms - p.platforms);
+    const mt = mg.append('g').style('pointer-events', 'none').selectAll('text').data(order).join('text').attr('class', 'rl')
+      .attr('x', (d) => MX(d.lon) + 7).attr('y', (d) => MY(d.lat)).attr('dy', '0.35em')
+      .style('font-size', '11px').style('font-weight', (d) => (d.site_id === state.site ? 600 : 400)).text((d) => d.site);
+    declutter(mt);
+    const mz = addZoom(ms, mg, mwrap, mw, mh, (t) => {
+      medT = t; dotStyle(mc, reg, t.k);
+      mt.attr('x', (d) => MX(d.lon) + 7 / t.k).style('font-size', `${11 / t.k}px`).style('stroke-width', `${3 / t.k}px`);
+      declutter(mt);
+    });
+    if (medT) ms.call(mz.transform, medT);
   }
 
   // ---------- selects ----------
