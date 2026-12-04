@@ -1,4 +1,4 @@
-/* Figures for the Coordination themes page */
+/* Figures for the Global design goals page */
 (function () {
   const fmt = d3.format(",");
   const LAND = window.OSM_LAND || [];

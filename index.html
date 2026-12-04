@@ -233,6 +233,9 @@
 
 
   /* live map */
+  .seg{display:inline-flex;border:1px solid var(--line,#cfe0ea);border-radius:999px;padding:3px;gap:2px;background:#fff}
+  .seg button{font:inherit;font-size:14px;font-weight:600;border:0;background:none;padding:6px 14px;border-radius:999px;cursor:pointer;color:var(--muted)}
+  .seg button.on{background:var(--abyss);color:#fff}
   .live-bar{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:18px}
   .lv{background:#fff;border:1px solid #cfe0ea;border-radius:14px;padding:16px 18px}
   .lv .v{font-family:var(--serif);font-size:30px;line-height:1;color:var(--brand)}
@@ -293,7 +296,7 @@
     <ul class="menu">
       <li><a class="active" href="./">Home</a></li>
       <li><a href="sites/">Sites</a></li>
-      <li><a href="themes/">Themes</a></li>
+      <li><a href="themes/">Design goals</a></li>
       <li><a href="products/">Products</a></li>
       <li><a href="publications/">Publications</a></li>
       <li><a href="documents/">Documents</a></li>
@@ -457,10 +460,10 @@
 <section id="themes" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="eyebrow">Coordination themes</div>
-      <h2>Six themes the network coordinates.</h2>
-      <p>Each site contributes to one or more of six themes that together make the network more than the sum of its moorings.</p>
-      <a class="btn" style="margin-top:16px" href="themes/">All six themes in detail →</a>
+      <div class="eyebrow">Global design goals</div>
+      <h2>Six goals the network is designed around.</h2>
+      <p>Each site contributes to one or more of six global design goals that together make the network more than the sum of its moorings.</p>
+      <a class="btn" style="margin-top:16px" href="themes/">All six goals in detail →</a>
     </div>
     <div class="cards missions">
       <a class="card theme reveal" href="themes/#best-practices">
@@ -499,6 +502,45 @@
         <p>Sites on the shelf break and slope link open-ocean change to coastal seas.</p>
         <span class="go">Read more →</span>
       </a>
+    </div>
+  </div>
+</section>
+
+<section id="network">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">The network · live</div>
+      <h2>Reference stations across every ocean basin.</h2>
+      <p>Every OceanSITES platform registered at OceanOPS, loaded live from the OceanOPS API each time the page opens. Click a dot for its deployment details.</p>
+    </div>
+    <div class="live-bar reveal">
+      <div class="lv"><div class="v sk" id="c-op">–</div><div class="t"><span class="dot" style="background:var(--live)"></span>Operational now</div></div>
+      <div class="lv"><div class="v sk" id="c-reg">–</div><div class="t"><span class="dot" style="background:var(--plan)"></span>Registered / planned</div></div>
+      <div class="lv"><div class="v sk" id="c-in">–</div><div class="t"><span class="dot" style="background:#8fa3ad"></span>Inactive</div></div>
+      <div class="lv"><div class="v sk" id="c-cty">–</div><div class="t">Countries</div></div>
+      <div class="lv"><div class="v sk" id="c-prog">–</div><div class="t">Programmes</div></div>
+    </div>
+    <div class="map-box reveal">
+      <div style="display:flex;flex-direction:column;min-width:0">
+        <div class="ctrl">
+          <button class="tog" data-s="OPERATIONAL"><span class="dot" style="background:var(--live)"></span>Operational</button>
+          <button class="tog" data-s="REGISTERED"><span class="dot" style="background:var(--plan)"></span>Registered</button>
+          <button class="tog" data-s="INACTIVE"><span class="dot" style="background:#8fa3ad"></span>Inactive</button>
+          <button class="tog off" data-s="CLOSED"><span class="dot" style="background:var(--off)"></span>Historical</button>
+          <input id="q" type="search" placeholder="Search name, programme, network, country…" aria-label="Search platforms">
+          <button class="dl" id="dl" title="Download the platforms currently shown as CSV">CSV ↓</button>
+        </div>
+        <div class="map-wrap"><div id="osmap"><img src="https://www.ocean-ops.org/share/OceanSITES/maps/OS_STATUS.png" alt="OceanSITES status map" style="width:100%;height:100%;object-fit:contain"></div><div class="map-msg" id="map-msg">Loading platforms from OceanOPS…</div></div>
+      </div>
+      <div class="map-side">
+        <div class="seg" role="tablist"><button class="on" data-g="prog" type="button">Programmes</button><button data-g="net" type="button">Networks</button></div>
+        <p style="font-size:13.5px;color:var(--muted)" id="grp-note">Platforms shown per programme. Click one to filter.</p>
+        <ul class="progs" id="progs"></ul>
+        <div class="src" id="src">Source: OceanOPS API</div>
+        <a class="btn" style="margin-top:18px" href="sites/">Sites &amp; network statistics →</a>
+        <a class="btn" style="margin-top:10px" href="https://www.ocean-ops.org/oceansites/network/index.html">More maps →</a>
+        <a class="btn ghost" style="margin-top:10px;width:100%;justify-content:center" href="https://www.ocean-ops.org/api/help/">About the API</a>
+      </div>
     </div>
   </div>
 </section>
@@ -604,44 +646,7 @@
   </div>
 </section>
 
-<section id="network">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="eyebrow">The network · live</div>
-      <h2>Reference stations across every ocean basin.</h2>
-      <p>Every OceanSITES platform registered at OceanOPS, loaded live from the OceanOPS API each time the page opens. Click a dot for its deployment details.</p>
-    </div>
-    <div class="live-bar reveal">
-      <div class="lv"><div class="v sk" id="c-op">–</div><div class="t"><span class="dot" style="background:var(--live)"></span>Operational now</div></div>
-      <div class="lv"><div class="v sk" id="c-reg">–</div><div class="t"><span class="dot" style="background:var(--plan)"></span>Registered / planned</div></div>
-      <div class="lv"><div class="v sk" id="c-in">–</div><div class="t"><span class="dot" style="background:#8fa3ad"></span>Inactive</div></div>
-      <div class="lv"><div class="v sk" id="c-cty">–</div><div class="t">Countries</div></div>
-      <div class="lv"><div class="v sk" id="c-prog">–</div><div class="t">Programmes</div></div>
-    </div>
-    <div class="map-box reveal">
-      <div style="display:flex;flex-direction:column;min-width:0">
-        <div class="ctrl">
-          <button class="tog" data-s="OPERATIONAL"><span class="dot" style="background:var(--live)"></span>Operational</button>
-          <button class="tog" data-s="REGISTERED"><span class="dot" style="background:var(--plan)"></span>Registered</button>
-          <button class="tog" data-s="INACTIVE"><span class="dot" style="background:#8fa3ad"></span>Inactive</button>
-          <button class="tog off" data-s="CLOSED"><span class="dot" style="background:var(--off)"></span>Historical</button>
-          <input id="q" type="search" placeholder="Search name, programme, country…" aria-label="Search platforms">
-          <button class="dl" id="dl" title="Download the platforms currently shown as CSV">CSV ↓</button>
-        </div>
-        <div class="map-wrap"><div id="osmap"><img src="https://www.ocean-ops.org/share/OceanSITES/maps/OS_STATUS.png" alt="OceanSITES status map" style="width:100%;height:100%;object-fit:contain"></div><div class="map-msg" id="map-msg">Loading platforms from OceanOPS…</div></div>
-      </div>
-      <div class="map-side">
-        <h3 style="font-size:20px">Programmes</h3>
-        <p style="font-size:13.5px;color:var(--muted)">Platforms shown per programme. Click one to filter.</p>
-        <ul class="progs" id="progs"></ul>
-        <div class="src" id="src">Source: OceanOPS API</div>
-        <a class="btn" style="margin-top:18px" href="sites/">Sites &amp; network statistics →</a>
-        <a class="btn" style="margin-top:10px" href="https://www.ocean-ops.org/oceansites/network/index.html">More maps →</a>
-        <a class="btn ghost" style="margin-top:10px;width:100%;justify-content:center" href="https://www.ocean-ops.org/api/help/">About the API</a>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 
 <section style="padding-top:0">
@@ -794,7 +799,7 @@
         <p style="max-width:300px;margin-top:12px">A global network of long-term, open-ocean reference stations, part of the Global Ocean Observing System and coordinated with OceanOPS.</p>
       </div>
       <div><h5>Network</h5><ul>
-        <li><a href="themes/">Themes</a></li>
+        <li><a href="themes/">Design goals</a></li>
         <li><a href="sites/">Sites</a></li>
         <li><a href="documents/">Documents</a></li>
       </ul></div>
@@ -849,12 +854,13 @@
   // ---- live OceanSITES map from the OceanOPS API ----
   (function(){
     const API='https://www.ocean-ops.org/api/1/data/platform';
-    const INC=["ref","name","endingDate","ptfStatus.name","ptfDepl.lat","ptfDepl.lon","ptfDepl.deplDate","ptfDepl.maxMooringDepth","program.nameShort","program.country.name","ptfModel.name"];
+    const INC=["ref","name","endingDate","ptfStatus.name","ptfDepl.lat","ptfDepl.lon","ptfDepl.deplDate","ptfDepl.maxMooringDepth","program.nameShort","program.country.name","ptfModel.name","networkPtfs.network.nameShort","networkPtfs.network.name"];
     const url=statusClause=>API+'?exp='+encodeURIComponent(JSON.stringify(["networkPtfs.network.name='OceanSITES' and "+statusClause]))+'&include='+encodeURIComponent(JSON.stringify(INC));
     const COL={OPERATIONAL:'#3ddc97',REGISTERED:'#f2b84b',INACTIVE:'#8fa3ad',CLOSED:'#e5604f'};
     const on=new Set(['OPERATIONAL','REGISTERED','INACTIVE']);
     const msg=document.getElementById('map-msg');
-    let all=[], closedLoaded=false, progFilter=null, shown=[];
+    let all=[], closedLoaded=false, progFilter=null, netFilter=null, group='prog', shown=[];
+    const SKIPNET=new Set(['OceanSITES']);
     if(!window.L){msg.textContent='Map library could not load.';fallback();return;}
     document.getElementById('osmap').innerHTML='';
     const map=L.map('osmap',{worldCopyJump:true,minZoom:1,zoomSnap:.5,preferCanvas:true}).setView([10,-20],1.5);
@@ -863,26 +869,30 @@
     const layer=L.layerGroup().addTo(map);
     const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
     const d=t=>t?t.slice(0,10):'–';
-    const norm=p=>{const de=p.ptfDepl||{};let lon=de.lon;if(lon>180)lon-=360;return{ref:p.ref,name:p.name||p.ref,status:(p.ptfStatus||{}).name||'',lat:de.lat,lon,depl:de.deplDate,end:p.endingDate,depth:de.maxMooringDepth,prog:(p.program||{}).nameShort||'–',country:((p.program||{}).country||{}).name||'–',model:(p.ptfModel||{}).name||'–'}};
+    const norm=p=>{const de=p.ptfDepl||{};let lon=de.lon;if(lon>180)lon-=360;return{ref:p.ref,name:p.name||p.ref,status:(p.ptfStatus||{}).name||'',lat:de.lat,lon,depl:de.deplDate,end:p.endingDate,depth:de.maxMooringDepth,prog:(p.program||{}).nameShort||'–',country:((p.program||{}).country||{}).name||'–',model:(p.ptfModel||{}).name||'–',nets:(p.networkPtfs||[]).map(n=>n.network||{}).filter(n=>n.nameShort&&!SKIPNET.has(n.nameShort)).map(n=>n.nameShort),netNames:Object.fromEntries((p.networkPtfs||[]).map(n=>n.network||{}).filter(n=>n.nameShort).map(n=>[n.nameShort,n.name||n.nameShort]))}};
     function fallback(){document.getElementById('osmap').innerHTML='<img src="https://www.ocean-ops.org/share/OceanSITES/maps/OS_STATUS.png" alt="OceanSITES status map" style="width:100%;height:100%;object-fit:contain">';}
     async function load(clause){const r=await fetch(url(clause));if(!r.ok)throw new Error(r.status);return (await r.json()).data.map(norm).filter(p=>p.lat!=null&&p.lon!=null);}
     function popup(p){return `<div class="pp"><h4>${esc(p.name)}</h4><div class="st" style="color:${COL[p.status]||'#888'}">${esc(p.status)}</div><table>
-      <tr><td>Programme</td><td>${esc(p.prog)}</td></tr><tr><td>Country</td><td>${esc(p.country)}</td></tr>
+      <tr><td>Programme</td><td>${esc(p.prog)}</td></tr>${p.nets.length?`<tr><td>Networks</td><td>${esc(p.nets.join(', '))}</td></tr>`:''}<tr><td>Country</td><td>${esc(p.country)}</td></tr>
       <tr><td>Platform</td><td>${esc(p.model)}</td></tr><tr><td>Position</td><td>${(+p.lat).toFixed(2)}°, ${(+p.lon).toFixed(2)}°</td></tr>
       <tr><td>Deployed</td><td>${d(p.depl)}</td></tr>${p.end?`<tr><td>Ended</td><td>${d(p.end)}</td></tr>`:''}
       ${p.depth?`<tr><td>Max. depth</td><td>${Math.abs(p.depth)} m</td></tr>`:''}<tr><td>OceanOPS ref</td><td>${esc(p.ref)}</td></tr></table>
       <div style="margin-top:8px"><a target="_blank" rel="noopener" href="${API}/ref/${encodeURIComponent(p.ref)}">Full metadata (JSON) ↗</a></div></div>`;}
     function render(){
       const q=document.getElementById('q').value.trim().toLowerCase();
-      shown=all.filter(p=>on.has(p.status)&&(!progFilter||p.prog===progFilter)&&(!q||(p.name+' '+p.prog+' '+p.country+' '+p.ref).toLowerCase().includes(q)));
+      shown=all.filter(p=>on.has(p.status)&&(!progFilter||p.prog===progFilter)&&(!netFilter||p.nets.includes(netFilter))&&(!q||(p.name+' '+p.prog+' '+p.country+' '+p.ref+' '+p.nets.join(' ')).toLowerCase().includes(q)));
       layer.clearLayers();
       // draw closed first so current platforms sit on top
       [...shown].sort((a,b)=>(a.status==='CLOSED')===(b.status==='CLOSED')?0:a.status==='CLOSED'?-1:1).forEach(p=>{
         const c=p.status==='CLOSED';
         L.circleMarker([p.lat,p.lon],{radius:c?3:5.5,color:c?COL.CLOSED:'#fff',weight:c?0:1.2,fillColor:COL[p.status]||'#888',fillOpacity:c?.45:.95}).bindPopup(()=>popup(p)).addTo(layer);
       });
-      const pc={};shown.forEach(p=>pc[p.prog]=(pc[p.prog]||0)+1);
-      document.getElementById('progs').innerHTML=(progFilter?`<li data-p=""><span>← All programmes</span></li>`:'')+Object.entries(pc).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<li data-p="${esc(k)}"><span>${esc(k)}</span><b>${v}</b></li>`).join('');
+      const pc={},nm={};
+      if(group==='prog') shown.forEach(p=>pc[p.prog]=(pc[p.prog]||0)+1);
+      else shown.forEach(p=>p.nets.forEach(n=>{pc[n]=(pc[n]||0)+1;nm[n]=p.netNames[n];}));
+      const f=group==='prog'?progFilter:netFilter;
+      const filt=(progFilter?`<li data-p="" data-g="prog"><span>← All programmes (now: ${esc(progFilter)})</span></li>`:'')+(netFilter?`<li data-p="" data-g="net"><span>← All networks (now: ${esc(netFilter)})</span></li>`:'');
+      document.getElementById('progs').innerHTML=filt+Object.entries(pc).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<li data-p="${esc(k)}" data-g="${group}"${k===f?' style="font-weight:700"':''} title="${esc(nm[k]||k)}"><span>${esc(group==='net'&&nm[k]&&nm[k]!==k?k+' · '+nm[k]:k)}</span><b>${v}</b></li>`).join('')||'<li><span>None for these platforms</span></li>';
       msg.style.display=shown.length?'none':'block'; if(!shown.length)msg.textContent='No platforms match these filters.';
     }
     function counts(cur){
@@ -898,10 +908,12 @@
         try{all=all.concat(await load("ptfStatus.name='CLOSED'"));closedLoaded=true;}catch(e){msg.textContent='Could not load historical deployments.';return;}}
       render();}));
     document.getElementById('q').addEventListener('input',render);
-    document.getElementById('progs').addEventListener('click',e=>{const li=e.target.closest('li');if(!li)return;progFilter=li.dataset.p||null;render();});
+    document.getElementById('progs').addEventListener('click',e=>{const li=e.target.closest('li');if(!li||li.dataset.p===undefined)return;if(li.dataset.g==='net')netFilter=li.dataset.p||null;else progFilter=li.dataset.p||null;render();});
+    document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{group=b.dataset.g;document.querySelectorAll('.seg button').forEach(x=>x.classList.toggle('on',x===b));
+      document.getElementById('grp-note').textContent=group==='prog'?'Platforms shown per programme. Click one to filter.':'Other observing networks the shown platforms also belong to, as registered at OceanOPS. Click one to filter.';render();}));
     document.getElementById('dl').addEventListener('click',()=>{
-      const cols=['ref','name','status','prog','country','model','lat','lon','depl','end','depth'];
-      const csv=[['ref','name','status','programme','country','platform_model','lat','lon','deployed','ended','max_depth_m'].join(',')].concat(shown.map(p=>cols.map(c=>'"'+String(p[c]??'').replace(/"/g,'""')+'"').join(','))).join('\n');
+      const cols=['ref','name','status','prog','nets','country','model','lat','lon','depl','end','depth'];
+      const csv=[['ref','name','status','programme','networks','country','platform_model','lat','lon','deployed','ended','max_depth_m'].join(',')].concat(shown.map(p=>cols.map(c=>'"'+String(Array.isArray(p[c])?p[c].join('; '):(p[c]??'')).replace(/"/g,'""')+'"').join(','))).join('\n');
       const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='oceansites_platforms.csv';a.click();});
     load("ptfStatus.name in ('OPERATIONAL','REGISTERED','INACTIVE')").then(cur=>{all=cur;counts(cur);render();})
       .catch(()=>{msg.textContent='Live data unavailable. Showing the static status map.';fallback();});
