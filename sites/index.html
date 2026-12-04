@@ -56,8 +56,7 @@ details{font-size:14px;color:var(--muted)}details li{margin:4px 0}
 .zctl button{width:30px;height:30px;border:1px solid var(--line);border-radius:8px;background:#fff;font:600 16px/1 Inter,sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.08)}
 .zctl button:hover{background:#eef6fb}
 .zhint{font-size:12px;color:var(--muted);margin-top:6px}
-.medbox{margin-top:14px;position:relative}
-.medh{font-weight:600;font-size:14px;margin:0 0 6px}
+
 .regionmap svg text.rl{font-size:12px;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}
 .status{padding:12px 16px;border-radius:10px;background:#fff;border:1px solid var(--line);font-size:14px}
 footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:13px}
@@ -111,7 +110,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
     <p class="sub">Click an ocean region on the map, then pick one of its sites. Clicking a dot selects that site directly.</p>
     <div class="card">
       <div class="chart regionmap" id="region_map"></div>
-      <p class="meta">Land outline: Natural Earth (public domain). Regions as defined by the network coordination; the map is cut at 20°E so that the Pacific is whole, and the Mediterranean and Black Sea are shown in their own panel.</p>
+      <p class="meta">Land outline: Natural Earth (public domain). Regions as defined by the network coordination; the map is cut at 20°E so that the Pacific is whole and runs on to 45°E so that the Mediterranean and Black Sea are in one piece. The boxes follow the basins: Atlantic regions stay in the Atlantic, Pacific regions in the Pacific.</p>
     </div>
     <div class="bar" style="margin-top:14px">
       <select id="region_select" aria-label="Ocean region"></select>
@@ -172,7 +171,6 @@ footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
 
 <script src="vendor/d3.min.js"></script>
 <script src="land.js"></script>
-<script src="land_med.js"></script>
 <script src="metrics.js"></script>
 </body>
 </html>
