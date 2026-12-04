@@ -1,6 +1,6 @@
 {
- "retrieved": "2026-12-03T11:26:30.689073Z",
- "met_instruments": 16931,
+ "retrieved": "2026-12-04T04:22:53.501603Z",
+ "met_instruments": 16932,
  "met_platforms": 3282,
  "sites": 183,
  "sites_heat": 90,
@@ -17,7 +17,7 @@
   },
   {
    "variable": "Sea surface temperature",
-   "instruments": 3477
+   "instruments": 3478
   },
   {
    "variable": "Air pressure",
