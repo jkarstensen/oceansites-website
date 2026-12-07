@@ -109,7 +109,18 @@ cty = (Pu[Pu.country != 'unknown'].groupby('country')
        .agg(first_year=('y0', 'min'), last_year=('y1', 'max'), platforms=('id', 'nunique'),
             current_platforms=('status', lambda s: int(s.isin(CURRENT).sum()))).reset_index())
 cty['sites'] = cty.country.map(P.groupby('country').site_id.nunique())
+cty['in_water'] = cty.country.map(Pu[Pu.status == 'OPERATIONAL'].groupby('country').id.nunique()).fillna(0).astype(int)
+cty['planned'] = cty.country.map(Pu[Pu.status == 'REGISTERED'].groupby('country').id.nunique()).fillna(0).astype(int)
 cty = cty.sort_values('platforms', ascending=False)
+# active platforms and new deployments per country and year (national view)
+cy = []
+Pc = Pu[Pu.country != 'unknown']
+for y in years:
+    a = Pc[(Pc.y0 <= y) & (Pc.y1 >= y)].groupby('country').id.nunique()
+    n = Pc[Pc.y0 == y].groupby('country').id.nunique()
+    for c in sorted(set(a.index) | set(n.index)):
+        cy.append(dict(year=y, country=c, active_platforms=int(a.get(c, 0)), new_deployments=int(n.get(c, 0))))
+country_year = pd.DataFrame(cy)
 for c in ('first_year', 'last_year'): cty[c] = cty[c].astype('Int64')
 
 # ---------- sites ----------
@@ -277,7 +288,7 @@ os.makedirs(OUT, exist_ok=True)
 def records(df):
     rows = json.loads(df.to_json(orient='records'))
     return rows
-for name, df in [('network_yearly', net), ('countries', cty), ('sites', sites), ('site_yearly', site_year), ('site_ships', ships), ('site_variables_sensors', vs)]:
+for name, df in [('network_yearly', net), ('countries', cty), ('country_yearly', country_year), ('sites', sites), ('site_yearly', site_year), ('site_ships', ships), ('site_variables_sensors', vs)]:
     with open(os.path.join(OUT, f'{name}.json'), 'w') as f:
         json.dump(records(df), f, separators=(',', ':'))
 with open(os.path.join(OUT, 'airsea.json'), 'w') as f:
