@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Countries · national contributions to OceanSITES</title>
+<link rel="icon" href="../assets/logo/favicon.ico" sizes="any">
+<link rel="icon" href="../assets/logo/oceansites-mark.svg" type="image/svg+xml">
+<meta name="description" content="How national contributions make up OceanSITES, the global network of open-ocean time series: who operates the sites, what countries gain and where the network depends on few nations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#00527A;--ink:#0b1e2b;--muted:#5b6f7c;--bg:#e8f2f8;--panel:#ffffff;--line:#cfe0ea;--accent:#1aa3b8;
+  --serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:linear-gradient(180deg,#d3e7f2 0,var(--bg) 380px) no-repeat,var(--bg);line-height:1.55}
+a{color:var(--brand)}
+.top{background:linear-gradient(90deg,#04121f,#0b3450 60%,#13597a);border-bottom:0;position:sticky;top:0;z-index:20}
+.top .in{max-width:1080px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top a.home{text-decoration:none;color:#fff;font-weight:600}
+.top nav a{font-size:14px;margin-left:16px;text-decoration:none;color:#b9d6e4}
+.top nav a:hover{color:#fff}
+main{max-width:1080px;margin:0 auto;padding:32px 24px 64px;display:flex;flex-direction:column;gap:36px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,44px);margin:0;line-height:1.1}
+h2{font-size:22px;font-weight:600;margin:0 0 6px}
+h3{font-size:17px;font-weight:600;margin:0 0 6px}
+.lede{font-size:18px;max-width:68ch;margin:12px 0 0}
+.sub{color:var(--muted);font-size:14.5px;margin:0 0 14px;max-width:80ch}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;min-width:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em}
+td.n{font-weight:600;white-space:nowrap}
+td.p{white-space:nowrap;font-variant-numeric:tabular-nums}
+td.lat{white-space:nowrap;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+pre{background:#0b1e2b;color:#e8eef2;border-radius:10px;padding:14px 16px;overflow-x:auto;font-size:13.5px;line-height:1.5;margin:10px 0 0}
+code{font-size:13.5px}
+.note{font-size:14px;color:var(--muted);max-width:80ch;margin:12px 0 0}
+.where{color:var(--muted);font-size:14px;margin:0 0 12px}
+.go{margin:0;font-weight:600}.go .host{font-weight:400;font-size:13px;color:var(--muted);margin-left:6px}
+.hold{font-size:14.5px;margin:12px 0 0}
+.eov-wrap{display:grid;grid-template-columns:1fr;gap:14px}
+#eov-flow{min-width:0;overflow-x:auto}
+#eov-info{font-size:14.5px;min-height:96px;background:#f4f9fc}
+#eov-info h3{margin:0 0 4px}#eov-info p{margin:8px 0}#eov-info ul{margin:6px 0;padding-left:18px}
+#eov-info .tag{color:var(--muted);font-size:13px;margin:0 0 8px}
+.loc{font-size:12px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted);margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:14px 0 0}
+.steps div{background:#f4f9fc;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
+.steps b{display:block;font-size:13px;color:var(--brand);margin-bottom:2px}
+footer{max-width:1080px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:13px}
+
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-family:var(--serif);font-weight:400;font-size:32px;line-height:1.1}
+.kpi span{font-size:13.5px;color:var(--muted)}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.points .card p{margin:6px 0 0;font-size:15px}
+.points ul{margin:8px 0 0;padding-left:18px;font-size:15px}.points li{margin:5px 0}
+.tip{position:absolute;pointer-events:none;background:#0b1e2b;color:#fff;font-size:12.5px;padding:6px 9px;border-radius:7px;max-width:260px;z-index:5}
+.chart{position:relative}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted);margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.prof{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(260px,1fr);gap:18px;align-items:start}
+@media(max-width:860px){.prof{grid-template-columns:1fr}}
+.prof dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:14.5px}
+.prof dt{color:var(--muted)}.prof dd{margin:0;font-weight:600}
+select{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.bar{height:8px;background:#e3eef4;border-radius:4px;overflow:hidden;min-width:80px}.bar i{display:block;height:100%;background:var(--brand)}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr{cursor:pointer}tbody tr:hover{background:#f4f9fc}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="home" href="../" aria-label="OceanSITES home" style="display:flex;align-items:center;gap:8px"><span aria-hidden="true">←</span><img src="../assets/logo/oceansites-logo-horizontal-white.svg" alt="OceanSITES" style="height:34px;width:auto;display:block"></a>
+  <nav><a href="#national">National and global</a><a href="#who">Who contributes</a><a href="#profile">Country profiles</a><a href="#offer">Working together</a></nav>
+</div></header>
+
+<main>
+  <header>
+    <h1>National contributions to a global network</h1>
+    <p class="lede">Every OceanSITES mooring is funded and operated by a national institute. OceanSITES coordinates these national efforts into one global system of reference stations with a common data format, shared best practices and global design goals.</p>
+  </header>
+
+  <section class="kpis" aria-label="Key numbers">
+    <div class="kpi"><b id="k-c">–</b><span>countries operate sites</span></div>
+    <div class="kpi"><b id="k-s">–</b><span>sites</span></div>
+    <div class="kpi"><b id="k-d">–</b><span>deployments since 1980</span></div>
+    <div class="kpi"><b id="k-top">–</b><span id="k-top-l">of all deployments by the three largest contributors</span></div>
+  </section>
+
+  <section id="national">
+    <h2>Every site is national, the coordination is global</h2>
+    <p class="sub">OceanSITES has no budget of its own. Sites are built, deployed, serviced and funded by national research institutes and agencies, often through research projects with funding cycles of a few years. What the network adds is the layer no single country can provide on its own.</p>
+    <div class="points">
+      <div class="card"><h3>What countries gain</h3><ul>
+        <li><b>Visibility and reuse:</b> data in the common OceanSITES format reach users worldwide through the global data centres, and are cited as national contributions.</li>
+        <li><b>A stronger case for funding:</b> a national site that fills a gap in a <a href="../themes/">global design goal</a> is easier to justify than a stand-alone record.</li>
+        <li><b>Shared methods:</b> best practices, calibration and quality control developed together.</li>
+        <li><b>Partners:</b> several arrays are run by many nations together, such as the tropical moored arrays.</li>
+      </ul></div>
+      <div class="card"><h3>International commitments it supports</h3><ul>
+        <li><b>Climate:</b> Essential Climate Variables for the Global Climate Observing System (GCOS) and reporting under the UN climate convention.</li>
+        <li><b>Weather:</b> real-time surface data on the WMO Global Telecommunication System for forecasting.</li>
+        <li><b>Ocean acidification:</b> long pH and carbon records relevant to the Sustainable Development Goal indicator 14.3.1.</li>
+        <li><b>High seas:</b> reference data for the agreement on marine biodiversity beyond national jurisdiction (BBNJ).</li>
+      </ul></div>
+      <div class="card"><h3>Where national and global priorities differ</h3><ul>
+        <li><b>National needs</b> are often coastal and operational: the exclusive economic zone (EEZ), fisheries, coastal hazards.</li>
+        <li><b>The global design</b> needs the open and deep ocean, the high seas and records that run for decades.</li>
+        <li><b>Permits:</b> sites in another state's EEZ need consent for marine scientific research under the UN Convention on the Law of the Sea.</li>
+        <li>The coordination helps the two meet: global goals show countries where their sites count most.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section id="who" class="card">
+    <h2>Who contributes</h2>
+    <p class="sub">Platforms active each year by the country of the operating programme, as registered at <a href="https://www.ocean-ops.org">OceanOPS</a>. The network rests on a few countries: a funding gap in one of them leaves a gap in the global system.</p>
+    <div class="chart" id="stack"></div>
+    <div class="legend" id="stack-leg"></div>
+    <div class="scroll" style="margin-top:20px"><table>
+      <thead><tr><th>Country</th><th class="r">Sites</th><th class="r">Deployments</th><th>Share of deployments</th><th class="r">In water</th><th class="r">Planned</th><th class="r">Years</th></tr></thead>
+      <tbody id="ctab"></tbody>
+    </table></div>
+    <p class="note">A jointly operated site counts for each country that has registered platforms there; a platform counts for the country of its programme. Click a row to open the country profile.</p>
+  </section>
+
+  <section id="profile" class="card">
+    <h2>Country profiles</h2>
+    <p class="sub">The sites a country operates and the global design goals they serve.</p>
+    <p style="margin:0 0 14px"><label for="csel" style="font-size:14px;color:var(--muted);margin-right:8px">Country</label><select id="csel"></select></p>
+    <div class="prof">
+      <div><div class="chart" id="cmap"></div>
+        <div class="legend"><span><i style="background:#3ddc97;border-radius:50%"></i>platform in water</span><span><i style="background:#0a5a85;border-radius:50%"></i>data retrieved</span><span><i style="background:#9aa7ae;border-radius:50%"></i>sites of other countries</span></div></div>
+      <div><dl id="cdl"></dl><h3 style="margin:18px 0 6px">Contribution to the global design goals</h3><dl id="cgoals"></dl>
+        <p class="note">Counts of this country's sites: with biogeochemical or biological sensors (Global Ocean Watch), tagged as transport moorings, with air–sea heat-flux sensors, and with instruments below 2000 m, all from OceanOPS.</p></div>
+    </div>
+  </section>
+
+  <section id="offer">
+    <h2>Working together</h2>
+    <div class="points">
+      <div class="card"><h3>For countries that operate sites</h3><p>Register every deployment at OceanOPS and send the data to a global data centre in the OceanSITES format: that is what makes a national site part of the global network and visible on these pages.</p></div>
+      <div class="card"><h3>For countries that want to join</h3><p>New sites are most valuable where the global design has gaps: the Southern Hemisphere, the deep ocean and air–sea flux regimes with few reference stations. Partnerships between countries with ships and expertise and coastal states that host sites are welcome.</p></div>
+      <div class="card"><h3>Contact</h3><p>National contact points and questions about joining: <a href="mailto:projectoffice@oceansites.org">projectoffice@oceansites.org</a>. See also the <a href="../sites/">site statistics</a> and the <a href="../themes/">global design goals</a>.</p></div>
+    </div>
+  </section>
+</main>
+<footer>Data: OceanOPS platform metadata, updated daily. Country = country of the operating programme registered at OceanOPS.</footer>
+<script src="../sites/vendor/d3.min.js"></script>
+<script src="../sites/land.js"></script>
+<script src="countries.js"></script>
+</body>
+</html>
