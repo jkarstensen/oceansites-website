@@ -131,13 +131,13 @@ tbody tr.dep{cursor:pointer}tbody tr.dep:hover{background:#f4f9fc}tbody tr.sel{b
 
   <section id="download">
     <h2>Download and machine access</h2>
-    <p class="sub">All files are rebuilt every day. Licence CC BY 4.0. Base address: <code id="base"></code></p>
+    <p class="sub">All files are rebuilt every day in the repository <a href="https://github.com/jkarstensen/oceansites-metadata">oceansites-metadata</a>. Licence CC BY 4.0. Base address: <code id="base"></code></p>
     <div class="scroll"><table><tbody>
-      <tr><td><a href="api/deployments.csv">deployments.csv</a></td><td>one row per deployment: dates, position, cruises and ships with ICES codes, PI, instrument count, sources</td></tr>
-      <tr><td><a href="api/instruments.csv">instruments.csv</a></td><td>one row per instrument: model, SeaVoX L22 code, serial number, depth or height, variables</td></tr>
-      <tr><td><a href="api/oceanops_updates.csv">oceanops_updates.csv</a></td><td>what OceanOPS should add or change, field by field, with the source</td></tr>
-      <tr><td><a href="api/issues.csv">issues.csv</a></td><td>open questions per deployment</td></tr>
-      <tr><td><a href="api/sites.json">sites.json</a> · <code>api/sites/&lt;SITE&gt;.json</code></td><td>full records with provenance of every field, per site</td></tr>
+      <tr><td><a data-api="deployments.csv" href="https://raw.githubusercontent.com/jkarstensen/oceansites-metadata/main/api/deployments.csv">deployments.csv</a></td><td>one row per deployment: dates, position, cruises and ships with ICES codes, PI, instrument count, sources</td></tr>
+      <tr><td><a data-api="instruments.csv" href="https://raw.githubusercontent.com/jkarstensen/oceansites-metadata/main/api/instruments.csv">instruments.csv</a></td><td>one row per instrument: model, SeaVoX L22 code, serial number, depth or height, variables</td></tr>
+      <tr><td><a data-api="oceanops_updates.csv" href="https://raw.githubusercontent.com/jkarstensen/oceansites-metadata/main/api/oceanops_updates.csv">oceanops_updates.csv</a></td><td>what OceanOPS should add or change, field by field, with the source</td></tr>
+      <tr><td><a data-api="issues.csv" href="https://raw.githubusercontent.com/jkarstensen/oceansites-metadata/main/api/issues.csv">issues.csv</a></td><td>open questions per deployment</td></tr>
+      <tr><td><a data-api="sites.json" href="https://raw.githubusercontent.com/jkarstensen/oceansites-metadata/main/api/sites.json">sites.json</a> · <code>api/sites/&lt;SITE&gt;.json</code></td><td>full records with provenance of every field, per site</td></tr>
     </tbody></table></div>
   </section>
 

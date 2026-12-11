@@ -2,10 +2,13 @@
 (async () => {
   'use strict';
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
-  const J = (u) => fetch(u).then((r) => r.json());
+  // the metadata live in their own repository: github.com/jkarstensen/oceansites-metadata
+  const BASE = 'https://raw.githubusercontent.com/jkarstensen/oceansites-metadata/main/';
+  const J = (u) => fetch(BASE + u).then((r) => r.json());
   const SRC = {'Project Office / PI': 's-po', 'data files': 's-files', 'OceanOPS export': 's-exp', 'OceanOPS': 's-oo'};
   const badge = (s) => (s ? `<span class="badge ${SRC[s] || 's-der'}">${esc(s)}</span>` : '');
-  document.getElementById('base').textContent = new URL('api/', location.href).href;
+  document.getElementById('base').textContent = BASE + 'api/';
+  document.querySelectorAll('a[data-api]').forEach((a) => (a.href = BASE + 'api/' + a.dataset.api));
   const [idx, list] = await Promise.all([J('api/index.json'), J('api/sites.json')]);
   document.getElementById('k-s').textContent = idx.sites.toLocaleString('en');
   document.getElementById('k-d').textContent = idx.deployments.toLocaleString('en');

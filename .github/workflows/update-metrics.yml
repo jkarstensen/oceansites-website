@@ -23,8 +23,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install pandas and PyYAML
-        run: pip install pandas pyyaml
+      - name: Install pandas
+        run: pip install pandas
 
       - name: Download OceanSITES metadata from OceanOPS
         run: python scripts/fetch_oceanops.py raw.json
@@ -47,25 +47,15 @@ jobs:
             echo "PANGAEA list is refreshed on Mondays only."
           fi
 
-      - name: Update the metadata store (metadata/)
-        continue-on-error: true   # a failure keeps yesterday's metadata and does not block the metrics
-        run: |
-          python metadata/scripts/from_oceanops.py raw.json
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%u)" = "1" ]; then
-            python -c "import json; [print(a['site'], a['url']) for a in json.load(open('metadata/archives.json'))['archives']]" |
-              while read site url; do python metadata/scripts/from_cdl.py "$site" "$url" || echo "could not read $url"; done
-          fi
-          python metadata/scripts/build.py
-
       - name: Commit if anything changed
         run: |
           git config user.name "oceansites-metrics-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add sites/data/*.json publications/data/*.json data/pangaea.json metadata/sources metadata/vocab metadata/api
+          git add sites/data/*.json publications/data/*.json data/pangaea.json
           # the meta files always carry a new date; only commit when the data themselves changed
-          if git diff --cached --quiet -- sites/data publications/data data/pangaea.json metadata ':!sites/data/meta.json' ':!publications/data/publications_meta.json' ':!metadata/api/index.json' ':!metadata/api/sites.json'; then
+          if git diff --cached --quiet -- sites/data publications/data data/pangaea.json ':!sites/data/meta.json' ':!publications/data/publications_meta.json'; then
             echo "No change in the metrics or publications."
           else
-            git commit -m "Update OceanSITES metrics, publications, PANGAEA list and metadata ($(date -u +%Y-%m-%d))"
+            git commit -m "Update OceanSITES metrics, publications, PANGAEA list ($(date -u +%Y-%m-%d))"
             git push
           fi
