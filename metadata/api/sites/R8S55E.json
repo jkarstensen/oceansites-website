@@ -1,0 +1,86 @@
+{
+ "site": "R8S55E",
+ "deployments": [
+  {
+   "site": "R8S55E",
+   "site_id": 184,
+   "name": "8S55E",
+   "oceanops": {
+    "id": 1119161,
+    "ref": "1400041"
+   },
+   "wmo": "1400041",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "platform_type": "Tropical Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-11-21",
+    "lat": -8.0,
+    "lon": 55.0,
+    "cruise": "IO3-08-FN",
+    "ship": "Algoa",
+    "ship_ices": "91AL"
+   },
+   "recovered": {
+    "date": "2010-10-18"
+   },
+   "instruments": [
+    {
+     "model": "GENERIC_THERMOMETER",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "2 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "2 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

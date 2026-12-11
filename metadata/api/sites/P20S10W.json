@@ -1,0 +1,253 @@
+{
+ "site": "P20S10W",
+ "deployments": [
+  {
+   "site": "P20S10W",
+   "site_id": 1441,
+   "name": "20S10W",
+   "oceanops": {
+    "id": 1128559,
+    "ref": "1500008"
+   },
+   "wmo": "1500008",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "platform_type": "Tropical Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -3877.0,
+   "deployed": {
+    "date": "2020-03-05",
+    "lat": -20.0,
+    "lon": -10.0,
+    "cruise": "PIRATA FR32",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2021-03-16",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "instruments": [
+    {
+     "model": "EPPLEY_LABORATORY_PSP",
+     "serial": "37694",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Downwelling Shortwave Flux In Air"
+     ]
+    },
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9209",
+     "depth_m": 40.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ATLAS TP Module",
+     "serial": "15649",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "RMYoung 50203-34",
+     "serial": "1231",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Rain"
+     ]
+    },
+    {
+     "model": "ATLAS SSC Module",
+     "serial": "14159",
+     "depth_m": 1.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity"
+     ]
+    },
+    {
+     "model": "ROTRONIC_MP101A",
+     "serial": "59294",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Relative humidity (with respect to water)"
+     ]
+    },
+    {
+     "model": "ATLAS TC Module",
+     "serial": "13850",
+     "depth_m": 120.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM_P",
+     "serial": "8889",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "ATLAS T Module",
+     "serial": "13940",
+     "depth_m": 60.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "EPPLEY_LABORATORY_PIR",
+     "serial": "37078",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Long-wave radiation (downwelling)"
+     ]
+    },
+    {
+     "model": "PAROSCIENTIFIC_MET1_2",
+     "serial": "104101",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Atmospheric pressure"
+     ]
+    },
+    {
+     "model": "RM YOUNG_05103",
+     "serial": "80507",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface"
+     ]
+    },
+    {
+     "model": "ATLAS T Module",
+     "serial": "15296",
+     "depth_m": 180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ATLAS T Module",
+     "serial": "13706",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "15418",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ATLAS TC Module",
+     "serial": "15809",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE39_IM",
+     "serial": "5682",
+     "depth_m": 140.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "14219",
+     "depth_m": 11.6,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 22
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "7 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

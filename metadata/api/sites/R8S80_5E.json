@@ -1,0 +1,74 @@
+{
+ "site": "R8S80.5E",
+ "deployments": [
+  {
+   "site": "R8S80.5E",
+   "site_id": 491,
+   "name": "8S81E",
+   "oceanops": {
+    "id": 499559,
+    "ref": "5300005"
+   },
+   "wmo": "5300005",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "platform_type": "Tropical Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-08-22",
+    "lat": -8.0,
+    "lon": 81.0
+   },
+   "recovered": {
+    "date": "2010-05-14"
+   },
+   "instruments": [
+    {
+     "model": "GENERIC_SST THERMOMETER",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Sea surface temperature"
+     ]
+    },
+    {
+     "model": "GENERIC_THERMOMETER",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "2 instrument(s) without serial number",
+    "2 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,48 @@
 site,deployment,oceanops_ref,field,oceanops_now,proposed,source
 18N_24W_CVOO,CVOO10,1800475_009,instruments,36 registered,43 in OceanOPS export,OceanOPS export
+18N_24W_CVOO,18N_24W_CVOO_12,1800475_011,recovered ship (ICES code),,29IN,derived from cruise name
+CCE1,CCE1-09,4801002_008,recovered ship (ICES code),,32OC,derived from cruise name
+CCE1,CCE1-10,4801002_009,deployed ship (ICES code),,33UD,derived from cruise name
+CCE1,CCE1-11,4801002_010,deployed ship (ICES code),,29IN,derived from cruise name
+E2M3A,E2M3A_04,6100278_003,deployed ship (ICES code),,29IN,derived from cruise name
+E2M3A,E2M3A_06,6100278_005,deployed ship (ICES code),,29IN,derived from cruise name
+E2M3A,E2M3A_07,6100278_006,deployed ship (ICES code),,29IN,derived from cruise name
+E2M3A,E2M3A_10,6100278_009,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES001,6202100,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES002,6202100_001,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES003,6202100_002,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES004,6202100_003,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES005,6202100_004,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES006,6202100_005,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES007,6202100_006,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES008,6202100_007,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES009,6202100_008,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES010,6202100_009,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES011,6202100_010,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES012,6202100_011,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES013,6202100_012,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES014,6202100_013,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES015,6202100_014,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES016,6202100_015,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES017,6202100_016,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES018,6202100_017,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES019,6202100_018,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES020,6202100_019,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES021,6202100_020,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES023,6202100_022,deployed ship (ICES code),,29IN,derived from cruise name
+Espartel Sill,ES024,6202100_023,deployed ship (ICES code),,76GJ,derived from cruise name
+Espartel Sill,ES025,6202100_024,deployed ship (ICES code),,76GJ,derived from cruise name
+Espartel Sill,ES026,6202100_025,deployed ship (ICES code),,76GJ,derived from cruise name
+Espartel Sill,ES031,6202100_030,deployed ship (ICES code),,76GJ,derived from cruise name
+Espartel Sill,ES043,6202100_042,deployed ship (ICES code),,76GJ,derived from cruise name
+Espartel Sill,ES044,6202100_043,deployed ship (ICES code),,76GJ,derived from cruise name
+MOCHA-BL,WB3L3_3,TMP77FI7AAWJR,deployed ship (ICES code),,76GJ,derived from cruise name
+MOCHA-BL,WB3L4_4,TMPZIXHHAZTNH,deployed ship (ICES code),,76GJ,derived from cruise name
+MOCHA-C,WBC_2,4801016_001,deployed ship (ICES code),,32EV,derived from cruise name
+MOCHA-C,WBC_3,4801016_002,deployed ship (ICES code),,32EV,derived from cruise name
+MOCHA-E,WB5L3_3,TMP34D1I7OVMQ,deployed ship (ICES code),,76GJ,derived from cruise name
+MOCHA-E,WB5L4_4,TMP88MMSJX1HS,deployed ship (ICES code),,76GJ,derived from cruise name
+NDBP-CB01,CB01_3,2300491_002,deployed ship (ICES code),,76GJ,derived from cruise name
 NTAS,NTAS1,4800401,deployed cruise,,OC-365,data files
 NTAS,NTAS1,4800401,recovered cruise,,RB-02-02,Project Office / PI
 NTAS,NTAS1,4800401,instruments,0 registered,8 in data files,data files
@@ -60,3 +103,16 @@ NTAS,NTAS18,4800401_017,deployed cruise,RB2001,RB-20-01,data files
 NTAS,NTAS19,4800401_018,recovered cruise,,PC-21-07,Project Office / PI
 NTAS,NTAS19,4800401_018,recovered ship (ICES code),,334B,derived from cruise name
 NTAS,NTAS20,4800401_019,deployed ship (ICES code),,334B,derived from cruise name
+OSNAP_RT,TMP-1633385854,TMP-1633385854,deployed ship (ICES code),,76GJ,derived from cruise name
+OSNAP_RT,OS5,TMP-1099270116,deployed ship (ICES code),,76GJ,derived from cruise name
+OSNAP_RT,OM27,TMP752943796,deployed ship (ICES code),,76GJ,derived from cruise name
+OSNAP_RT,OM15,TMP1163854319,deployed ship (ICES code),,76GJ,derived from cruise name
+OSNAP_RT,OM21,TMP2119166540,deployed ship (ICES code),,76GJ,derived from cruise name
+P3,P3_2015,3801028_006,deployed ship (ICES code),,76GJ,derived from cruise name
+P3,P3_2016,3801028_007,recovered ship (ICES code),,76GJ,derived from cruise name
+P3,P3_2017,3801028_008,deployed ship (ICES code),,76GJ,derived from cruise name
+SLBC-EAST1,SLBC-EAST1-PIES,TMP-2039229282,deployed ship (ICES code),,29IN,derived from cruise name
+SLBC-EAST1,SLBC-EAST1-PIES,TMP-2039229282,recovered ship (ICES code),,29IN,derived from cruise name
+SLBC-EAST2,SLBC-EAST2-PIES,TMP2099136291,deployed ship (ICES code),,29IN,derived from cruise name
+SLBC-SOUTH1,SLBC-SOUTH1-PIES,TMP1929870153,deployed ship (ICES code),,29IN,derived from cruise name
+SLBC-SOUTH2,SLBC-SOUTH2-PIES,TMP-460070202,deployed ship (ICES code),,29IN,derived from cruise name

@@ -1,0 +1,75 @@
+{
+ "site": "R15N65E",
+ "deployments": [
+  {
+   "site": "R15N65E",
+   "site_id": 264,
+   "name": "15N65E",
+   "oceanops": {
+    "id": 1119264,
+    "ref": "2300011"
+   },
+   "wmo": "2300011",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "platform_type": "Tropical Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-06-19",
+    "lat": 15.0,
+    "lon": 65.0,
+    "cruise": "IO2-18-RB",
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {
+    "date": "2018-11-12"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 24
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

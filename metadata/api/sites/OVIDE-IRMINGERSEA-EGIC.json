@@ -1,0 +1,216 @@
+{
+ "site": "OVIDE-IRMINGERSEA-EGIC",
+ "deployments": [
+  {
+   "site": "OVIDE-IRMINGERSEA-EGIC",
+   "site_id": 1761,
+   "name": "OVIDE_2D",
+   "oceanops": {
+    "id": 1132234,
+    "ref": "4801035"
+   },
+   "wmo": "4801035",
+   "programme": "OS-IFREMER",
+   "country": "France",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -518.0,
+   "deployed": {
+    "date": "2004-06-11",
+    "lat": 59.8158,
+    "lon": -42.3187,
+    "cruise": "OVIDE 2004",
+    "ship": "Thalassa",
+    "ship_ices": "35HT"
+   },
+   "recovered": {
+    "date": "2006-06-22",
+    "cruise": "OVIDE 2006",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE",
+     "serial": "4611",
+     "depth_m": 196.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "12678",
+     "depth_m": 218.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "12679",
+     "depth_m": 417.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 5
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "OVIDE-IRMINGERSEA-EGIC",
+   "site_id": 1761,
+   "name": "OVIDE_2C_Bis",
+   "oceanops": {
+    "id": 1132236,
+    "ref": "4801034_001"
+   },
+   "wmo": "4801034",
+   "programme": "OS-IFREMER",
+   "country": "France",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -1135.0,
+   "deployed": {
+    "date": "2005-09-18",
+    "lat": 59.7947,
+    "lon": -42.269,
+    "cruise": "CFER1",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2006-06-22",
+    "cruise": "OVIDE 2006",
+    "ship": "Maria S. Merian",
+    "ship_ices": "06M2"
+   },
+   "instruments": [
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10232",
+     "depth_m": 1033.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "1593",
+     "depth_m": 1039.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "4008",
+     "depth_m": 324.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_75K",
+     "serial": "881",
+     "depth_m": 536.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM11",
+     "serial": "454",
+     "depth_m": 940.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10233",
+     "depth_m": 933.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10743",
+     "depth_m": 733.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  }
+ ]
+}

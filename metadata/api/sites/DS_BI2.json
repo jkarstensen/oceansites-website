@@ -1,0 +1,72 @@
+{
+ "site": "DS_BI2",
+ "deployments": [
+  {
+   "site": "DS_BI2",
+   "site_id": 1722,
+   "name": "DS_BI2",
+   "oceanops": {
+    "id": 1131938,
+    "ref": "TMP1186080398"
+   },
+   "programme": "OS-UW",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-09-27",
+    "lat": 66.657,
+    "lon": -61.2067
+   },
+   "recovered": {
+    "date": "2005-09-09"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "3314",
+     "depth_m": 20.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3504",
+     "depth_m": 80.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  }
+ ]
+}

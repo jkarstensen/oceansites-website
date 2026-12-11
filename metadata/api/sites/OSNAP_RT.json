@@ -1,0 +1,895 @@
+{
+ "site": "OSNAP_RT",
+ "deployments": [
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "IRMINGSEA-2",
+   "oceanops": {
+    "id": 1028055,
+    "ref": "TMP546MA0YRWK"
+   },
+   "programme": "OS-NIOZ",
+   "country": "Netherlands",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2008-09-15",
+    "lat": 59.24,
+    "lon": -36.4
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Conductivity",
+      "Depth",
+      "Latitude",
+      "Longitude",
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean surface currents (vector)",
+      "Ocean temperature",
+      "Pressure",
+      "Time"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "IRMINGSEA-1",
+   "oceanops": {
+    "id": 1028054,
+    "ref": "TMP2Y9HUO5DNZ"
+   },
+   "programme": "OS-NIOZ",
+   "country": "Netherlands",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-07-17",
+    "lat": 59.2,
+    "lon": -39.5
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Conductivity",
+      "Depth",
+      "Latitude",
+      "Longitude",
+      "Ocean Current - Speed",
+      "Ocean salinity",
+      "Ocean surface currents (vector)",
+      "Ocean temperature",
+      "Pressure",
+      "Time"
+     ]
+    },
+    {
+     "model": "MICROCAT",
+     "serial": "",
+     "depth_m": 3003.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "2 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "OS4",
+   "oceanops": {
+    "id": 1134606,
+    "ref": "TMP718154510"
+   },
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -4112.0,
+   "deployed": {
+    "date": "2014-06-24",
+    "lat": 52.4958,
+    "lon": -42.9998,
+    "cruise": "KN-221-01/OSNAP 2"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS"
+   },
+   "issues": [
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "TMP-1633385854",
+   "oceanops": {
+    "id": 1134543,
+    "ref": "TMP-1633385854"
+   },
+   "programme": "OS-DFO",
+   "country": "Canada",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -350.0,
+   "deployed": {
+    "date": "2014-07-03",
+    "lat": 52.7609,
+    "lon": -51.8463,
+    "cruise": "OSNAP 3",
+    "ship_ices": "76GJ",
+    "ship": "Dong Fang Hong 3"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship_ices": "derived from cruise name",
+    "deployed.ship": "ICES code"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "OM42",
+   "oceanops": {
+    "id": 1134564,
+    "ref": "TMP135935055"
+   },
+   "programme": "OS-NIOZ",
+   "country": "Netherlands",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -2938.0,
+   "deployed": {
+    "date": "2014-07-08",
+    "lat": 59.2147,
+    "lon": -35.1258,
+    "cruise": "KN221-02/OSNAP 4"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS"
+   },
+   "issues": [
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "OM48",
+   "oceanops": {
+    "id": 1134595,
+    "ref": "TMP1630562034"
+   },
+   "programme": "OS-UN_MIAMI",
+   "country": "United States",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -1740.0,
+   "deployed": {
+    "date": "2014-07-12",
+    "lat": 58.7462,
+    "lon": -30.1168,
+    "cruise": "KN-221-02/OSNAP 4"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS"
+   },
+   "issues": [
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "OM54",
+   "oceanops": {
+    "id": 1134601,
+    "ref": "TMP-1761208077"
+   },
+   "wmo": "6801001",
+   "programme": "OS-UN_MIAMI",
+   "country": "United States",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -2923.0,
+   "deployed": {
+    "date": "2014-07-16",
+    "lat": 57.9927,
+    "lon": -21.1435,
+    "cruise": "KN-221-02/OSNAP 4",
+    "ship": "Knorr",
+    "ship_ices": "316N"
+   },
+   "recovered": {
+    "date": "2015-06-22",
+    "cruise": "AR30-04",
+    "ship": "Pelagia",
+    "ship_ices": "64PE"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "10577",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "11335",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11023",
+     "depth_m": 495.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11021",
+     "depth_m": 95.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "OS5",
+   "oceanops": {
+    "id": 1134607,
+    "ref": "TMP-1099270116"
+   },
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -2657.0,
+   "deployed": {
+    "date": "2014-08-10",
+    "lat": 59.7569,
+    "lon": -40.6039,
+    "cruise": "KN-221-03/OSNAP 5",
+    "ship_ices": "76GJ",
+    "ship": "Dong Fang Hong 3"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship_ices": "derived from cruise name",
+    "deployed.ship": "ICES code"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "OM27",
+   "oceanops": {
+    "id": 1134586,
+    "ref": "TMP752943796"
+   },
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -415.0,
+   "deployed": {
+    "date": "2014-08-14",
+    "lat": 60.0061,
+    "lon": -42.2053,
+    "cruise": "KN-221-03/OSNAP 5",
+    "ship_ices": "76GJ",
+    "ship": "Dong Fang Hong 3"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship_ices": "derived from cruise name",
+    "deployed.ship": "ICES code"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "OM15",
+   "oceanops": {
+    "id": 1134575,
+    "ref": "TMP1163854319"
+   },
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -2935.0,
+   "deployed": {
+    "date": "2014-08-18",
+    "lat": 59.1054,
+    "lon": -47.335,
+    "cruise": "KN-221-03/OSNAP 5",
+    "ship_ices": "76GJ",
+    "ship": "Dong Fang Hong 3"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship_ices": "derived from cruise name",
+    "deployed.ship": "ICES code"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "OM21",
+   "oceanops": {
+    "id": 1134580,
+    "ref": "TMP2119166540"
+   },
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -190.0,
+   "deployed": {
+    "date": "2014-08-22",
+    "lat": 59.6902,
+    "lon": -45.9683,
+    "cruise": "KN-221-03/OSNAP 5",
+    "ship_ices": "76GJ",
+    "ship": "Dong Fang Hong 3"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship_ices": "derived from cruise name",
+    "deployed.ship": "ICES code"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "OM38",
+   "oceanops": {
+    "id": 1134592,
+    "ref": "TMP-1123285369"
+   },
+   "programme": "OS-WHOI",
+   "country": "United States",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -2685.0,
+   "deployed": {
+    "date": "2014-09-10",
+    "lat": 59.9337,
+    "lon": -39.4738,
+    "cruise": "KN-221-04"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS"
+   },
+   "issues": [
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "OM36",
+   "oceanops": {
+    "id": 1134563,
+    "ref": "TMP-1637008835"
+   },
+   "programme": "OS-NIOZ",
+   "country": "Netherlands",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -3006.0,
+   "deployed": {
+    "date": "2014-09-16",
+    "lat": 59.2008,
+    "lon": -39.504,
+    "cruise": "KN221-04"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS"
+   },
+   "issues": [
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "RTADCP2",
+   "oceanops": {
+    "id": 1113692,
+    "ref": "6801004"
+   },
+   "platform_type": "Benthic Lander",
+   "wmo": "6801004",
+   "programme": "OS-SAMS_DML",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -396.0,
+   "deployed": {
+    "date": "2014-10-30",
+    "lat": 57.104,
+    "lon": -9.3386,
+    "cruise": "DY017/OSNAP4",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2015-06-19",
+    "ship": "Pelagia",
+    "ship_ices": "64PE"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_ADCP",
+     "serial": "20467",
+     "depth_m": 746.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "a benthic lander, not a mooring, is assigned to this site",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 582,
+   "name": "RTADCP1",
+   "oceanops": {
+    "id": 1132412,
+    "ref": "6801004_001"
+   },
+   "platform_type": "Benthic Lander",
+   "wmo": "6801004",
+   "programme": "OS-SAMS_DML",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -745.0,
+   "deployed": {
+    "date": "2015-06-20",
+    "lat": 57.1028,
+    "lon": -9.3378,
+    "cruise": "PE399",
+    "ship": "Pelagia",
+    "ship_ices": "64PE"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS"
+   },
+   "issues": [
+    "a benthic lander, not a mooring, is assigned to this site",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "OSNAP_RT",
+   "site_id": 308,
+   "name": "OOI-IRMINGERSEA-1",
+   "oceanops": {
+    "id": 1028096,
+    "ref": "TMP6H3JVELTPH"
+   },
+   "programme": "OS-SIO",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-01-01",
+    "lat": 60.0,
+    "lon": -39.0
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  }
+ ]
+}

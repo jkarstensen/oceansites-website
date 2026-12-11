@@ -1,0 +1,89 @@
+{
+ "site": "DS_C6",
+ "deployments": [
+  {
+   "site": "DS_C6",
+   "site_id": 1730,
+   "name": "DS_C6",
+   "oceanops": {
+    "id": 1132043,
+    "ref": "TMP-1958207243"
+   },
+   "programme": "OS-UW",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-09-24",
+    "lat": 67.0694,
+    "lon": -56.6814
+   },
+   "recovered": {
+    "date": "2005-09-07"
+   },
+   "instruments": [
+    {
+     "model": "UPWARD_LOOKING_SONAR",
+     "serial": "306",
+     "depth_m": 90.0,
+     "height_m": null,
+     "variables": [
+      "Speed Of Sound In Sea Water"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "3300",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "5572",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "3877",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 4
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name"
+   ]
+  }
+ ]
+}

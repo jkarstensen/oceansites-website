@@ -1,0 +1,63 @@
+{
+ "site": "MOZCHANNEL",
+ "deployments": [
+  {
+   "site": "MOZCHANNEL",
+   "site_id": 79,
+   "name": "LMC4",
+   "oceanops": {
+    "id": 1028075,
+    "ref": "TMPWXFEAPGG8X"
+   },
+   "programme": "OS-NIOZ",
+   "country": "Netherlands",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2003-01-01",
+    "lat": -16.546,
+    "lon": 40.15
+   },
+   "recovered": {
+    "date": "2012-01-01"
+   },
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "",
+     "depth_m": 2650.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number"
+   ]
+  }
+ ]
+}

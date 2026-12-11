@@ -1,0 +1,201 @@
+{
+ "site": "GDWBC_M1",
+ "deployments": [
+  {
+   "site": "GDWBC_M1",
+   "site_id": 1801,
+   "name": "M1",
+   "oceanops": {
+    "id": 1132344,
+    "ref": "4801071"
+   },
+   "wmo": "4801071",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -2059.0,
+   "deployed": {
+    "date": "2014-08-11",
+    "lat": 59.9041,
+    "lon": -41.1402,
+    "cruise": "KN221-03/OSNAP-5",
+    "ship": "Knorr",
+    "ship_ices": "316N"
+   },
+   "recovered": {
+    "date": "2015-07-23",
+    "cruise": "PE400",
+    "ship": "Pelagia",
+    "ship_ices": "64PE"
+   },
+   "instruments": [
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": " 9861",
+     "depth_m": 520.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "",
+     "depth_m": 1487.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": " 8078",
+     "depth_m": 1952.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": " 11337",
+     "depth_m": 1241.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": " 11340",
+     "depth_m": 1726.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": " 11328",
+     "depth_m": 526.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": " 11035",
+     "depth_m": 1721.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "10558",
+     "depth_m": 47.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "ADCP_300K",
+     "serial": " 20957",
+     "depth_m": 1960.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": " 11326",
+     "depth_m": 285.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": " 11336",
+     "depth_m": 1007.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": " 9877",
+     "depth_m": 1481.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": " 9868",
+     "depth_m": 1001.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": " 11329",
+     "depth_m": 761.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 15
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "1 instrument(s) without serial number"
+   ]
+  }
+ ]
+}

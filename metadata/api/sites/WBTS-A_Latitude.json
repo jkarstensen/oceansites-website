@@ -1,0 +1,343 @@
+{
+ "site": "WBTS-A Latitude",
+ "deployments": [
+  {
+   "site": "WBTS-A Latitude",
+   "site_id": 80,
+   "name": "A-Latitude",
+   "oceanops": {
+    "id": 1028105,
+    "ref": "TMP92NXHCOI06"
+   },
+   "programme": "OS-NOAA-AOML",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2017-05-20",
+    "lat": 26.5156,
+    "lon": -76.8341,
+    "ship": "Endeavor",
+    "ship_ices": "32EV"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "URI_6.2",
+     "serial": "324",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Speed Of Sound In Sea Water"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "WBTS-A Latitude",
+   "site_id": 80,
+   "name": "RAPID-WBADCP_14",
+   "oceanops": {
+    "id": 1028126,
+    "ref": "4801011_013"
+   },
+   "wmo": "4801011",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -610.0,
+   "deployed": {
+    "date": "2018-11-19",
+    "lat": 26.5315,
+    "lon": -76.8667,
+    "cruise": "JC174",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2021-01-04",
+    "cruise": "DY129",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "instruments": [
+    {
+     "model": "ADCP_75K",
+     "serial": "15579",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "WBTS-A Latitude",
+   "site_id": 80,
+   "name": "MOCHA-WB0_11",
+   "oceanops": {
+    "id": 1129714,
+    "ref": "4801012_010"
+   },
+   "wmo": "4801012",
+   "programme": "OS-UN_MIAMI",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -1006.0,
+   "deployed": {
+    "date": "2018-11-30",
+    "lat": 26.509,
+    "lon": -76.842,
+    "cruise": "EA1833",
+    "ship": "Atlantic Explorer",
+    "ship_ices": "33H4"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "13391",
+     "depth_m": 300.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11753",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11763",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11769",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 4
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "WBTS-A Latitude",
+   "site_id": 80,
+   "name": "A2-Latitude",
+   "oceanops": {
+    "id": 1131029,
+    "ref": "TMPK067NAMDGR"
+   },
+   "programme": "OS-NOAA-AOML",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-12-08",
+    "lat": 26.5014,
+    "lon": -76.7465,
+    "ship": "Ronald H. Brown",
+    "ship_ices": "33RO"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "URI_6.2c",
+     "serial": "400",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Speed Of Sound In Sea Water"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "WBTS-A Latitude",
+   "site_id": 80,
+   "name": "RAPID-WBADCP_15",
+   "oceanops": {
+    "id": 1136806,
+    "ref": "4801011_014"
+   },
+   "wmo": "4801011",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -566.0,
+   "deployed": {
+    "date": "2021-01-06",
+    "lat": 26.53,
+    "lon": -76.8675,
+    "cruise": "DY129",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "ADCP_75K",
+     "serial": "23643",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 22
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "site": "PYLOS",
+ "deployments": [
+  {
+   "site": "PYLOS",
+   "site_id": 176,
+   "name": "PYLOS",
+   "oceanops": {
+    "id": 1110043,
+    "ref": "6800422"
+   },
+   "wmo": "6800422",
+   "country": "Greece",
+   "platform_type": "Wave Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-03-23",
+    "lat": 36.8,
+    "lon": 21.6
+   },
+   "recovered": {
+    "date": "2010-12-31"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

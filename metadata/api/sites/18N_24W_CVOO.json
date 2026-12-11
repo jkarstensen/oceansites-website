@@ -14,7 +14,7 @@
    "country": "Germany",
    "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
-   "water_depth_m": -3600,
+   "water_depth_m": -3600.0,
    "deployed": {
     "date": "2006-07-08",
     "lat": 17.5898,
@@ -33,7 +33,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02717",
-     "depth_m": 1498,
+     "depth_m": 1498.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -44,7 +44,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02933",
-     "depth_m": 2500,
+     "depth_m": 2500.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -54,7 +54,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02279",
-     "depth_m": 902,
+     "depth_m": 902.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -64,7 +64,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01550",
-     "depth_m": 1151,
+     "depth_m": 1151.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -74,7 +74,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02472",
-     "depth_m": 3563,
+     "depth_m": 3563.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -84,7 +84,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02617",
-     "depth_m": 3005,
+     "depth_m": 3005.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -94,7 +94,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03754",
-     "depth_m": 302,
+     "depth_m": 302.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -105,7 +105,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03415",
-     "depth_m": 603,
+     "depth_m": 603.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -116,7 +116,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01162",
-     "depth_m": 81,
+     "depth_m": 81.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -126,7 +126,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03752",
-     "depth_m": 62,
+     "depth_m": 62.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -137,7 +137,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03755",
-     "depth_m": 103,
+     "depth_m": 103.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -148,7 +148,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "11622",
-     "depth_m": 602,
+     "depth_m": 602.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -157,7 +157,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "11265",
-     "depth_m": 900,
+     "depth_m": 900.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -166,7 +166,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "10818",
-     "depth_m": 2001,
+     "depth_m": 2001.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -175,7 +175,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02254",
-     "depth_m": 500,
+     "depth_m": 500.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -185,7 +185,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "72",
-     "depth_m": 3250,
+     "depth_m": 3250.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -195,7 +195,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02256",
-     "depth_m": 400,
+     "depth_m": 400.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -205,7 +205,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "63",
-     "depth_m": 1749,
+     "depth_m": 1749.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -215,7 +215,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03757",
-     "depth_m": 1002,
+     "depth_m": 1002.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -226,7 +226,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03753",
-     "depth_m": 40,
+     "depth_m": 40.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -237,7 +237,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01269",
-     "depth_m": 1301,
+     "depth_m": 1301.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -247,7 +247,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "11267",
-     "depth_m": 1299,
+     "depth_m": 1299.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -256,7 +256,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02252",
-     "depth_m": 129,
+     "depth_m": 129.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -266,7 +266,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02257",
-     "depth_m": 753,
+     "depth_m": 753.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -276,7 +276,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02618",
-     "depth_m": 3511,
+     "depth_m": 3511.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -286,7 +286,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "64",
-     "depth_m": 2249,
+     "depth_m": 2249.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -296,7 +296,7 @@
     {
      "model": "WETLABS_FLNTUSB",
      "serial": "269",
-     "depth_m": 40,
+     "depth_m": 40.0,
      "height_m": null,
      "variables": [
       "Diffuse attenuation coefficient (DAC), turbidity",
@@ -306,7 +306,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01268",
-     "depth_m": 2003,
+     "depth_m": 2003.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -316,7 +316,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "65",
-     "depth_m": 2748,
+     "depth_m": 2748.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -326,7 +326,7 @@
     {
      "model": "TELEDYNE_WORKHORSE_300",
      "serial": "01522",
-     "depth_m": 103,
+     "depth_m": 103.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -335,7 +335,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02255",
-     "depth_m": 202,
+     "depth_m": 202.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -345,7 +345,7 @@
     {
      "model": "KUM_SEDIMENTTRAP41",
      "serial": "97150",
-     "depth_m": 999,
+     "depth_m": 999.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -354,7 +354,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 3830 with sn: 00349",
-     "depth_m": 127,
+     "depth_m": 127.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -364,7 +364,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "10810",
-     "depth_m": 200,
+     "depth_m": 200.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -373,7 +373,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "10776",
-     "depth_m": 3003,
+     "depth_m": 3003.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -382,7 +382,7 @@
     {
      "model": "AANDERAA_RCM11",
      "serial": "00325",
-     "depth_m": 127,
+     "depth_m": 127.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -421,183 +421,6 @@
   {
    "site": "18N_24W_CVOO",
    "site_id": 141,
-   "name": "1900943",
-   "oceanops": {
-    "id": 483012,
-    "ref": "1900943"
-   },
-   "platform_type": "Float",
-   "wmo": "1900943",
-   "programme": "Argo_GEOMAR",
-   "country": "Germany",
-   "status": "data retrieved",
-   "deployed": {
-    "date": "2007-02-13",
-    "lat": 17.6047,
-    "lon": -24.293,
-    "cruise": "P348",
-    "ship": "Poseidon",
-    "ship_ices": "06PO"
-   },
-   "recovered": {
-    "date": "2007-12-27"
-   },
-   "instruments": [
-    {
-     "model": "SEABIRD_SBE41CP",
-     "serial": "n/a",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Pressure"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4330",
-     "serial": "n/a",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Oxygen, dissolved",
-      "Pressure"
-     ]
-    }
-   ],
-   "instrument_counts": {
-    "OceanOPS": 3
-   },
-   "links": [],
-   "notes": [],
-   "sources": [
-    "OceanOPS"
-   ],
-   "provenance": {
-    "wmo": "OceanOPS",
-    "programme": "OceanOPS",
-    "country": "OceanOPS",
-    "platform_type": "OceanOPS",
-    "status": "OceanOPS",
-    "deployed.date": "OceanOPS",
-    "deployed.lat": "OceanOPS",
-    "deployed.lon": "OceanOPS",
-    "deployed.cruise": "OceanOPS",
-    "deployed.ship": "OceanOPS",
-    "deployed.ship_ices": "OceanOPS",
-    "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
-   },
-   "issues": [
-    "a float, not a mooring, is assigned to this site",
-    "no recovery cruise name",
-    "3 instrument(s) without serial number",
-    "1 instrument(s) without model",
-    "3 instrument(s) without depth or height"
-   ]
-  },
-  {
-   "site": "18N_24W_CVOO",
-   "site_id": 141,
-   "name": "6900630",
-   "oceanops": {
-    "id": 488707,
-    "ref": "6900630"
-   },
-   "platform_type": "Float",
-   "wmo": "6900630",
-   "programme": "Argo_GEOMAR",
-   "country": "Germany",
-   "status": "data retrieved",
-   "deployed": {
-    "date": "2008-02-19",
-    "lat": 17.5025,
-    "lon": -24.3371,
-    "ship": "L'Atalante",
-    "ship_ices": "35A3"
-   },
-   "recovered": {
-    "date": "2011-11-25"
-   },
-   "instruments": [
-    {
-     "model": "SEABIRD_SBE41CP",
-     "serial": "n/a",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Pressure"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4330",
-     "serial": "n/a",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Oxygen, dissolved",
-      "Pressure"
-     ]
-    }
-   ],
-   "instrument_counts": {
-    "OceanOPS": 3
-   },
-   "links": [],
-   "notes": [],
-   "sources": [
-    "OceanOPS"
-   ],
-   "provenance": {
-    "wmo": "OceanOPS",
-    "programme": "OceanOPS",
-    "country": "OceanOPS",
-    "platform_type": "OceanOPS",
-    "status": "OceanOPS",
-    "deployed.date": "OceanOPS",
-    "deployed.lat": "OceanOPS",
-    "deployed.lon": "OceanOPS",
-    "deployed.ship": "OceanOPS",
-    "deployed.ship_ices": "OceanOPS",
-    "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
-   },
-   "issues": [
-    "a float, not a mooring, is assigned to this site",
-    "no deployment cruise name",
-    "no recovery cruise name",
-    "3 instrument(s) without serial number",
-    "1 instrument(s) without model",
-    "3 instrument(s) without depth or height"
-   ]
-  },
-  {
-   "site": "18N_24W_CVOO",
-   "site_id": 141,
    "name": "18N_24W_CVOO_02",
    "oceanops": {
     "id": 1129698,
@@ -608,7 +431,7 @@
    "country": "Germany",
    "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
-   "water_depth_m": -3600,
+   "water_depth_m": -3600.0,
    "deployed": {
     "date": "2008-03-14",
     "lat": 17.6067,
@@ -626,7 +449,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "10815",
-     "depth_m": 1329,
+     "depth_m": 1329.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -635,7 +458,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "34",
-     "depth_m": 3505,
+     "depth_m": 3505.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -645,7 +468,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "01723",
-     "depth_m": 77,
+     "depth_m": 77.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -655,7 +478,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01268",
-     "depth_m": 57,
+     "depth_m": 57.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -665,7 +488,7 @@
     {
      "model": "RBR_XR_420",
      "serial": "10385",
-     "depth_m": 301,
+     "depth_m": 301.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -677,7 +500,7 @@
     {
      "model": "TELEDYNE_WORKHORSE_300",
      "serial": "01522",
-     "depth_m": 103,
+     "depth_m": 103.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -686,7 +509,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02472",
-     "depth_m": 3504,
+     "depth_m": 3504.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -696,7 +519,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01550",
-     "depth_m": 1103,
+     "depth_m": 1103.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -706,7 +529,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03755",
-     "depth_m": 1403,
+     "depth_m": 1403.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -717,7 +540,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02618",
-     "depth_m": 3001,
+     "depth_m": 3001.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -727,7 +550,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02718",
-     "depth_m": 1702,
+     "depth_m": 1702.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -738,7 +561,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01682",
-     "depth_m": 201,
+     "depth_m": 201.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -748,7 +571,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "26",
-     "depth_m": 2029,
+     "depth_m": 2029.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -758,7 +581,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01162",
-     "depth_m": 128,
+     "depth_m": 128.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -768,7 +591,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02488",
-     "depth_m": 42,
+     "depth_m": 42.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -779,7 +602,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "42",
-     "depth_m": 1073,
+     "depth_m": 1073.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -789,7 +612,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01599",
-     "depth_m": 103,
+     "depth_m": 103.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -799,7 +622,7 @@
     {
      "model": "WETLABS_FLNTUSB",
      "serial": "268",
-     "depth_m": 42,
+     "depth_m": 42.0,
      "height_m": null,
      "variables": [
       "Diffuse attenuation coefficient (DAC), turbidity",
@@ -809,7 +632,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "36",
-     "depth_m": 3002,
+     "depth_m": 3002.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -819,7 +642,7 @@
     {
      "model": "NIOZ_DO_LOGGER",
      "serial": "A7",
-     "depth_m": 79,
+     "depth_m": 79.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -829,7 +652,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03415",
-     "depth_m": 2028,
+     "depth_m": 2028.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -840,7 +663,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "10074",
-     "depth_m": 3503,
+     "depth_m": 3503.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -849,7 +672,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03411",
-     "depth_m": 300,
+     "depth_m": 300.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -860,7 +683,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02262",
-     "depth_m": 603,
+     "depth_m": 603.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -871,7 +694,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02478",
-     "depth_m": 852,
+     "depth_m": 852.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -881,7 +704,7 @@
     {
      "model": "NIOZ_DO_LOGGER",
      "serial": "A4",
-     "depth_m": 401,
+     "depth_m": 401.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -891,7 +714,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "24",
-     "depth_m": 2529,
+     "depth_m": 2529.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -901,7 +724,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 3830 with sn: 00349",
-     "depth_m": 127,
+     "depth_m": 127.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -911,7 +734,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "09322",
-     "depth_m": 602,
+     "depth_m": 602.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -920,7 +743,7 @@
     {
      "model": "KUM_SEDIMENTTRAP41",
      "serial": "900000",
-     "depth_m": 1295,
+     "depth_m": 1295.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -929,7 +752,7 @@
     {
      "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
      "serial": "11804-1",
-     "depth_m": 3468,
+     "depth_m": 3468.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -938,7 +761,7 @@
     {
      "model": "AANDERAA_RCM11",
      "serial": "00325",
-     "depth_m": 127,
+     "depth_m": 127.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -947,7 +770,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02279",
-     "depth_m": 403,
+     "depth_m": 403.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -957,7 +780,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02617",
-     "depth_m": 2528,
+     "depth_m": 2528.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1008,7 +831,7 @@
    "country": "Germany",
    "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
-   "water_depth_m": -3595,
+   "water_depth_m": -3595.0,
    "deployed": {
     "date": "2009-10-27",
     "lat": 17.6067,
@@ -1026,7 +849,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00941",
-     "depth_m": 2700,
+     "depth_m": 2700.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1036,7 +859,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03754",
-     "depth_m": 1500,
+     "depth_m": 1500.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1047,7 +870,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "39",
-     "depth_m": 1752,
+     "depth_m": 1752.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1057,7 +880,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01322",
-     "depth_m": 850,
+     "depth_m": 850.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1067,7 +890,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00922",
-     "depth_m": 21,
+     "depth_m": 21.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1077,7 +900,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01288",
-     "depth_m": 182,
+     "depth_m": 182.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1087,7 +910,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03414",
-     "depth_m": 69,
+     "depth_m": 69.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1098,7 +921,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02271",
-     "depth_m": 299,
+     "depth_m": 299.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1109,7 +932,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "09831",
-     "depth_m": 3483,
+     "depth_m": 3483.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1118,7 +941,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02488",
-     "depth_m": 600,
+     "depth_m": 600.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1129,7 +952,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01317",
-     "depth_m": 89,
+     "depth_m": 89.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1139,7 +962,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02717",
-     "depth_m": 3485,
+     "depth_m": 3485.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1150,7 +973,7 @@
     {
      "model": "KUM_SEDIMENTTRAP41",
      "serial": "910004",
-     "depth_m": 1300,
+     "depth_m": 1300.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -1159,7 +982,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "00206",
-     "depth_m": 54,
+     "depth_m": 54.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1170,7 +993,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01316",
-     "depth_m": 54,
+     "depth_m": 54.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1180,7 +1003,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00952",
-     "depth_m": 1075,
+     "depth_m": 1075.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1190,7 +1013,7 @@
     {
      "model": "SAMI_CO2",
      "serial": "36",
-     "depth_m": 181,
+     "depth_m": 181.0,
      "height_m": null,
      "variables": [
       "pCO2"
@@ -1199,7 +1022,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00381",
-     "depth_m": 40,
+     "depth_m": 40.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1209,7 +1032,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00925",
-     "depth_m": 30,
+     "depth_m": 30.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1219,7 +1042,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "47",
-     "depth_m": 2701,
+     "depth_m": 2701.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1229,7 +1052,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00940",
-     "depth_m": 399,
+     "depth_m": 399.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1239,7 +1062,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "11441",
-     "depth_m": 598,
+     "depth_m": 598.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1248,7 +1071,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00942",
-     "depth_m": 2000,
+     "depth_m": 2000.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1258,7 +1081,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00938",
-     "depth_m": 1751,
+     "depth_m": 1751.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1268,7 +1091,7 @@
     {
      "model": "TELEDYNE_WORKHORSE_300",
      "serial": "02140",
-     "depth_m": 119,
+     "depth_m": 119.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1277,7 +1100,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 3830 with sn: 00219",
-     "depth_m": 182,
+     "depth_m": 182.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1287,7 +1110,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "23",
-     "depth_m": 2001,
+     "depth_m": 2001.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1297,7 +1120,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "11621",
-     "depth_m": 1330,
+     "depth_m": 1330.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1306,7 +1129,7 @@
     {
      "model": "KUM_SEDIMENTTRAP41",
      "serial": "910014",
-     "depth_m": 3449,
+     "depth_m": 3449.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -1356,7 +1179,7 @@
    "country": "Germany",
    "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
-   "water_depth_m": -3603,
+   "water_depth_m": -3603.0,
    "deployed": {
     "date": "2011-06-18",
     "lat": 17.6067,
@@ -1375,7 +1198,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00929",
-     "depth_m": 399,
+     "depth_m": 399.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1385,7 +1208,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "58",
-     "depth_m": 2001,
+     "depth_m": 2001.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1395,7 +1218,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "00954",
-     "depth_m": 27,
+     "depth_m": 27.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1405,7 +1228,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 3830 with sn: 00937",
-     "depth_m": 53,
+     "depth_m": 53.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1415,7 +1238,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 3830 with sn: 00946",
-     "depth_m": 182,
+     "depth_m": 182.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1425,7 +1248,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02488",
-     "depth_m": 182,
+     "depth_m": 182.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1436,7 +1259,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00939",
-     "depth_m": 2000,
+     "depth_m": 2000.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1446,7 +1269,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "10501",
-     "depth_m": 598,
+     "depth_m": 598.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1455,7 +1278,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00933",
-     "depth_m": 3485,
+     "depth_m": 3485.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1465,7 +1288,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00780",
-     "depth_m": 849,
+     "depth_m": 849.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1475,7 +1298,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "09726",
-     "depth_m": 1330,
+     "depth_m": 1330.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1484,7 +1307,7 @@
     {
      "model": "SAMI_CO2",
      "serial": "37",
-     "depth_m": 181,
+     "depth_m": 181.0,
      "height_m": null,
      "variables": [
       "pCO2"
@@ -1493,7 +1316,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "00949",
-     "depth_m": 19,
+     "depth_m": 19.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1503,7 +1326,7 @@
     {
      "model": "WETLABS_FLNTUSB",
      "serial": "1833",
-     "depth_m": 53,
+     "depth_m": 53.0,
      "height_m": null,
      "variables": [
       "Diffuse attenuation coefficient (DAC), turbidity",
@@ -1513,7 +1336,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "48",
-     "depth_m": 1751,
+     "depth_m": 1751.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1523,7 +1346,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00935",
-     "depth_m": 2700,
+     "depth_m": 2700.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1533,7 +1356,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02263",
-     "depth_m": 600,
+     "depth_m": 600.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1544,7 +1367,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00921",
-     "depth_m": 299,
+     "depth_m": 299.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1554,7 +1377,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "00961",
-     "depth_m": 37,
+     "depth_m": 37.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1564,7 +1387,7 @@
     {
      "model": "TELEDYNE_WORKHORSE_300",
      "serial": "01972",
-     "depth_m": 119,
+     "depth_m": 119.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1573,7 +1396,7 @@
     {
      "model": "KUM_SEDIMENTTRAP41",
      "serial": "89008",
-     "depth_m": 1300,
+     "depth_m": 1300.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -1582,7 +1405,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00055",
-     "depth_m": 1075,
+     "depth_m": 1075.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1592,7 +1415,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "69",
-     "depth_m": 3486,
+     "depth_m": 3486.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1602,7 +1425,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00937",
-     "depth_m": 1750,
+     "depth_m": 1750.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1612,7 +1435,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00910",
-     "depth_m": 67,
+     "depth_m": 67.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1622,7 +1445,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00934",
-     "depth_m": 89,
+     "depth_m": 89.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1632,7 +1455,7 @@
     {
      "model": "SAMI_CO2",
      "serial": "25",
-     "depth_m": 87,
+     "depth_m": 87.0,
      "height_m": null,
      "variables": [
       "pCO2"
@@ -1641,7 +1464,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "67",
-     "depth_m": 2701,
+     "depth_m": 2701.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1651,7 +1474,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02712",
-     "depth_m": 1500,
+     "depth_m": 1500.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1662,7 +1485,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00278",
-     "depth_m": 53,
+     "depth_m": 53.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1672,7 +1495,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "11442",
-     "depth_m": 3483,
+     "depth_m": 3483.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1681,7 +1504,7 @@
     {
      "model": "KUM_SEDIMENTTRAP41",
      "serial": "910015",
-     "depth_m": 3449,
+     "depth_m": 3449.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -1730,7 +1553,7 @@
    "country": "Germany",
    "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
-   "water_depth_m": -3603,
+   "water_depth_m": -3603.0,
    "deployed": {
     "date": "2012-10-25",
     "lat": 17.6067,
@@ -1749,7 +1572,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02264",
-     "depth_m": 1501,
+     "depth_m": 1501.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1760,7 +1583,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "01717",
-     "depth_m": 25,
+     "depth_m": 25.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1771,7 +1594,7 @@
     {
      "model": "SEABIRD_SBE37_IMP",
      "serial": "07472",
-     "depth_m": 45,
+     "depth_m": 45.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1781,7 +1604,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "00960",
-     "depth_m": 85,
+     "depth_m": 85.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1791,7 +1614,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01320",
-     "depth_m": 3567,
+     "depth_m": 3567.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1801,7 +1624,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "70",
-     "depth_m": 47,
+     "depth_m": 47.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1811,7 +1634,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02265",
-     "depth_m": 299,
+     "depth_m": 299.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1822,7 +1645,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02809",
-     "depth_m": 10,
+     "depth_m": 10.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1832,7 +1655,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03413",
-     "depth_m": 1076,
+     "depth_m": 1076.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1843,7 +1666,7 @@
     {
      "model": "WETLABS_FLNTUSB",
      "serial": "1616",
-     "depth_m": 65,
+     "depth_m": 65.0,
      "height_m": null,
      "variables": [
       "Diffuse attenuation coefficient (DAC), turbidity",
@@ -1853,7 +1676,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "27",
-     "depth_m": 2701,
+     "depth_m": 2701.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1863,7 +1686,7 @@
     {
      "model": "KUM_SEDIMENTTRAP41",
      "serial": "900000",
-     "depth_m": 1299,
+     "depth_m": 1299.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -1872,7 +1695,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "01721",
-     "depth_m": 399,
+     "depth_m": 399.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1882,7 +1705,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 3830 with sn: 00939",
-     "depth_m": 120,
+     "depth_m": 120.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1892,7 +1715,7 @@
     {
      "model": "SAMI_CO2",
      "serial": "C0048",
-     "depth_m": 121,
+     "depth_m": 121.0,
      "height_m": null,
      "variables": [
       "pCO2"
@@ -1901,7 +1724,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "20",
-     "depth_m": 3568,
+     "depth_m": 3568.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1911,7 +1734,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "46",
-     "depth_m": 2000,
+     "depth_m": 2000.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -1921,7 +1744,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00957",
-     "depth_m": 1999,
+     "depth_m": 1999.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1931,7 +1754,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00053",
-     "depth_m": 1751,
+     "depth_m": 1751.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1941,7 +1764,7 @@
     {
      "model": "TELEDYNE_WORKHORSE_300",
      "serial": "01972",
-     "depth_m": 148,
+     "depth_m": 148.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1950,7 +1773,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "10555",
-     "depth_m": 599,
+     "depth_m": 599.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -1959,7 +1782,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01162",
-     "depth_m": 3000,
+     "depth_m": 3000.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1969,7 +1792,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03753",
-     "depth_m": 25,
+     "depth_m": 25.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1980,7 +1803,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "01520",
-     "depth_m": 120,
+     "depth_m": 120.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -1990,7 +1813,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "24",
-     "depth_m": 3001,
+     "depth_m": 3001.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2000,7 +1823,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02492",
-     "depth_m": 600,
+     "depth_m": 600.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2010,7 +1833,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00381",
-     "depth_m": 850,
+     "depth_m": 850.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2020,7 +1843,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 3830 with sn: 00938",
-     "depth_m": 45,
+     "depth_m": 45.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2030,7 +1853,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "11622",
-     "depth_m": 2996,
+     "depth_m": 2996.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2039,7 +1862,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00938",
-     "depth_m": 2700,
+     "depth_m": 2700.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2049,7 +1872,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02934",
-     "depth_m": 65,
+     "depth_m": 65.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2059,7 +1882,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "34",
-     "depth_m": 1752,
+     "depth_m": 1752.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2069,7 +1892,7 @@
     {
      "model": "AANDERAA_RCM8",
      "serial": "12005",
-     "depth_m": 1305,
+     "depth_m": 1305.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2078,7 +1901,7 @@
     {
      "model": "KUM_SEDIMENTTRAP41",
      "serial": "940060",
-     "depth_m": 2993,
+     "depth_m": 2993.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -2127,7 +1950,7 @@
    "country": "Germany",
    "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
-   "water_depth_m": -3604,
+   "water_depth_m": -3604.0,
    "deployed": {
     "date": "2014-04-20",
     "lat": 17.6983,
@@ -2146,7 +1969,7 @@
     {
      "model": "NORTEK_AQUADOPP_6000",
      "serial": "P26209-36",
-     "depth_m": 616,
+     "depth_m": 616.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2155,7 +1978,7 @@
     {
      "model": "KUM_SEDIMENTTRAP41",
      "serial": "910015",
-     "depth_m": 1304,
+     "depth_m": 1304.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -2164,7 +1987,7 @@
     {
      "model": "SEABIRD_SBE37_IMP_PRES",
      "serial": "10660",
-     "depth_m": 3548,
+     "depth_m": 3548.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2175,7 +1998,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00952",
-     "depth_m": 71,
+     "depth_m": 71.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2185,7 +2008,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "10696",
-     "depth_m": 12,
+     "depth_m": 12.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2196,7 +2019,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02488",
-     "depth_m": 1106,
+     "depth_m": 1106.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2207,7 +2030,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01268",
-     "depth_m": 120,
+     "depth_m": 120.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2217,7 +2040,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "67",
-     "depth_m": 50,
+     "depth_m": 50.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2227,7 +2050,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "10709",
-     "depth_m": 755,
+     "depth_m": 755.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2238,7 +2061,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01285",
-     "depth_m": 201,
+     "depth_m": 201.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2248,7 +2071,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03752",
-     "depth_m": 1500,
+     "depth_m": 1500.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2259,7 +2082,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02712",
-     "depth_m": 27,
+     "depth_m": 27.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2270,7 +2093,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 4330 with sn: 00385",
-     "depth_m": 43,
+     "depth_m": 43.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2280,7 +2103,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01269",
-     "depth_m": 161,
+     "depth_m": 161.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2290,7 +2113,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "06862",
-     "depth_m": 12,
+     "depth_m": 12.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2301,7 +2124,7 @@
     {
      "model": "WETLABS_FLNTUSB",
      "serial": "2856",
-     "depth_m": 71,
+     "depth_m": 71.0,
      "height_m": null,
      "variables": [
       "Diffuse attenuation coefficient (DAC), turbidity",
@@ -2311,7 +2134,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01583",
-     "depth_m": 91,
+     "depth_m": 91.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2321,7 +2144,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 3830 with sn: 00937",
-     "depth_m": 120,
+     "depth_m": 120.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2331,7 +2154,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "00961",
-     "depth_m": 43,
+     "depth_m": 43.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2341,7 +2164,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03415",
-     "depth_m": 403,
+     "depth_m": 403.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2352,7 +2175,7 @@
     {
      "model": "NORTEK_AQUADOPP_6000",
      "serial": "P26209-13",
-     "depth_m": 3014,
+     "depth_m": 3014.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2361,7 +2184,7 @@
     {
      "model": "NORTEK_AQUADOPP_6000",
      "serial": "P26209-34",
-     "depth_m": 1316,
+     "depth_m": 1316.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2370,7 +2193,7 @@
     {
      "model": "TELEDYNE_WORKHORSE_150",
      "serial": "14910",
-     "depth_m": 301,
+     "depth_m": 301.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2379,7 +2202,7 @@
     {
      "model": "SAMI_CO2",
      "serial": "C0067",
-     "depth_m": 121,
+     "depth_m": 121.0,
      "height_m": null,
      "variables": [
       "pCO2"
@@ -2418,104 +2241,6 @@
   {
    "site": "18N_24W_CVOO",
    "site_id": 141,
-   "name": "1901365",
-   "oceanops": {
-    "id": 513424,
-    "ref": "1901365"
-   },
-   "platform_type": "Float",
-   "wmo": "1901365",
-   "programme": "Argo_BSH",
-   "country": "Germany",
-   "status": "data retrieved",
-   "deployed": {
-    "date": "2014-06-25",
-    "lat": 18,
-    "lon": -17.2,
-    "cruise": "M107",
-    "ship": "Meteor (1986)",
-    "ship_ices": "06M3"
-   },
-   "recovered": {
-    "date": "2018-01-16"
-   },
-   "instruments": [
-    {
-     "model": "SEABIRD_SBE41CP",
-     "serial": "6433",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Pressure"
-     ]
-    },
-    {
-     "model": "AANDERAA_OPTODE_4330",
-     "serial": "1572",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Oxygen, dissolved"
-     ]
-    },
-    {
-     "model": "DRUCK_2900PSIA",
-     "serial": "3874888",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Pressure"
-     ]
-    },
-    {
-     "model": "",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Oxygen, dissolved",
-      "Pressure"
-     ]
-    }
-   ],
-   "instrument_counts": {
-    "OceanOPS": 4
-   },
-   "links": [],
-   "notes": [],
-   "sources": [
-    "OceanOPS"
-   ],
-   "provenance": {
-    "wmo": "OceanOPS",
-    "programme": "OceanOPS",
-    "country": "OceanOPS",
-    "platform_type": "OceanOPS",
-    "status": "OceanOPS",
-    "deployed.date": "OceanOPS",
-    "deployed.lat": "OceanOPS",
-    "deployed.lon": "OceanOPS",
-    "deployed.cruise": "OceanOPS",
-    "deployed.ship": "OceanOPS",
-    "deployed.ship_ices": "OceanOPS",
-    "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
-   },
-   "issues": [
-    "a float, not a mooring, is assigned to this site",
-    "no recovery cruise name",
-    "1 instrument(s) without serial number",
-    "1 instrument(s) without model",
-    "4 instrument(s) without depth or height"
-   ]
-  },
-  {
-   "site": "18N_24W_CVOO",
-   "site_id": 141,
    "name": "18N_24W_CVOO_Winch_01",
    "oceanops": {
     "id": 1129721,
@@ -2526,7 +2251,7 @@
    "country": "Germany",
    "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
-   "water_depth_m": -3603,
+   "water_depth_m": -3603.0,
    "deployed": {
     "date": "2015-09-09",
     "lat": 17.6045,
@@ -2545,7 +2270,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "64",
-     "depth_m": 168,
+     "depth_m": 168.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2555,7 +2280,7 @@
     {
      "model": "TELEDYNE_WORKHORSE_300",
      "serial": "01972",
-     "depth_m": 168,
+     "depth_m": 168.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2604,7 +2329,7 @@
    "country": "Germany",
    "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
-   "water_depth_m": -3604,
+   "water_depth_m": -3604.0,
    "deployed": {
     "date": "2016-09-01",
     "lat": 17.6066,
@@ -2623,7 +2348,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "77",
-     "depth_m": 277,
+     "depth_m": 277.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2633,7 +2358,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "00381",
-     "depth_m": 1499,
+     "depth_m": 1499.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2643,7 +2368,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "07416",
-     "depth_m": 12,
+     "depth_m": 12.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2653,7 +2378,7 @@
     {
      "model": "Contros_Optode_Hydroflash",
      "serial": "0216-005",
-     "depth_m": 196,
+     "depth_m": 196.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2663,7 +2388,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02246",
-     "depth_m": 167,
+     "depth_m": 167.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2673,7 +2398,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02245",
-     "depth_m": 237,
+     "depth_m": 237.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2683,7 +2408,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "10705",
-     "depth_m": 3578,
+     "depth_m": 3578.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2694,7 +2419,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "06863",
-     "depth_m": 1105,
+     "depth_m": 1105.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2705,7 +2430,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01268",
-     "depth_m": 829,
+     "depth_m": 829.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2715,7 +2440,7 @@
     {
      "model": "Contros_Optode_Hydroflash",
      "serial": "0216-003",
-     "depth_m": 196,
+     "depth_m": 196.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2725,7 +2450,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02251",
-     "depth_m": 277,
+     "depth_m": 277.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2735,7 +2460,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "03144",
-     "depth_m": 479,
+     "depth_m": 479.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2745,7 +2470,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 4330 with sn: 00385",
-     "depth_m": 115,
+     "depth_m": 115.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2755,7 +2480,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "10650",
-     "depth_m": 27,
+     "depth_m": 27.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2766,7 +2491,7 @@
     {
      "model": "WETLABS_FLNTUSB",
      "serial": "1834",
-     "depth_m": 147,
+     "depth_m": 147.0,
      "height_m": null,
      "variables": [
       "Diffuse attenuation coefficient (DAC), turbidity",
@@ -2776,7 +2501,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02492",
-     "depth_m": 115,
+     "depth_m": 115.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2786,7 +2511,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02472",
-     "depth_m": 147,
+     "depth_m": 147.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2796,7 +2521,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "02485",
-     "depth_m": 196,
+     "depth_m": 196.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2807,7 +2532,7 @@
     {
      "model": "SAMI_CO2",
      "serial": "C0067",
-     "depth_m": 197,
+     "depth_m": 197.0,
      "height_m": null,
      "variables": [
       "pCO2"
@@ -2816,7 +2541,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 3830 with sn: 00839",
-     "depth_m": 196,
+     "depth_m": 196.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2826,7 +2551,7 @@
     {
      "model": "NORTEK_AQUADOPP_6000_IM",
      "serial": "P26209-06",
-     "depth_m": 3003,
+     "depth_m": 3003.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2835,7 +2560,7 @@
     {
      "model": "TELEDYNE_WORKHORSE_150",
      "serial": "21861",
-     "depth_m": 377,
+     "depth_m": 377.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2844,7 +2569,7 @@
     {
      "model": "NORTEK_AQUADOPP_6000_IM",
      "serial": "P26209-01",
-     "depth_m": 690,
+     "depth_m": 690.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2853,7 +2578,7 @@
     {
      "model": "NORTEK_AQUADOPP_6000_IM",
      "serial": "P26209-03",
-     "depth_m": 1311,
+     "depth_m": 1311.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -2902,7 +2627,7 @@
    "country": "Germany",
    "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
-   "water_depth_m": -3648,
+   "water_depth_m": -3648.0,
    "deployed": {
     "date": "2018-02-14",
     "lat": 17.6089,
@@ -2921,7 +2646,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "06857",
-     "depth_m": 119,
+     "depth_m": 119.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2932,7 +2657,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "02248",
-     "depth_m": 89,
+     "depth_m": 89.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2942,7 +2667,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 3830 with sn: 01138",
-     "depth_m": 119,
+     "depth_m": 119.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2952,7 +2677,7 @@
     {
      "model": "Contros_Optode_Hydroflash",
      "serial": "0617-001",
-     "depth_m": 119,
+     "depth_m": 119.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2962,7 +2687,7 @@
     {
      "model": "KUM_SEDIMENTTRAP41",
      "serial": "910026",
-     "depth_m": 1299,
+     "depth_m": 1299.0,
      "height_m": null,
      "variables": [
       "Ocean suspended sediments concentration"
@@ -2971,7 +2696,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01282",
-     "depth_m": 160,
+     "depth_m": 160.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -2981,7 +2706,7 @@
     {
      "model": "GEOMAR_DO_LOGGER",
      "serial": "AADI Optode 4330 with sn: 00383",
-     "depth_m": 42,
+     "depth_m": 42.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -2991,7 +2716,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "10632",
-     "depth_m": 1098,
+     "depth_m": 1098.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3002,7 +2727,7 @@
     {
      "model": "Contros_Optode_Hydroflash",
      "serial": "0617-002",
-     "depth_m": 119,
+     "depth_m": 119.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -3012,7 +2737,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02255",
-     "depth_m": 1500,
+     "depth_m": 1500.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3022,7 +2747,7 @@
     {
      "model": "NORTEK_AQUADOPP_6000",
      "serial": "P26209-36",
-     "depth_m": 3000,
+     "depth_m": 3000.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -3031,7 +2756,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "10713",
-     "depth_m": 403,
+     "depth_m": 403.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3042,7 +2767,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02256",
-     "depth_m": 747,
+     "depth_m": 747.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3052,7 +2777,7 @@
     {
      "model": "Plankton_Sampler_GEOMAR_hosted",
      "serial": "kpo1202_instr23_393m_unknown_serialnumber",
-     "depth_m": 393,
+     "depth_m": 393.0,
      "height_m": null,
      "variables": [
       "Plankton"
@@ -3061,7 +2786,7 @@
     {
      "model": "Plankton_Sampler_GEOMAR_hosted",
      "serial": "kpo1202_instr18_131m_unknown_serialnumber",
-     "depth_m": 131,
+     "depth_m": 131.0,
      "height_m": null,
      "variables": [
       "Plankton"
@@ -3070,7 +2795,7 @@
     {
      "model": "Plankton_Sampler_GEOMAR_hosted",
      "serial": "kpo1202_instr32_1490m_unknown_serialnumber",
-     "depth_m": 1490,
+     "depth_m": 1490.0,
      "height_m": null,
      "variables": [
       "Plankton"
@@ -3079,7 +2804,7 @@
     {
      "model": "Plankton_Sampler_GEOMAR_hosted",
      "serial": "kpo1202_instr36_3579m_unknown_serialnumber",
-     "depth_m": 3579,
+     "depth_m": 3579.0,
      "height_m": null,
      "variables": [
       "Plankton"
@@ -3088,7 +2813,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02716",
-     "depth_m": 33,
+     "depth_m": 33.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3099,7 +2824,7 @@
     {
      "model": "Plankton_Sampler_GEOMAR_hosted",
      "serial": "kpo1202_instr38_3579m_unknown_serialnumber",
-     "depth_m": 3579,
+     "depth_m": 3579.0,
      "height_m": null,
      "variables": [
       "Plankton"
@@ -3108,7 +2833,7 @@
     {
      "model": "TELEDYNE_WORKHORSE_150",
      "serial": "14911",
-     "depth_m": 301,
+     "depth_m": 301.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -3117,7 +2842,7 @@
     {
      "model": "NORTEK_AQUADOPP_6000",
      "serial": "P26209-13",
-     "depth_m": 1351,
+     "depth_m": 1351.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -3126,7 +2851,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "03411",
-     "depth_m": 42,
+     "depth_m": 42.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3137,7 +2862,7 @@
     {
      "model": "WETLABS_FLNTUSB",
      "serial": "2856",
-     "depth_m": 69,
+     "depth_m": 69.0,
      "height_m": null,
      "variables": [
       "Diffuse attenuation coefficient (DAC), turbidity",
@@ -3147,7 +2872,7 @@
     {
      "model": "Plankton_Sampler_GEOMAR_hosted",
      "serial": "kpo1202_instr27_737m_unknown_serialnumber",
-     "depth_m": 737,
+     "depth_m": 737.0,
      "height_m": null,
      "variables": [
       "Plankton"
@@ -3156,7 +2881,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "77",
-     "depth_m": 44,
+     "depth_m": 44.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -3166,7 +2891,7 @@
     {
      "model": "Plankton_Sampler_GEOMAR_hosted",
      "serial": "kpo1202_instr33_1490m_unknown_serialnumber",
-     "depth_m": 1490,
+     "depth_m": 1490.0,
      "height_m": null,
      "variables": [
       "Plankton"
@@ -3175,7 +2900,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "01718",
-     "depth_m": 19,
+     "depth_m": 19.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3185,7 +2910,7 @@
     {
      "model": "Plankton_Sampler_GEOMAR_hosted",
      "serial": "kpo1202_instr22_393m_unknown_serialnumber",
-     "depth_m": 393,
+     "depth_m": 393.0,
      "height_m": null,
      "variables": [
       "Plankton"
@@ -3194,7 +2919,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02271",
-     "depth_m": 200,
+     "depth_m": 200.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3205,7 +2930,7 @@
     {
      "model": "NORTEK_AQUADOPP_6000_IM",
      "serial": "P26209-01",
-     "depth_m": 612,
+     "depth_m": 612.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -3214,7 +2939,7 @@
     {
      "model": "SAMI_CO2",
      "serial": "C0048",
-     "depth_m": 121,
+     "depth_m": 121.0,
      "height_m": null,
      "variables": [
       "pCO2"
@@ -3223,7 +2948,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "10698",
-     "depth_m": 3579,
+     "depth_m": 3579.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3234,7 +2959,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01550",
-     "depth_m": 69,
+     "depth_m": 69.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3244,7 +2969,7 @@
     {
      "model": "Plankton_Sampler_GEOMAR_hosted",
      "serial": "kpo1202_instr17_131m_unknown_serialnumber",
-     "depth_m": 131,
+     "depth_m": 131.0,
      "height_m": null,
      "variables": [
       "Plankton"
@@ -3253,7 +2978,7 @@
     {
      "model": "Plankton_Sampler_GEOMAR_hosted",
      "serial": "kpo1202_instr26_737m_unknown_serialnumber",
-     "depth_m": 737,
+     "depth_m": 737.0,
      "height_m": null,
      "variables": [
       "Plankton"
@@ -3721,91 +3446,6 @@
   {
    "site": "18N_24W_CVOO",
    "site_id": 141,
-   "name": "3101558_100",
-   "oceanops": {
-    "id": 1125981,
-    "ref": "3101558_100"
-   },
-   "platform_type": "SVP",
-   "wmo": "3101558",
-   "programme": "SIO-DB",
-   "country": "United States",
-   "status": "data retrieved",
-   "deployed": {
-    "date": "2019-12-09",
-    "lat": 17.5933,
-    "lon": -24.2817,
-    "cruise": "M160",
-    "ship": "Meteor (1986)",
-    "ship_ices": "06M3"
-   },
-   "recovered": {
-    "date": "2021-06-14"
-   },
-   "instruments": [
-    {
-     "model": "",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Atmospheric pressure",
-      "Sea surface temperature"
-     ]
-    },
-    {
-     "model": "GENERIC_SST THERMOMETER",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Sea surface temperature"
-     ]
-    },
-    {
-     "model": "GENERIC_BAROMETER",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Atmospheric pressure"
-     ]
-    }
-   ],
-   "instrument_counts": {
-    "OceanOPS": 3
-   },
-   "links": [],
-   "notes": [],
-   "sources": [
-    "OceanOPS"
-   ],
-   "provenance": {
-    "wmo": "OceanOPS",
-    "programme": "OceanOPS",
-    "country": "OceanOPS",
-    "platform_type": "OceanOPS",
-    "status": "OceanOPS",
-    "deployed.date": "OceanOPS",
-    "deployed.lat": "OceanOPS",
-    "deployed.lon": "OceanOPS",
-    "deployed.cruise": "OceanOPS",
-    "deployed.ship": "OceanOPS",
-    "deployed.ship_ices": "OceanOPS",
-    "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
-   },
-   "issues": [
-    "a svp, not a mooring, is assigned to this site",
-    "no recovery cruise name",
-    "3 instrument(s) without serial number",
-    "1 instrument(s) without model",
-    "3 instrument(s) without depth or height"
-   ]
-  },
-  {
-   "site": "18N_24W_CVOO",
-   "site_id": 141,
    "name": "18N_24W_CVOO_11",
    "oceanops": {
     "id": 1149583,
@@ -3816,7 +3456,7 @@
    "country": "Germany",
    "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
-   "water_depth_m": -3595,
+   "water_depth_m": -3595.0,
    "deployed": {
     "date": "2021-07-07",
     "lat": 17.6099,
@@ -3835,7 +3475,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "06855",
-     "depth_m": 3565,
+     "depth_m": 3565.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3846,7 +3486,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02265",
-     "depth_m": 18,
+     "depth_m": 18.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3857,7 +3497,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "03196",
-     "depth_m": 124,
+     "depth_m": 124.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3867,7 +3507,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "06859",
-     "depth_m": 191,
+     "depth_m": 191.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3878,7 +3518,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02261",
-     "depth_m": 1,
+     "depth_m": 1.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3888,7 +3528,7 @@
     {
      "model": "SEABIRD_SBE37_SM",
      "serial": "01942",
-     "depth_m": 738,
+     "depth_m": 738.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3898,7 +3538,7 @@
     {
      "model": "SEABIRD_SBE37_IM_PRES",
      "serial": "02713",
-     "depth_m": 112,
+     "depth_m": 112.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3909,7 +3549,7 @@
     {
      "model": "WETLABS_FLNTUSB",
      "serial": "1616",
-     "depth_m": 62,
+     "depth_m": 62.0,
      "height_m": null,
      "variables": [
       "Diffuse attenuation coefficient (DAC), turbidity",
@@ -3919,7 +3559,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02256",
-     "depth_m": 82,
+     "depth_m": 82.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3929,7 +3569,7 @@
     {
      "model": "Kongsberg CONTROS HydroFlash O2",
      "serial": "0216-003",
-     "depth_m": 738,
+     "depth_m": 738.0,
      "height_m": null,
      "variables": [
       "Oxygen, dissolved"
@@ -3938,7 +3578,7 @@
     {
      "model": "NORTEK_AQUADOPP_6000",
      "serial": "45212-1-1002",
-     "depth_m": 2997,
+     "depth_m": 2997.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -3947,7 +3587,7 @@
     {
      "model": "TELEDYNE_WORKHORSE_150",
      "serial": "14909",
-     "depth_m": 293,
+     "depth_m": 293.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -3956,7 +3596,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02799",
-     "depth_m": 62,
+     "depth_m": 62.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -3966,7 +3606,7 @@
     {
      "model": "AANDERAA_OPTODE_3830",
      "serial": "00938",
-     "depth_m": 112,
+     "depth_m": 112.0,
      "height_m": null,
      "variables": [
       "Oxygen, dissolved"
@@ -3975,7 +3615,7 @@
     {
      "model": "NORTEK_AQUADOPP_6000",
      "serial": "45212-1-999",
-     "depth_m": 591,
+     "depth_m": 591.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -3984,7 +3624,7 @@
     {
      "model": "AANDERAA_OPTODE_3830",
      "serial": "00383",
-     "depth_m": 35,
+     "depth_m": 35.0,
      "height_m": null,
      "variables": [
       "Oxygen, dissolved"
@@ -3993,7 +3633,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "10713",
-     "depth_m": 1492,
+     "depth_m": 1492.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4004,7 +3644,7 @@
     {
      "model": "NORTEK_AQUADOPP_6000",
      "serial": "45212-1-1000",
-     "depth_m": 1340,
+     "depth_m": 1340.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -4013,7 +3653,7 @@
     {
      "model": "GEOMAR_TP_LOGGER",
      "serial": "61",
-     "depth_m": 40,
+     "depth_m": 40.0,
      "height_m": null,
      "variables": [
       "Ocean temperature",
@@ -4023,7 +3663,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "10700",
-     "depth_m": 1090,
+     "depth_m": 1090.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4034,7 +3674,7 @@
     {
      "model": "SEABIRD_SBE37_SM_PRES",
      "serial": "10635",
-     "depth_m": 389,
+     "depth_m": 389.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4045,7 +3685,7 @@
     {
      "model": "SEABIRD_SBE37_IM",
      "serial": "02252",
-     "depth_m": 35,
+     "depth_m": 35.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4055,7 +3695,7 @@
     {
      "model": "VEMCO_VR2W",
      "serial": "112332",
-     "depth_m": 36,
+     "depth_m": 36.0,
      "height_m": null,
      "variables": [
       "Ambient noise/sound"
@@ -4104,7 +3744,7 @@
    "country": "Germany",
    "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
-   "water_depth_m": 3604,
+   "water_depth_m": 3604.0,
    "deployed": {
     "date": "2023-06-09",
     "lat": 17.6067,
@@ -4114,7 +3754,9 @@
     "ship_ices": "06M2"
    },
    "recovered": {
-    "cruise": "Subsurface Mooring Custom"
+    "cruise": "Subsurface Mooring Custom",
+    "ship_ices": "29IN",
+    "ship": "Investigador I"
    },
    "instruments": [],
    "instrument_counts": {
@@ -4138,11 +3780,12 @@
     "deployed.cruise": "OceanOPS",
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
-    "recovered.cruise": "OceanOPS"
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship_ices": "derived from cruise name",
+    "recovered.ship": "ICES code"
    },
    "issues": [
     "recovered, but no recovery date",
-    "no ICES code for the recovery ship",
     "no instruments registered"
    ]
   }

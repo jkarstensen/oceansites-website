@@ -1,0 +1,67 @@
+{
+ "site": "ESTOC",
+ "deployments": [
+  {
+   "site": "ESTOC",
+   "site_id": 151,
+   "name": "ESTOC-1",
+   "oceanops": {
+    "id": 1109941,
+    "ref": "1300471_012"
+   },
+   "wmo": "1300471",
+   "programme": "ESTOC_EMSO_ICOS",
+   "country": "Spain",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2003-04-13",
+    "lat": 29.0,
+    "lon": -15.5
+   },
+   "recovered": {
+    "date": "2003-10-29"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "site": "K276",
+ "deployments": [
+  {
+   "site": "K276",
+   "site_id": 70,
+   "name": "K276",
+   "oceanops": {
+    "id": 1109908,
+    "ref": "1800478_030"
+   },
+   "wmo": "1800478",
+   "programme": "OS-IO-Warnemuende",
+   "country": "Germany",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1980-04-01",
+    "lat": 33.0,
+    "lon": -22.0
+   },
+   "recovered": {
+    "date": "1980-10-17"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Depth",
+      "Latitude",
+      "Longitude",
+      "Ocean salinity",
+      "Ocean surface currents (vector)",
+      "Ocean temperature",
+      "Pressure",
+      "Time"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

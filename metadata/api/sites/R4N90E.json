@@ -1,0 +1,57 @@
+{
+ "site": "R4N90E",
+ "deployments": [
+  {
+   "site": "R4N90E",
+   "site_id": 180,
+   "name": "4N90E",
+   "oceanops": {
+    "id": 1119203,
+    "ref": "2300006"
+   },
+   "wmo": "2300006",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "platform_type": "Tropical Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2006-11-16",
+    "lat": 4.0,
+    "lon": 90.0,
+    "cruise": "IO2-06-BJ",
+    "ship": "Baruna Jaya I",
+    "ship_ices": "42BJ"
+   },
+   "recovered": {
+    "date": "2007-10-07"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  }
+ ]
+}

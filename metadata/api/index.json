@@ -1,6 +1,6 @@
 {
  "name": "OceanSITES metadata",
- "generated": "2026-12-11T15:00Z",
+ "generated": "2026-12-11T15:08Z",
  "licence": "CC BY 4.0",
  "contact": "projectoffice@oceansites.org",
  "sources": [
@@ -9,11 +9,11 @@
   "OceanOPS export",
   "OceanOPS"
  ],
- "sites": 2,
- "deployments": 38,
- "instruments": 573,
- "issues": 79,
- "oceanops_updates": 61,
+ "sites": 397,
+ "deployments": 1955,
+ "instruments": 11860,
+ "issues": 4870,
+ "oceanops_updates": 117,
  "files": {
   "sites": "sites.json",
   "site": "sites/<SITE>.json",

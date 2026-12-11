@@ -1,0 +1,703 @@
+{
+ "site": "RAPID-MAR1L",
+ "deployments": [
+  {
+   "site": "RAPID-MAR1L",
+   "site_id": 197,
+   "name": "RAPID-MAR1L1_1",
+   "oceanops": {
+    "id": 1132994,
+    "ref": "4801060"
+   },
+   "wmo": "4801060",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -4914.0,
+   "deployed": {
+    "date": "2005-04-23",
+    "lat": 25.6288,
+    "lon": -50.4159,
+    "cruise": "CD170 ",
+    "ship": "Ocean Researcher",
+    "ship_ices": "74OA"
+   },
+   "recovered": {
+    "date": "2007-10-26"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "RAPID-MAR1L",
+   "site_id": 197,
+   "name": "RAPID-MAR1L2_2",
+   "oceanops": {
+    "id": 1132995,
+    "ref": "4801061"
+   },
+   "wmo": "4801061",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -5230.0,
+   "deployed": {
+    "date": "2006-05-25",
+    "lat": 24.2103,
+    "lon": -49.7273,
+    "cruise": "D304 ",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2008-11-08"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "RAPID-MAR1L",
+   "site_id": 197,
+   "name": "RAPID-MAR1L3_3",
+   "oceanops": {
+    "id": 1132996,
+    "ref": "4801060_001"
+   },
+   "wmo": "4801060",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -5227.0,
+   "deployed": {
+    "date": "2007-10-25",
+    "lat": 24.1947,
+    "lon": -49.7107,
+    "cruise": "D324 ",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2009-11-06"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "RAPID-MAR1L",
+   "site_id": 197,
+   "name": "RAPID-MAR1L4_4",
+   "oceanops": {
+    "id": 1132997,
+    "ref": "4801061_001"
+   },
+   "wmo": "4801061",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -5232.0,
+   "deployed": {
+    "date": "2008-11-10",
+    "lat": 24.2038,
+    "lon": -49.7283,
+    "cruise": "D334 ",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2010-12-25"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "RAPID-MAR1L",
+   "site_id": 197,
+   "name": "RAPID-MAR1L5_5",
+   "oceanops": {
+    "id": 1132998,
+    "ref": "4801060_002"
+   },
+   "wmo": "4801060",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -5227.0,
+   "deployed": {
+    "date": "2009-11-06",
+    "lat": 24.2003,
+    "lon": -49.7377,
+    "cruise": "D344 ",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2011-09-25"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "RAPID-MAR1L",
+   "site_id": 197,
+   "name": "RAPID-MAR1L6_6",
+   "oceanops": {
+    "id": 1132999,
+    "ref": "4801061_002"
+   },
+   "wmo": "4801061",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -5222.0,
+   "deployed": {
+    "date": "2010-12-25",
+    "lat": 24.2038,
+    "lon": -49.7279,
+    "cruise": "D359 ",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2012-11-30"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "RAPID-MAR1L",
+   "site_id": 197,
+   "name": "RAPID-MAR1L7_7",
+   "oceanops": {
+    "id": 1133000,
+    "ref": "4801060_003"
+   },
+   "wmo": "4801060",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -5222.0,
+   "deployed": {
+    "date": "2011-09-25",
+    "lat": 24.1928,
+    "lon": -49.7452,
+    "cruise": "JC064 ",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2014-05-14"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "RAPID-MAR1L",
+   "site_id": 197,
+   "name": "RAPID-MAR1L8_8",
+   "oceanops": {
+    "id": 1133001,
+    "ref": "4801061_003"
+   },
+   "wmo": "4801061",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -5222.0,
+   "deployed": {
+    "date": "2012-11-09",
+    "lat": 24.195,
+    "lon": -49.714,
+    "cruise": "D382 ",
+    "ship": "Discovery",
+    "ship_ices": "74E3"
+   },
+   "recovered": {
+    "date": "2015-11-11"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "RAPID-MAR1L",
+   "site_id": 197,
+   "name": "RAPID-MAR1L9_9",
+   "oceanops": {
+    "id": 1133002,
+    "ref": "4801060_004"
+   },
+   "wmo": "4801060",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -5227.0,
+   "deployed": {
+    "date": "2014-05-14",
+    "lat": 24.1982,
+    "lon": -48.266,
+    "cruise": "JC103 ",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2017-03-17"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "RAPID-MAR1L",
+   "site_id": 197,
+   "name": "RAPID-MAR1L10_10",
+   "oceanops": {
+    "id": 1133003,
+    "ref": "4801061_004"
+   },
+   "wmo": "4801061",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -5222.0,
+   "deployed": {
+    "date": "2015-11-12",
+    "lat": 24.191,
+    "lon": -49.7402,
+    "cruise": "DY039 ",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2018-11-06"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "RAPID-MAR1L",
+   "site_id": 197,
+   "name": "RAPID-MAR1L11_11",
+   "oceanops": {
+    "id": 1133004,
+    "ref": "4801060_005"
+   },
+   "wmo": "4801060",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -5221.0,
+   "deployed": {
+    "date": "2017-03-18",
+    "lat": 24.1988,
+    "lon": -49.7327,
+    "cruise": "JC145",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2020-12-21",
+    "cruise": "DY129",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0432",
+     "depth_m": 5221.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0034",
+     "depth_m": 5221.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "RAPID-MAR1L",
+   "site_id": 197,
+   "name": "RAPID-MAR1L12_12",
+   "oceanops": {
+    "id": 1133005,
+    "ref": "4801061_005"
+   },
+   "wmo": "4801061",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -5215.0,
+   "deployed": {
+    "date": "2018-11-06",
+    "lat": 24.1828,
+    "lon": -49.7328,
+    "cruise": "JC174",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {
+    "date": "2020-12-21",
+    "cruise": "DY129",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0013",
+     "depth_m": 5215.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0014",
+     "depth_m": 5215.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 30
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  }
+ ]
+}

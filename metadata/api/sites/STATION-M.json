@@ -1,0 +1,80 @@
+{
+ "site": "STATION-M",
+ "deployments": [
+  {
+   "site": "STATION-M",
+   "site_id": 240,
+   "name": "STATION-M-1",
+   "oceanops": {
+    "id": 1109831,
+    "ref": "TMP174579701"
+   },
+   "wmo": "6301862",
+   "programme": "OS-BCCR",
+   "country": "Norway",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "1948-10-01",
+    "lat": 66.0,
+    "lon": 2.0,
+    "cruise": "2014613",
+    "ship": "Haakon Mosby",
+    "ship_ices": "58AA"
+   },
+   "recovered": {
+    "date": "2009-11-24",
+    "ship": "Haakon Mosby",
+    "ship_ices": "58AA"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Depth",
+      "Latitude",
+      "Longitude",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved",
+      "Time"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

@@ -3038,82 +3038,6 @@
   {
    "site": "NTAS",
    "site_id": 301,
-   "name": "6901553",
-   "oceanops": {
-    "id": 512365,
-    "ref": "6901553"
-   },
-   "platform_type": "Float",
-   "wmo": "6901553",
-   "programme": "Argo France",
-   "country": "France",
-   "status": "data retrieved",
-   "deployed": {
-    "date": "2014-02-27",
-    "lat": 16.023,
-    "lon": -45.277,
-    "cruise": "opportunity"
-   },
-   "recovered": {
-    "date": "2018-09-27"
-   },
-   "instruments": [
-    {
-     "model": "SEABIRD_SBE41CP",
-     "serial": "5002",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Pressure"
-     ]
-    },
-    {
-     "model": "",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature",
-      "Pressure"
-     ]
-    }
-   ],
-   "instrument_counts": {
-    "OceanOPS": 2
-   },
-   "links": [],
-   "notes": [],
-   "sources": [
-    "OceanOPS"
-   ],
-   "provenance": {
-    "wmo": "OceanOPS",
-    "programme": "OceanOPS",
-    "country": "OceanOPS",
-    "platform_type": "OceanOPS",
-    "status": "OceanOPS",
-    "deployed.date": "OceanOPS",
-    "deployed.lat": "OceanOPS",
-    "deployed.lon": "OceanOPS",
-    "deployed.cruise": "OceanOPS",
-    "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
-   },
-   "issues": [
-    "a float, not a mooring, is assigned to this site",
-    "no ICES code for the deployment ship",
-    "no recovery cruise name",
-    "1 instrument(s) without serial number",
-    "1 instrument(s) without model",
-    "2 instrument(s) without depth or height"
-   ]
-  },
-  {
-   "site": "NTAS",
-   "site_id": 301,
    "name": "NTAS14",
    "oceanops": {
     "id": 1110011,
@@ -4113,90 +4037,6 @@
   {
    "site": "NTAS",
    "site_id": 301,
-   "name": "4101601_100",
-   "oceanops": {
-    "id": 1117864,
-    "ref": "4101601_100"
-   },
-   "platform_type": "SVP",
-   "wmo": "4101601",
-   "programme": "SIO-DB",
-   "country": "United States",
-   "status": "data retrieved",
-   "deployed": {
-    "date": "2018-08-22",
-    "lat": 18.3,
-    "lon": -31.8,
-    "ship": "Borda",
-    "ship_ices": "35B8"
-   },
-   "recovered": {
-    "date": "2019-01-30"
-   },
-   "instruments": [
-    {
-     "model": "GENERIC_BAROMETER",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Atmospheric pressure"
-     ]
-    },
-    {
-     "model": "GENERIC_SST THERMOMETER",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Sea surface temperature"
-     ]
-    },
-    {
-     "model": "",
-     "serial": "",
-     "depth_m": null,
-     "height_m": null,
-     "variables": [
-      "Atmospheric pressure",
-      "Sea surface temperature"
-     ]
-    }
-   ],
-   "instrument_counts": {
-    "OceanOPS": 3
-   },
-   "links": [],
-   "notes": [],
-   "sources": [
-    "OceanOPS"
-   ],
-   "provenance": {
-    "wmo": "OceanOPS",
-    "programme": "OceanOPS",
-    "country": "OceanOPS",
-    "platform_type": "OceanOPS",
-    "status": "OceanOPS",
-    "deployed.date": "OceanOPS",
-    "deployed.lat": "OceanOPS",
-    "deployed.lon": "OceanOPS",
-    "deployed.ship": "OceanOPS",
-    "deployed.ship_ices": "OceanOPS",
-    "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
-   },
-   "issues": [
-    "a svp, not a mooring, is assigned to this site",
-    "no deployment cruise name",
-    "no recovery cruise name",
-    "3 instrument(s) without serial number",
-    "1 instrument(s) without model",
-    "3 instrument(s) without depth or height"
-   ]
-  },
-  {
-   "site": "NTAS",
-   "site_id": 301,
    "name": "NTAS18",
    "oceanops": {
     "id": 1126935,
@@ -4653,7 +4493,7 @@
    "country": "United States",
    "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
-   "water_depth_m": -5044,
+   "water_depth_m": -5044.0,
    "deployed": {
     "date": "2021-11-12",
     "lat": 14.7483,
@@ -4667,7 +4507,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "8752",
-     "depth_m": 90,
+     "depth_m": 90.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4676,7 +4516,7 @@
     {
      "model": "STARODDI_CTD",
      "serial": "5283",
-     "depth_m": 120,
+     "depth_m": 120.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4696,7 +4536,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "8743",
-     "depth_m": 5,
+     "depth_m": 5.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4705,7 +4545,7 @@
     {
      "model": "SEABIRD_SBE37",
      "serial": "669",
-     "depth_m": 10,
+     "depth_m": 10.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4715,7 +4555,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "7697",
-     "depth_m": 15,
+     "depth_m": 15.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4724,7 +4564,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "7695",
-     "depth_m": 20,
+     "depth_m": 20.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4733,7 +4573,7 @@
     {
      "model": "SEABIRD_SBE37",
      "serial": "684",
-     "depth_m": 40,
+     "depth_m": 40.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4743,7 +4583,7 @@
     {
      "model": "SEABIRD_SBE37",
      "serial": "685",
-     "depth_m": 55,
+     "depth_m": 55.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4753,7 +4593,7 @@
     {
      "model": "STARODDI_CTD",
      "serial": "5287",
-     "depth_m": 160,
+     "depth_m": 160.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4774,7 +4614,7 @@
     {
      "model": "STARODDI_CTD",
      "serial": "5286",
-     "depth_m": 150,
+     "depth_m": 150.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4794,7 +4634,7 @@
     {
      "model": "RBR_SOLO_D",
      "serial": "78198",
-     "depth_m": 6,
+     "depth_m": 6.0,
      "height_m": null,
      "variables": [
       "Pressure"
@@ -4803,7 +4643,7 @@
     {
      "model": "RBR_SOLO_D",
      "serial": "78197",
-     "depth_m": 83,
+     "depth_m": 83.0,
      "height_m": null,
      "variables": [
       "Pressure"
@@ -4812,7 +4652,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "8744",
-     "depth_m": 30,
+     "depth_m": 30.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4821,7 +4661,7 @@
     {
      "model": "STARODDI_CTD",
      "serial": "5284",
-     "depth_m": 130,
+     "depth_m": 130.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4832,7 +4672,7 @@
     {
      "model": "NORTEK_AQUADOPP",
      "serial": "12391",
-     "depth_m": 54,
+     "depth_m": 54.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -4841,7 +4681,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "8746",
-     "depth_m": 45,
+     "depth_m": 45.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4850,7 +4690,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "8751",
-     "depth_m": 80,
+     "depth_m": 80.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4859,7 +4699,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "8748",
-     "depth_m": 60,
+     "depth_m": 60.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4868,7 +4708,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "8749",
-     "depth_m": 65,
+     "depth_m": 65.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4877,7 +4717,7 @@
     {
      "model": "SEABIRD_SBE37",
      "serial": "683",
-     "depth_m": 25,
+     "depth_m": 25.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4887,7 +4727,7 @@
     {
      "model": "STARODDI_CTD",
      "serial": "5285",
-     "depth_m": 140,
+     "depth_m": 140.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4917,7 +4757,7 @@
     {
      "model": "STARODDI_CTD",
      "serial": "5282",
-     "depth_m": 110,
+     "depth_m": 110.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4928,7 +4768,7 @@
     {
      "model": "NORTEK_ADCM",
      "serial": "5973",
-     "depth_m": 13,
+     "depth_m": 13.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -4937,7 +4777,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "8750",
-     "depth_m": 75,
+     "depth_m": 75.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4946,7 +4786,7 @@
     {
      "model": "SEABIRD_SBE37",
      "serial": "686",
-     "depth_m": 70,
+     "depth_m": 70.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",
@@ -4956,7 +4796,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "8745",
-     "depth_m": 35,
+     "depth_m": 35.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4965,7 +4805,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "8747",
-     "depth_m": 50,
+     "depth_m": 50.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4974,7 +4814,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "8753",
-     "depth_m": 100,
+     "depth_m": 100.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -4983,7 +4823,7 @@
     {
      "model": "SEABIRD_SBE39",
      "serial": "8754",
-     "depth_m": 110,
+     "depth_m": 110.0,
      "height_m": null,
      "variables": [
       "Ocean temperature"
@@ -5001,7 +4841,7 @@
     {
      "model": "NORTEK_AQUADOPP",
      "serial": "23281",
-     "depth_m": 85,
+     "depth_m": 85.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"

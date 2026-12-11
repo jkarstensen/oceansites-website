@@ -1,0 +1,66 @@
+{
+ "site": "SAM-D",
+ "deployments": [
+  {
+   "site": "SAM-D",
+   "site_id": 972,
+   "name": "PIES-D",
+   "oceanops": {
+    "id": 1130722,
+    "ref": "3801024"
+   },
+   "wmo": "3801024",
+   "country": "United States",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "water_depth_m": -4758.0,
+   "deployed": {
+    "date": "2009-03-20",
+    "lat": -34.5,
+    "lon": -44.5,
+    "ship": "Cruzeiro Do Sul",
+    "ship_ices": "14CS"
+   },
+   "recovered": {
+    "date": "2012-12-03"
+   },
+   "instruments": [
+    {
+     "model": "URI_6.2",
+     "serial": "487",
+     "depth_m": 4757.0,
+     "height_m": null,
+     "variables": [
+      "Speed Of Sound In Sea Water"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name"
+   ]
+  }
+ ]
+}

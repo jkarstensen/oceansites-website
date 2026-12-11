@@ -1,0 +1,65 @@
+{
+ "site": "LOCO-IRMINGSEA",
+ "deployments": [
+  {
+   "site": "LOCO-IRMINGSEA",
+   "site_id": 67,
+   "name": "IRMINGSEA-1",
+   "oceanops": {
+    "id": 1109691,
+    "ref": "TMP424699631"
+   },
+   "programme": "OS-NIOZ",
+   "country": "Netherlands",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2003-08-28",
+    "lat": 59.2,
+    "lon": -39.5
+   },
+   "recovered": {
+    "date": "2004-09-30"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}

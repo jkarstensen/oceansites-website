@@ -1,0 +1,177 @@
+{
+ "site": "SiCO",
+ "deployments": [
+  {
+   "site": "SiCO",
+   "site_id": 2142,
+   "name": "SiCO1",
+   "oceanops": {
+    "id": 1149744,
+    "ref": "6101021"
+   },
+   "wmo": "6101021",
+   "programme": "OS_CNR-ISMAR",
+   "country": "Italy",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2013-10-18",
+    "lat": 37.3798,
+    "lon": 11.5918,
+    "cruise": "48DP20131018",
+    "ship": "G. Dallaporta",
+    "ship_ices": "48DP"
+   },
+   "recovered": {
+    "date": "2014-04-01",
+    "cruise": "48DP20201107",
+    "ship": "G. Dallaporta",
+    "ship_ices": "48DP"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP_ODO",
+     "serial": " 9071",
+     "depth_m": 393.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_LONG_RANGER_ADCP",
+     "serial": " 2510",
+     "depth_m": 403.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": "4270",
+     "depth_m": 70.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 3
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "SiCO",
+   "site_id": 2142,
+   "name": "SiCO2",
+   "oceanops": {
+    "id": 1149745,
+    "ref": "6101022"
+   },
+   "wmo": "6101022",
+   "programme": "OS_CNR-ISMAR",
+   "country": "Italy",
+   "platform_type": "Subsurface Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-09-27",
+    "lat": 37.2857,
+    "lon": 11.4822,
+    "cruise": "48DP20190922",
+    "ship": "G. Dallaporta",
+    "ship_ices": "48DP"
+   },
+   "recovered": {
+    "date": "2021-02-16",
+    "cruise": "48DP20210212",
+    "ship": "G. Dallaporta",
+    "ship_ices": "48DP"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_SMP",
+     "serial": " 4629",
+     "depth_m": 405.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE56",
+     "serial": "1172",
+     "depth_m": 225.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_LONG_RANGER_ADCP",
+     "serial": " 2510",
+     "depth_m": 403.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 3
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  }
+ ]
+}

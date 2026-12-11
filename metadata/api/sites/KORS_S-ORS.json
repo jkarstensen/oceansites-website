@@ -1,0 +1,121 @@
+{
+ "site": "KORS S-ORS",
+ "deployments": [
+  {
+   "site": "KORS S-ORS",
+   "site_id": 1161,
+   "name": "S-ORS Oceanographic",
+   "oceanops": {
+    "id": 1131857,
+    "ref": "TMP435724404"
+   },
+   "programme": "KORS Pilot",
+   "country": "Korea (Republic Of)",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2015-01-01",
+    "lat": 37.4231,
+    "lon": 124.738
+   },
+   "recovered": {
+    "date": "2020-01-01"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 9.0,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "KORS S-ORS",
+   "site_id": 1161,
+   "name": "S-ORS Meteorological",
+   "oceanops": {
+    "id": 1131856,
+    "ref": "TMP-1795338666"
+   },
+   "platform_type": "Fixed Station",
+   "programme": "KORS Pilot",
+   "country": "Korea (Republic Of)",
+   "status": "data retrieved",
+   "water_depth_m": -38.0,
+   "deployed": {
+    "date": "2020-01-01",
+    "lat": 37.4231,
+    "lon": 124.738
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "",
+     "depth_m": null,
+     "height_m": 6.0,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "site": "WCB",
+ "deployments": [
+  {
+   "site": "WCB",
+   "site_id": 1962,
+   "name": "WCB",
+   "oceanops": {
+    "id": 1140036,
+    "ref": "3801029"
+   },
+   "wmo": "3801029",
+   "programme": "OS-BAS",
+   "country": "United Kingdom",
+   "platform_type": "Meteorological Moored Buoy",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2002-10-01",
+    "lat": -53.0,
+    "lon": -37.9,
+    "cruise": "JR79",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {
+    "date": "2003-02-01",
+    "cruise": "JR82",
+    "ship": "Pharos",
+    "ship_ices": "7483"
+   },
+   "instruments": [
+    {
+     "model": "DEVELOGIC_SONO_VAULT",
+     "serial": "25168",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ambient noise/sound"
+     ]
+    },
+    {
+     "model": "PPS Sediment Trap",
+     "serial": "11966-01",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE",
+     "serial": "37-11807",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "P20222-1",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "17273",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SIMRAD_EK80",
+     "serial": "240826",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Depth"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 6
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "6 instrument(s) without depth or height"
+   ]
+  }
+ ]
+}
