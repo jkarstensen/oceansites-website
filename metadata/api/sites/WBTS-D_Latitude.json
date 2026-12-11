@@ -9,10 +9,10 @@
     "id": 1133045,
     "ref": "4801067_006"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801067",
    "programme": "OS-NOC",
    "country": "United Kingdom",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4704.0,
    "deployed": {
@@ -82,9 +82,9 @@
     "id": 1028108,
     "ref": "TMP0CTWSKW0DF"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-NOAA-AOML",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2018-11-25",
@@ -140,10 +140,10 @@
     "id": 1136808,
     "ref": "4801066_006"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801066",
    "programme": "OS-NOC",
    "country": "United Kingdom",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4690.0,
    "deployed": {

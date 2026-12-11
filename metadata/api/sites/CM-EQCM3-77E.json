@@ -9,9 +9,9 @@
     "id": 1027938,
     "ref": "TMP8BGS8DBDRN"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-NIO",
    "country": "India",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2013-02-14",

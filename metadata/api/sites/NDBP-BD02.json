@@ -9,10 +9,10 @@
     "id": 1092001,
     "ref": "2300100_001"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300100",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2004-07-07",
@@ -57,9 +57,9 @@
     "id": 1028086,
     "ref": "TMP271673811"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-NIOT",
    "country": "India",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2010-01-01",
@@ -103,10 +103,10 @@
     "id": 1089774,
     "ref": "2300100"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300100",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "planned",
    "deployed": {
     "date": "2010-11-10",

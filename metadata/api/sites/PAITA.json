@@ -9,9 +9,9 @@
     "id": 1028102,
     "ref": "TMP5V2VD48JV2"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-IMARPE",
    "country": "Peru",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-01-01",

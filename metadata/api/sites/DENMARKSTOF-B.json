@@ -9,8 +9,8 @@
     "id": 1027948,
     "ref": "TMPQ0DZXVMR9S"
    },
-   "country": "Germany",
    "platform_type": "Meteorological Moored Buoy",
+   "country": "Germany",
    "status": "data retrieved",
    "deployed": {
     "date": "2006-04-01",

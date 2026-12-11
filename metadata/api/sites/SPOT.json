@@ -9,9 +9,9 @@
     "id": 1028139,
     "ref": "TMPD8F9XJDWIO"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-IRD",
    "country": "France",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2015-04-14",

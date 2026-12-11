@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T15:08Z",
+ "generated": "2026-12-11T15:09Z",
  "sites": [
   {
    "site": "00N_22W_K6",
@@ -89,7 +89,7 @@
    "site": "05N_23W_OMZ3",
    "site_id": 1432,
    "file": "sites/05N_23W_OMZ3.json",
-   "deployments": 8,
+   "deployments": 10,
    "first": "2006",
    "last": "2016",
    "in_water": 0,
@@ -117,42 +117,42 @@
    "site": "0N138E",
    "site_id": 949,
    "file": "sites/0N138E.json",
-   "deployments": 1,
+   "deployments": 12,
    "first": "1999",
-   "last": "1999",
+   "last": "2011",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 12,
    "oceanops_updates": 0
   },
   {
    "site": "0N147E",
    "site_id": 947,
    "file": "sites/0N147E.json",
-   "deployments": 1,
+   "deployments": 13,
    "first": "2000",
-   "last": "2000",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 13,
    "oceanops_updates": 0
   },
   {
    "site": "0N156E",
    "site_id": 953,
    "file": "sites/0N156E.json",
-   "deployments": 1,
+   "deployments": 17,
    "first": "2000",
-   "last": "2000",
+   "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 17,
    "oceanops_updates": 0
   },
   {
@@ -257,7 +257,7 @@
    "site": "18N_24W_CVOO",
    "site_id": 141,
    "file": "sites/18N_24W_CVOO.json",
-   "deployments": 12,
+   "deployments": 13,
    "first": "2006",
    "last": "2023",
    "in_water": 0,
@@ -272,84 +272,84 @@
    "site": "2N130E",
    "site_id": 944,
    "file": "sites/2N130E.json",
-   "deployments": 1,
+   "deployments": 10,
    "first": "2001",
-   "last": "2001",
+   "last": "2011",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 10,
    "oceanops_updates": 0
   },
   {
    "site": "2N138E",
    "site_id": 948,
    "file": "sites/2N138E.json",
-   "deployments": 1,
+   "deployments": 14,
    "first": "1999",
-   "last": "1999",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 14,
    "oceanops_updates": 0
   },
   {
    "site": "2N147E",
    "site_id": 945,
    "file": "sites/2N147E.json",
-   "deployments": 1,
+   "deployments": 13,
    "first": "2001",
-   "last": "2001",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 14,
    "oceanops_updates": 0
   },
   {
    "site": "2N156E",
    "site_id": 950,
    "file": "sites/2N156E.json",
-   "deployments": 1,
+   "deployments": 14,
    "first": "2000",
-   "last": "2000",
+   "last": "2014",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 14,
    "oceanops_updates": 0
   },
   {
    "site": "2S156E",
    "site_id": 956,
    "file": "sites/2S156E.json",
-   "deployments": 1,
+   "deployments": 14,
    "first": "2000",
-   "last": "2000",
+   "last": "2014",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 14,
    "oceanops_updates": 0
   },
   {
    "site": "2S90E",
    "site_id": 922,
    "file": "sites/2S90E.json",
-   "deployments": 1,
+   "deployments": 8,
    "first": "2006",
-   "last": "2006",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 8,
    "oceanops_updates": 0
   },
   {
@@ -524,140 +524,140 @@
    "site": "5N137E",
    "site_id": 941,
    "file": "sites/5N137E.json",
-   "deployments": 1,
+   "deployments": 12,
    "first": "2001",
-   "last": "2001",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 12,
    "oceanops_updates": 0
   },
   {
    "site": "5N147E",
    "site_id": 946,
    "file": "sites/5N147E.json",
-   "deployments": 1,
+   "deployments": 11,
    "first": "2001",
-   "last": "2001",
+   "last": "2012",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 11,
    "oceanops_updates": 0
   },
   {
    "site": "5N156E",
    "site_id": 952,
    "file": "sites/5N156E.json",
-   "deployments": 1,
+   "deployments": 13,
    "first": "2000",
-   "last": "2000",
+   "last": "2014",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 13,
    "oceanops_updates": 0
   },
   {
    "site": "5S156E",
    "site_id": 954,
    "file": "sites/5S156E.json",
-   "deployments": 1,
+   "deployments": 13,
    "first": "2000",
-   "last": "2000",
+   "last": "2014",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 13,
    "oceanops_updates": 0
   },
   {
    "site": "5S95E",
    "site_id": 921,
    "file": "sites/5S95E.json",
-   "deployments": 1,
+   "deployments": 9,
    "first": "2008",
-   "last": "2008",
+   "last": "2017",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 12,
    "oceanops_updates": 0
   },
   {
    "site": "60N_40W_CIS",
    "site_id": 133,
    "file": "sites/60N_40W_CIS.json",
-   "deployments": 14,
+   "deployments": 16,
    "first": "2002",
    "last": "2016",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 10,
+   "issues": 13,
    "oceanops_updates": 0
   },
   {
    "site": "8N130E",
    "site_id": 943,
    "file": "sites/8N130E.json",
-   "deployments": 1,
+   "deployments": 9,
    "first": "2002",
-   "last": "2002",
+   "last": "2011",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 9,
    "oceanops_updates": 0
   },
   {
    "site": "8N137E",
    "site_id": 955,
    "file": "sites/8N137E.json",
-   "deployments": 1,
+   "deployments": 15,
    "first": "2001",
-   "last": "2001",
+   "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 15,
    "oceanops_updates": 0
   },
   {
    "site": "8N156E",
    "site_id": 951,
    "file": "sites/8N156E.json",
-   "deployments": 1,
+   "deployments": 12,
    "first": "2000",
-   "last": "2000",
+   "last": "2012",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 12,
    "oceanops_updates": 0
   },
   {
    "site": "A05",
    "site_id": 1211,
    "file": "sites/A05.json",
-   "deployments": 2,
+   "deployments": 5,
    "first": "2018",
    "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 7,
    "oceanops_updates": 0
   },
   {
@@ -776,14 +776,14 @@
    "site": "A4",
    "site_id": 83,
    "file": "sites/A4.json",
-   "deployments": 24,
+   "deployments": 25,
    "first": "2001",
    "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 77,
+   "issues": 81,
    "oceanops_updates": 0
   },
   {
@@ -867,7 +867,7 @@
    "sources": [
     "OceanOPS"
    ],
-   "issues": 19,
+   "issues": 18,
    "oceanops_updates": 0
   },
   {
@@ -902,14 +902,14 @@
    "site": "ASOF-W-SLOPE",
    "site_id": 215,
    "file": "sites/ASOF-W-SLOPE.json",
-   "deployments": 2,
+   "deployments": 3,
    "first": "2010",
    "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 10,
+   "issues": 15,
    "oceanops_updates": 0
   },
   {
@@ -958,14 +958,14 @@
    "site": "BATS",
    "site_id": 111,
    "file": "sites/BATS.json",
-   "deployments": 2,
+   "deployments": 6,
    "first": "1988",
-   "last": "2011",
+   "last": "2018",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 12,
+   "issues": 31,
    "oceanops_updates": 0
   },
   {
@@ -986,14 +986,14 @@
    "site": "BL08S95E",
    "site_id": 108,
    "file": "sites/BL08S95E.json",
-   "deployments": 2,
+   "deployments": 3,
    "first": "2016",
    "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 7,
+   "issues": 9,
    "oceanops_updates": 0
   },
   {
@@ -1182,14 +1182,14 @@
    "site": "CORC-GIZO",
    "site_id": 486,
    "file": "sites/CORC-GIZO.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2016",
    "last": "2016",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 6,
    "oceanops_updates": 0
   },
   {
@@ -1203,7 +1203,7 @@
    "sources": [
     "OceanOPS"
    ],
-   "issues": 9,
+   "issues": 8,
    "oceanops_updates": 0
   },
   {
@@ -1280,252 +1280,252 @@
    "site": "DS_BI1",
    "site_id": 1721,
    "file": "sites/DS_BI1.json",
-   "deployments": 1,
+   "deployments": 3,
    "first": "2004",
-   "last": "2004",
+   "last": "2006",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 9,
    "oceanops_updates": 0
   },
   {
    "site": "DS_BI2",
    "site_id": 1722,
    "file": "sites/DS_BI2.json",
-   "deployments": 1,
+   "deployments": 12,
    "first": "2004",
-   "last": "2004",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 36,
    "oceanops_updates": 0
   },
   {
    "site": "DS_BI3",
    "site_id": 1723,
    "file": "sites/DS_BI3.json",
-   "deployments": 1,
+   "deployments": 3,
    "first": "2004",
-   "last": "2004",
+   "last": "2007",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 9,
    "oceanops_updates": 0
   },
   {
    "site": "DS_BI4",
    "site_id": 1724,
    "file": "sites/DS_BI4.json",
-   "deployments": 1,
+   "deployments": 12,
    "first": "2004",
-   "last": "2004",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 36,
    "oceanops_updates": 0
   },
   {
    "site": "DS_C1",
    "site_id": 1732,
    "file": "sites/DS_C1.json",
-   "deployments": 1,
+   "deployments": 10,
    "first": "2004",
-   "last": "2004",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 30,
    "oceanops_updates": 0
   },
   {
    "site": "DS_C2",
    "site_id": 1733,
    "file": "sites/DS_C2.json",
-   "deployments": 1,
+   "deployments": 10,
    "first": "2004",
-   "last": "2004",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 31,
    "oceanops_updates": 0
   },
   {
    "site": "DS_C3",
    "site_id": 1727,
    "file": "sites/DS_C3.json",
-   "deployments": 1,
+   "deployments": 10,
    "first": "2004",
-   "last": "2004",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 31,
    "oceanops_updates": 0
   },
   {
    "site": "DS_C4",
    "site_id": 1728,
    "file": "sites/DS_C4.json",
-   "deployments": 1,
+   "deployments": 10,
    "first": "2004",
-   "last": "2004",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 30,
    "oceanops_updates": 0
   },
   {
    "site": "DS_C5",
    "site_id": 1729,
    "file": "sites/DS_C5.json",
-   "deployments": 1,
+   "deployments": 10,
    "first": "2004",
-   "last": "2004",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 30,
    "oceanops_updates": 0
   },
   {
    "site": "DS_C6",
    "site_id": 1730,
    "file": "sites/DS_C6.json",
-   "deployments": 1,
+   "deployments": 10,
    "first": "2004",
-   "last": "2004",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 31,
    "oceanops_updates": 0
   },
   {
    "site": "DS_C6a",
    "site_id": 1731,
    "file": "sites/DS_C6a.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2008",
-   "last": "2008",
+   "last": "2009",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 6,
    "oceanops_updates": 0
   },
   {
    "site": "DS_WG1",
    "site_id": 1734,
    "file": "sites/DS_WG1.json",
-   "deployments": 1,
+   "deployments": 12,
    "first": "2004",
-   "last": "2004",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 36,
    "oceanops_updates": 0
   },
   {
    "site": "DS_WG1.5",
    "site_id": 1735,
    "file": "sites/DS_WG1_5.json",
-   "deployments": 1,
+   "deployments": 9,
    "first": "2007",
-   "last": "2007",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 27,
    "oceanops_updates": 0
   },
   {
    "site": "DS_WG2",
    "site_id": 1736,
    "file": "sites/DS_WG2.json",
-   "deployments": 1,
+   "deployments": 11,
    "first": "2005",
-   "last": "2005",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 33,
    "oceanops_updates": 0
   },
   {
    "site": "DS_WG3",
    "site_id": 1738,
    "file": "sites/DS_WG3.json",
-   "deployments": 1,
+   "deployments": 4,
    "first": "2004",
-   "last": "2004",
+   "last": "2007",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 12,
    "oceanops_updates": 0
   },
   {
    "site": "DS_WG4",
    "site_id": 1737,
    "file": "sites/DS_WG4.json",
-   "deployments": 1,
+   "deployments": 12,
    "first": "2004",
-   "last": "2004",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 36,
    "oceanops_updates": 0
   },
   {
    "site": "DYFAMED",
    "site_id": 146,
    "file": "sites/DYFAMED.json",
-   "deployments": 1,
+   "deployments": 29,
    "first": "1995",
-   "last": "1995",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 112,
    "oceanops_updates": 0
   },
   {
    "site": "E1M3A",
    "site_id": 148,
    "file": "sites/E1M3A.json",
-   "deployments": 1,
+   "deployments": 10,
    "first": "2007",
-   "last": "2007",
+   "last": "2016",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 60,
    "oceanops_updates": 0
   },
   {
@@ -1560,14 +1560,14 @@
    "site": "ESTOC",
    "site_id": 151,
    "file": "sites/ESTOC.json",
-   "deployments": 1,
+   "deployments": 13,
    "first": "2003",
-   "last": "2003",
+   "last": "2010",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 72,
    "oceanops_updates": 0
   },
   {
@@ -1588,28 +1588,28 @@
    "site": "FAROEBCO",
    "site_id": 1744,
    "file": "sites/FAROEBCO.json",
-   "deployments": 37,
+   "deployments": 57,
    "first": "1994",
    "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 38,
+   "issues": 59,
    "oceanops_updates": 0
   },
   {
    "site": "FAROECURR",
    "site_id": 822,
    "file": "sites/FAROECURR.json",
-   "deployments": 35,
+   "deployments": 84,
    "first": "1994",
    "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 42,
+   "issues": 160,
    "oceanops_updates": 0
   },
   {
@@ -1630,22 +1630,50 @@
    "site": "FRAM",
    "site_id": 488,
    "file": "sites/FRAM.json",
-   "deployments": 55,
+   "deployments": 175,
    "first": "1997",
    "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 153,
+   "issues": 504,
    "oceanops_updates": 0
   },
   {
    "site": "FSC-NWS",
    "site_id": 1026,
    "file": "sites/FSC-NWS.json",
-   "deployments": 2,
+   "deployments": 3,
    "first": "2017",
+   "last": "2018",
+   "in_water": 0,
+   "sources": [
+    "OceanOPS"
+   ],
+   "issues": 6,
+   "oceanops_updates": 0
+  },
+  {
+   "site": "GDWBC_M1",
+   "site_id": 1801,
+   "file": "sites/GDWBC_M1.json",
+   "deployments": 4,
+   "first": "2014",
+   "last": "2018",
+   "in_water": 0,
+   "sources": [
+    "OceanOPS"
+   ],
+   "issues": 5,
+   "oceanops_updates": 0
+  },
+  {
+   "site": "GDWBC_M2",
+   "site_id": 1802,
+   "file": "sites/GDWBC_M2.json",
+   "deployments": 4,
+   "first": "2014",
    "last": "2018",
    "in_water": 0,
    "sources": [
@@ -1655,73 +1683,45 @@
    "oceanops_updates": 0
   },
   {
-   "site": "GDWBC_M1",
-   "site_id": 1801,
-   "file": "sites/GDWBC_M1.json",
-   "deployments": 1,
-   "first": "2014",
-   "last": "2014",
-   "in_water": 0,
-   "sources": [
-    "OceanOPS"
-   ],
-   "issues": 1,
-   "oceanops_updates": 0
-  },
-  {
-   "site": "GDWBC_M2",
-   "site_id": 1802,
-   "file": "sites/GDWBC_M2.json",
-   "deployments": 1,
-   "first": "2014",
-   "last": "2014",
-   "in_water": 0,
-   "sources": [
-    "OceanOPS"
-   ],
-   "issues": 0,
-   "oceanops_updates": 0
-  },
-  {
    "site": "GDWBC_M3",
    "site_id": 1803,
    "file": "sites/GDWBC_M3.json",
-   "deployments": 1,
+   "deployments": 4,
    "first": "2014",
-   "last": "2014",
+   "last": "2018",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 0,
+   "issues": 3,
    "oceanops_updates": 0
   },
   {
    "site": "GDWBC_M4",
    "site_id": 1804,
    "file": "sites/GDWBC_M4.json",
-   "deployments": 1,
+   "deployments": 4,
    "first": "2014",
-   "last": "2014",
+   "last": "2018",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 0,
+   "issues": 3,
    "oceanops_updates": 0
   },
   {
    "site": "GDWBC_M5",
    "site_id": 1805,
    "file": "sites/GDWBC_M5.json",
-   "deployments": 1,
+   "deployments": 3,
    "first": "2014",
-   "last": "2014",
+   "last": "2016",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 0,
+   "issues": 2,
    "oceanops_updates": 0
   },
   {
@@ -1742,56 +1742,56 @@
    "site": "GREENWICHTRANS",
    "site_id": 103,
    "file": "sites/GREENWICHTRANS.json",
-   "deployments": 36,
+   "deployments": 62,
    "first": "1994",
-   "last": "2018",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 102,
+   "issues": 180,
    "oceanops_updates": 0
   },
   {
    "site": "ICELAND",
    "site_id": 1301,
    "file": "sites/ICELAND.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2013",
    "last": "2013",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 5,
+   "issues": 10,
    "oceanops_updates": 0
   },
   {
    "site": "IMOS-EAC",
    "site_id": 159,
    "file": "sites/IMOS-EAC.json",
-   "deployments": 4,
+   "deployments": 35,
    "first": "2012",
-   "last": "2015",
+   "last": "2021",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 52,
    "oceanops_updates": 0
   },
   {
    "site": "IMOS-ITF",
    "site_id": 160,
    "file": "sites/IMOS-ITF.json",
-   "deployments": 7,
+   "deployments": 9,
    "first": "2011",
    "last": "2014",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 35,
+   "issues": 45,
    "oceanops_updates": 0
   },
   {
@@ -1812,70 +1812,70 @@
    "site": "JAMSTEC-K2",
    "site_id": 68,
    "file": "sites/JAMSTEC-K2.json",
-   "deployments": 6,
+   "deployments": 7,
    "first": "2005",
-   "last": "2010",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 22,
+   "issues": 27,
    "oceanops_updates": 0
   },
   {
    "site": "JKEO",
    "site_id": 69,
    "file": "sites/JKEO.json",
-   "deployments": 4,
+   "deployments": 8,
    "first": "2008",
-   "last": "2011",
+   "last": "2012",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 17,
+   "issues": 42,
    "oceanops_updates": 0
   },
   {
    "site": "K276",
    "site_id": 70,
    "file": "sites/K276.json",
-   "deployments": 1,
+   "deployments": 31,
    "first": "1980",
-   "last": "1980",
+   "last": "2011",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 127,
    "oceanops_updates": 0
   },
   {
    "site": "KEO",
    "site_id": 71,
    "file": "sites/KEO.json",
-   "deployments": 22,
+   "deployments": 28,
    "first": "2004",
    "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 92,
+   "issues": 122,
    "oceanops_updates": 0
   },
   {
    "site": "KIOST_ADCP",
    "site_id": 91,
    "file": "sites/KIOST_ADCP.json",
-   "deployments": 3,
+   "deployments": 8,
    "first": "2013",
-   "last": "2019",
+   "last": "2022",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 14,
+   "issues": 36,
    "oceanops_updates": 0
   },
   {
@@ -1889,21 +1889,21 @@
    "sources": [
     "OceanOPS"
    ],
-   "issues": 10,
+   "issues": 9,
    "oceanops_updates": 0
   },
   {
    "site": "KORS S-ORS",
    "site_id": 1161,
    "file": "sites/KORS_S-ORS.json",
-   "deployments": 2,
+   "deployments": 26,
    "first": "2015",
    "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 9,
+   "issues": 127,
    "oceanops_updates": 0
   },
   {
@@ -1938,14 +1938,14 @@
    "site": "LINE-W",
    "site_id": 77,
    "file": "sites/LINE-W.json",
-   "deployments": 3,
+   "deployments": 35,
    "first": "2001",
-   "last": "2012",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 17,
+   "issues": 208,
    "oceanops_updates": 0
   },
   {
@@ -1966,56 +1966,56 @@
    "site": "LOCO-IRMINGSEA",
    "site_id": 67,
    "file": "sites/LOCO-IRMINGSEA.json",
-   "deployments": 1,
+   "deployments": 23,
    "first": "2003",
-   "last": "2003",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 108,
    "oceanops_updates": 0
   },
   {
    "site": "MAK",
    "site_id": 289,
    "file": "sites/MAK.json",
-   "deployments": 1,
+   "deployments": 4,
    "first": "2006",
-   "last": "2006",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 19,
    "oceanops_updates": 0
   },
   {
    "site": "MBARI",
    "site_id": 290,
    "file": "sites/MBARI.json",
-   "deployments": 3,
+   "deployments": 34,
    "first": "2004",
-   "last": "2004",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 18,
+   "issues": 197,
    "oceanops_updates": 0
   },
   {
    "site": "MOCHA-A",
    "site_id": 291,
    "file": "sites/MOCHA-A.json",
-   "deployments": 13,
+   "deployments": 16,
    "first": "2004",
    "last": "2021",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 26,
+   "issues": 32,
    "oceanops_updates": 0
   },
   {
@@ -2036,14 +2036,14 @@
    "site": "MOCHA-BL",
    "site_id": 293,
    "file": "sites/MOCHA-BL.json",
-   "deployments": 11,
+   "deployments": 12,
    "first": "2005",
    "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 30,
+   "issues": 33,
    "oceanops_updates": 2
   },
   {
@@ -2092,42 +2092,42 @@
    "site": "MOVE1",
    "site_id": 296,
    "file": "sites/MOVE1.json",
-   "deployments": 14,
+   "deployments": 24,
    "first": "2000",
    "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 78,
+   "issues": 122,
    "oceanops_updates": 0
   },
   {
    "site": "MOVE2",
    "site_id": 492,
    "file": "sites/MOVE2.json",
-   "deployments": 1,
+   "deployments": 14,
    "first": "2000",
-   "last": "2000",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 73,
    "oceanops_updates": 0
   },
   {
    "site": "MOVE3",
    "site_id": 297,
    "file": "sites/MOVE3.json",
-   "deployments": 14,
+   "deployments": 24,
    "first": "2000",
    "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 77,
+   "issues": 121,
    "oceanops_updates": 0
   },
   {
@@ -2148,56 +2148,56 @@
    "site": "MOVE5",
    "site_id": 493,
    "file": "sites/MOVE5.json",
-   "deployments": 1,
+   "deployments": 3,
    "first": "2002",
-   "last": "2002",
+   "last": "2004",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 19,
    "oceanops_updates": 0
   },
   {
    "site": "MOVE6",
    "site_id": 494,
    "file": "sites/MOVE6.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2004",
-   "last": "2004",
+   "last": "2005",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 11,
    "oceanops_updates": 0
   },
   {
    "site": "MOVE7",
    "site_id": 495,
    "file": "sites/MOVE7.json",
-   "deployments": 1,
+   "deployments": 3,
    "first": "2004",
-   "last": "2004",
+   "last": "2009",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 15,
    "oceanops_updates": 0
   },
   {
    "site": "MOZCHANNEL",
    "site_id": 79,
    "file": "sites/MOZCHANNEL.json",
-   "deployments": 1,
+   "deployments": 12,
    "first": "2003",
-   "last": "2003",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 53,
    "oceanops_updates": 0
   },
   {
@@ -2246,28 +2246,28 @@
    "site": "NDBP-AD02",
    "site_id": 87,
    "file": "sites/NDBP-AD02.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2009",
    "last": "2009",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 11,
    "oceanops_updates": 0
   },
   {
    "site": "NDBP-AD04",
    "site_id": 89,
    "file": "sites/NDBP-AD04.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2009",
    "last": "2009",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 11,
    "oceanops_updates": 0
   },
   {
@@ -2582,14 +2582,14 @@
    "site": "NOG",
    "site_id": 300,
    "file": "sites/NOG.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2012",
-   "last": "2012",
+   "last": "2014",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 13,
    "oceanops_updates": 0
   },
   {
@@ -2661,7 +2661,7 @@
    "sources": [
     "OceanOPS"
    ],
-   "issues": 11,
+   "issues": 9,
    "oceanops_updates": 0
   },
   {
@@ -2724,21 +2724,21 @@
    "site": "OSNAP_RT",
    "site_id": 582,
    "file": "sites/OSNAP_RT.json",
-   "deployments": 16,
+   "deployments": 70,
    "first": "2008",
    "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 60,
-   "oceanops_updates": 5
+   "issues": 222,
+   "oceanops_updates": 24
   },
   {
    "site": "OVIDE-IRMINGERSEA-EGIC",
    "site_id": 1761,
    "file": "sites/OVIDE-IRMINGERSEA-EGIC.json",
-   "deployments": 2,
+   "deployments": 7,
    "first": "2004",
    "last": "2005",
    "in_water": 0,
@@ -2752,224 +2752,224 @@
    "site": "P01",
    "site_id": 2702,
    "file": "sites/P01.json",
-   "deployments": 1,
+   "deployments": 3,
    "first": "2024",
-   "last": "2024",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 2,
    "oceanops_updates": 0
   },
   {
    "site": "P0N03W",
    "site_id": 1901,
    "file": "sites/P0N03W.json",
-   "deployments": 2,
+   "deployments": 6,
    "first": "2021",
    "last": "2026",
    "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 8,
+   "issues": 28,
    "oceanops_updates": 0
   },
   {
    "site": "P0N0E",
    "site_id": 496,
    "file": "sites/P0N0E.json",
-   "deployments": 1,
+   "deployments": 23,
    "first": "1998",
-   "last": "1998",
+   "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 99,
    "oceanops_updates": 0
   },
   {
    "site": "P0N10W",
    "site_id": 497,
    "file": "sites/P0N10W.json",
-   "deployments": 1,
+   "deployments": 29,
    "first": "1997",
-   "last": "1997",
+   "last": "2026",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 128,
    "oceanops_updates": 0
   },
   {
    "site": "P0N23W",
    "site_id": 318,
    "file": "sites/P0N23W.json",
-   "deployments": 1,
+   "deployments": 29,
    "first": "1999",
-   "last": "1999",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 128,
    "oceanops_updates": 0
   },
   {
    "site": "P0N35W",
    "site_id": 498,
    "file": "sites/P0N35W.json",
-   "deployments": 1,
+   "deployments": 22,
    "first": "1998",
-   "last": "1998",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 111,
    "oceanops_updates": 0
   },
   {
    "site": "P10S10W",
    "site_id": 167,
    "file": "sites/P10S10W.json",
-   "deployments": 1,
+   "deployments": 29,
    "first": "1997",
-   "last": "1997",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 128,
    "oceanops_updates": 0
   },
   {
    "site": "P12N23W",
    "site_id": 168,
    "file": "sites/P12N23W.json",
-   "deployments": 1,
+   "deployments": 17,
    "first": "2006",
-   "last": "2006",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 73,
    "oceanops_updates": 0
   },
   {
    "site": "P12N38W",
    "site_id": 169,
    "file": "sites/P12N38W.json",
-   "deployments": 1,
+   "deployments": 18,
    "first": "1999",
-   "last": "1999",
+   "last": "2022",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 90,
    "oceanops_updates": 0
   },
   {
    "site": "P14S32W",
    "site_id": 170,
    "file": "sites/P14S32W.json",
-   "deployments": 1,
+   "deployments": 14,
    "first": "2005",
-   "last": "2005",
+   "last": "2023",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 70,
    "oceanops_updates": 0
   },
   {
    "site": "P15N38W",
    "site_id": 171,
    "file": "sites/P15N38W.json",
-   "deployments": 1,
+   "deployments": 20,
    "first": "1998",
-   "last": "1998",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 101,
    "oceanops_updates": 0
   },
   {
    "site": "P19S34W",
    "site_id": 172,
    "file": "sites/P19S34W.json",
-   "deployments": 1,
+   "deployments": 16,
    "first": "2005",
-   "last": "2005",
+   "last": "2023",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 78,
    "oceanops_updates": 0
   },
   {
    "site": "P2",
    "site_id": 1963,
    "file": "sites/P2.json",
-   "deployments": 1,
+   "deployments": 10,
    "first": "2007",
-   "last": "2007",
+   "last": "2016",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 26,
+   "oceanops_updates": 4
   },
   {
    "site": "P20N38W",
    "site_id": 173,
    "file": "sites/P20N38W.json",
-   "deployments": 1,
+   "deployments": 16,
    "first": "2007",
-   "last": "2007",
+   "last": "2026",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 68,
    "oceanops_updates": 0
   },
   {
    "site": "P20S10W",
    "site_id": 1441,
    "file": "sites/P20S10W.json",
-   "deployments": 1,
+   "deployments": 5,
    "first": "2020",
-   "last": "2020",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 25,
    "oceanops_updates": 0
   },
   {
    "site": "P21N23W",
    "site_id": 174,
    "file": "sites/P21N23W.json",
-   "deployments": 1,
+   "deployments": 15,
    "first": "2007",
-   "last": "2007",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 65,
    "oceanops_updates": 0
   },
   {
@@ -2990,84 +2990,84 @@
    "site": "P4N23W",
    "site_id": 499,
    "file": "sites/P4N23W.json",
-   "deployments": 1,
+   "deployments": 17,
    "first": "2006",
-   "last": "2006",
-   "in_water": 0,
+   "last": "2024",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 73,
    "oceanops_updates": 0
   },
   {
    "site": "P4N38W",
    "site_id": 500,
    "file": "sites/P4N38W.json",
-   "deployments": 1,
+   "deployments": 20,
    "first": "1999",
-   "last": "1999",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 97,
    "oceanops_updates": 0
   },
   {
    "site": "P6S10W",
    "site_id": 501,
    "file": "sites/P6S10W.json",
-   "deployments": 1,
+   "deployments": 27,
    "first": "2000",
-   "last": "2000",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 119,
    "oceanops_updates": 0
   },
   {
    "site": "P6S8E",
    "site_id": 502,
    "file": "sites/P6S8E.json",
-   "deployments": 2,
+   "deployments": 8,
    "first": "2006",
    "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 8,
+   "issues": 35,
    "oceanops_updates": 0
   },
   {
    "site": "P8N38W",
    "site_id": 503,
    "file": "sites/P8N38W.json",
-   "deployments": 1,
+   "deployments": 20,
    "first": "1998",
-   "last": "1998",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 98,
    "oceanops_updates": 0
   },
   {
    "site": "P8S30W",
    "site_id": 504,
    "file": "sites/P8S30W.json",
-   "deployments": 1,
+   "deployments": 14,
    "first": "2005",
-   "last": "2005",
-   "in_water": 0,
+   "last": "2024",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 68,
    "oceanops_updates": 0
   },
   {
@@ -3102,28 +3102,28 @@
    "site": "PAP",
    "site_id": 311,
    "file": "sites/PAP.json",
-   "deployments": 6,
+   "deployments": 44,
    "first": "2002",
-   "last": "2018",
+   "last": "2021",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 76,
    "oceanops_updates": 0
   },
   {
    "site": "PHSMO",
    "site_id": 2261,
    "file": "sites/PHSMO.json",
-   "deployments": 1,
+   "deployments": 6,
    "first": "2016",
-   "last": "2016",
+   "last": "2025",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 2,
+   "issues": 7,
    "oceanops_updates": 0
   },
   {
@@ -3144,70 +3144,70 @@
    "site": "PYLOS",
    "site_id": 176,
    "file": "sites/PYLOS.json",
-   "deployments": 1,
+   "deployments": 8,
    "first": "2010",
-   "last": "2010",
+   "last": "2016",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 48,
    "oceanops_updates": 0
   },
   {
    "site": "R067E",
    "site_id": 786,
    "file": "sites/R067E.json",
-   "deployments": 1,
+   "deployments": 7,
    "first": "2014",
-   "last": "2014",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 21,
    "oceanops_updates": 0
   },
   {
    "site": "R090E",
    "site_id": 177,
    "file": "sites/R090E.json",
-   "deployments": 1,
+   "deployments": 12,
    "first": "2004",
-   "last": "2004",
+   "last": "2018",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
-   "oceanops_updates": 0
+   "issues": 26,
+   "oceanops_updates": 1
   },
   {
    "site": "R0N80.5E",
    "site_id": 508,
    "file": "sites/R0N80_5E.json",
-   "deployments": 2,
+   "deployments": 15,
    "first": "2003",
-   "last": "2006",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 10,
+   "issues": 65,
    "oceanops_updates": 0
   },
   {
    "site": "R0N90E",
    "site_id": 509,
    "file": "sites/R0N90E.json",
-   "deployments": 2,
+   "deployments": 3,
    "first": "2018",
-   "last": "2019",
+   "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 10,
+   "issues": 13,
    "oceanops_updates": 0
   },
   {
@@ -3242,14 +3242,14 @@
    "site": "R12N90E",
    "site_id": 188,
    "file": "sites/R12N90E.json",
-   "deployments": 1,
+   "deployments": 12,
    "first": "2007",
-   "last": "2007",
+   "last": "2025",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 30,
    "oceanops_updates": 0
   },
   {
@@ -3270,42 +3270,42 @@
    "site": "R12S65E",
    "site_id": 2181,
    "file": "sites/R12S65E.json",
-   "deployments": 1,
+   "deployments": 3,
    "first": "2023",
-   "last": "2023",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 11,
    "oceanops_updates": 0
   },
   {
    "site": "R12S67E",
    "site_id": 190,
    "file": "sites/R12S67E.json",
-   "deployments": 1,
+   "deployments": 8,
    "first": "2009",
-   "last": "2009",
+   "last": "2021",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 25,
    "oceanops_updates": 0
   },
   {
    "site": "R12S80.5E",
    "site_id": 510,
    "file": "sites/R12S80_5E.json",
-   "deployments": 1,
+   "deployments": 8,
    "first": "2010",
-   "last": "2010",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 5,
+   "issues": 35,
    "oceanops_updates": 0
   },
   {
@@ -3326,42 +3326,42 @@
    "site": "R15N65E",
    "site_id": 264,
    "file": "sites/R15N65E.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2018",
-   "last": "2018",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 9,
    "oceanops_updates": 0
   },
   {
    "site": "R15N90E",
    "site_id": 265,
    "file": "sites/R15N90E.json",
-   "deployments": 1,
+   "deployments": 13,
    "first": "2007",
-   "last": "2007",
+   "last": "2025",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 32,
    "oceanops_updates": 0
   },
   {
    "site": "R16S55E",
    "site_id": 266,
    "file": "sites/R16S55E.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2013",
-   "last": "2013",
+   "last": "2014",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 8,
    "oceanops_updates": 0
   },
   {
@@ -3396,71 +3396,71 @@
    "site": "R2N67E",
    "site_id": 785,
    "file": "sites/R2N67E.json",
-   "deployments": 1,
+   "deployments": 5,
    "first": "2016",
-   "last": "2016",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 18,
    "oceanops_updates": 0
   },
   {
    "site": "R2S67E",
    "site_id": 787,
    "file": "sites/R2S67E.json",
-   "deployments": 1,
+   "deployments": 8,
    "first": "2013",
-   "last": "2013",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 24,
    "oceanops_updates": 0
   },
   {
    "site": "R2S81E",
    "site_id": 761,
    "file": "sites/R2S81E.json",
-   "deployments": 1,
+   "deployments": 14,
    "first": "2004",
-   "last": "2004",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 34,
    "oceanops_updates": 0
   },
   {
    "site": "R4N67E",
    "site_id": 784,
    "file": "sites/R4N67E.json",
-   "deployments": 1,
+   "deployments": 3,
    "first": "2018",
-   "last": "2018",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 14,
    "oceanops_updates": 0
   },
   {
    "site": "R4N90E",
    "site_id": 180,
    "file": "sites/R4N90E.json",
-   "deployments": 1,
+   "deployments": 10,
    "first": "2006",
-   "last": "2006",
+   "last": "2018",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 2,
-   "oceanops_updates": 0
+   "issues": 20,
+   "oceanops_updates": 1
   },
   {
    "site": "R4S57E",
@@ -3480,154 +3480,154 @@
    "site": "R4S65E",
    "site_id": 2201,
    "file": "sites/R4S65E.json",
-   "deployments": 1,
+   "deployments": 3,
    "first": "2023",
-   "last": "2023",
+   "last": "2025",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 13,
    "oceanops_updates": 0
   },
   {
    "site": "R4S67E",
    "site_id": 181,
    "file": "sites/R4S67E.json",
-   "deployments": 2,
+   "deployments": 12,
    "first": "2009",
-   "last": "2015",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 29,
    "oceanops_updates": 0
   },
   {
    "site": "R4S81E",
    "site_id": 182,
    "file": "sites/R4S81E.json",
-   "deployments": 1,
+   "deployments": 14,
    "first": "2008",
-   "last": "2008",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 36,
    "oceanops_updates": 0
   },
   {
    "site": "R8N67E",
    "site_id": 783,
    "file": "sites/R8N67E.json",
-   "deployments": 1,
+   "deployments": 3,
    "first": "2018",
-   "last": "2018",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 14,
    "oceanops_updates": 0
   },
   {
    "site": "R8N90E",
    "site_id": 183,
    "file": "sites/R8N90E.json",
-   "deployments": 1,
+   "deployments": 12,
    "first": "2006",
-   "last": "2006",
+   "last": "2025",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 35,
    "oceanops_updates": 0
   },
   {
    "site": "R8S55E",
    "site_id": 184,
    "file": "sites/R8S55E.json",
-   "deployments": 1,
+   "deployments": 7,
    "first": "2008",
-   "last": "2008",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
-   "oceanops_updates": 0
+   "issues": 20,
+   "oceanops_updates": 1
   },
   {
    "site": "R8S65E",
    "site_id": 2182,
    "file": "sites/R8S65E.json",
-   "deployments": 1,
+   "deployments": 3,
    "first": "2023",
-   "last": "2023",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 11,
    "oceanops_updates": 0
   },
   {
    "site": "R8S67E",
    "site_id": 185,
    "file": "sites/R8S67E.json",
-   "deployments": 1,
+   "deployments": 9,
    "first": "2007",
-   "last": "2007",
+   "last": "2021",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 23,
    "oceanops_updates": 0
   },
   {
    "site": "R8S80.5E",
    "site_id": 491,
    "file": "sites/R8S80_5E.json",
-   "deployments": 1,
+   "deployments": 10,
    "first": "2008",
-   "last": "2008",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 5,
+   "issues": 43,
    "oceanops_updates": 0
   },
   {
    "site": "R8S81E",
    "site_id": 186,
    "file": "sites/R8S81E.json",
-   "deployments": 1,
+   "deployments": 10,
    "first": "2010",
-   "last": "2010",
+   "last": "2025",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 43,
    "oceanops_updates": 0
   },
   {
    "site": "RAPID-EB1",
    "site_id": 270,
    "file": "sites/RAPID-EB1.json",
-   "deployments": 16,
+   "deployments": 18,
    "first": "2004",
    "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 45,
+   "issues": 49,
    "oceanops_updates": 0
   },
   {
@@ -3662,14 +3662,14 @@
    "site": "RAPID-EBH1L",
    "site_id": 278,
    "file": "sites/RAPID-EBH1L.json",
-   "deployments": 14,
+   "deployments": 15,
    "first": "2005",
    "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 28,
+   "issues": 30,
    "oceanops_updates": 0
   },
   {
@@ -3704,28 +3704,28 @@
    "site": "RAPID-EBH4",
    "site_id": 274,
    "file": "sites/RAPID-EBH4.json",
-   "deployments": 15,
+   "deployments": 17,
    "first": "2004",
    "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 29,
+   "issues": 33,
    "oceanops_updates": 0
   },
   {
    "site": "RAPID-EBH4L",
    "site_id": 275,
    "file": "sites/RAPID-EBH4L.json",
-   "deployments": 9,
+   "deployments": 11,
    "first": "2009",
    "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 17,
+   "issues": 21,
    "oceanops_updates": 0
   },
   {
@@ -3844,7 +3844,7 @@
    "site": "RAPID-MAR1",
    "site_id": 194,
    "file": "sites/RAPID-MAR1.json",
-   "deployments": 13,
+   "deployments": 14,
    "first": "2004",
    "last": "2018",
    "in_water": 0,
@@ -3858,7 +3858,7 @@
    "site": "RAPID-MAR1L",
    "site_id": 197,
    "file": "sites/RAPID-MAR1L.json",
-   "deployments": 12,
+   "deployments": 13,
    "first": "2005",
    "last": "2018",
    "in_water": 0,
@@ -3872,7 +3872,7 @@
    "site": "RAPID-MAR2",
    "site_id": 195,
    "file": "sites/RAPID-MAR2.json",
-   "deployments": 11,
+   "deployments": 12,
    "first": "2004",
    "last": "2018",
    "in_water": 0,
@@ -3886,7 +3886,7 @@
    "site": "RAPID-MAR3",
    "site_id": 196,
    "file": "sites/RAPID-MAR3.json",
-   "deployments": 13,
+   "deployments": 14,
    "first": "2004",
    "last": "2018",
    "in_water": 0,
@@ -3900,7 +3900,7 @@
    "site": "RAPID-MAR3L",
    "site_id": 199,
    "file": "sites/RAPID-MAR3L.json",
-   "deployments": 13,
+   "deployments": 14,
    "first": "2005",
    "last": "2018",
    "in_water": 0,
@@ -3914,34 +3914,6 @@
    "site": "RAPID-WB1",
    "site_id": 201,
    "file": "sites/RAPID-WB1.json",
-   "deployments": 16,
-   "first": "2004",
-   "last": "2021",
-   "in_water": 0,
-   "sources": [
-    "OceanOPS"
-   ],
-   "issues": 32,
-   "oceanops_updates": 0
-  },
-  {
-   "site": "RAPID-WB1L",
-   "site_id": 207,
-   "file": "sites/RAPID-WB1L.json",
-   "deployments": 4,
-   "first": "2018",
-   "last": "2021",
-   "in_water": 0,
-   "sources": [
-    "OceanOPS"
-   ],
-   "issues": 9,
-   "oceanops_updates": 0
-  },
-  {
-   "site": "RAPID-WB2",
-   "site_id": 202,
-   "file": "sites/RAPID-WB2.json",
    "deployments": 17,
    "first": "2004",
    "last": "2021",
@@ -3949,7 +3921,35 @@
    "sources": [
     "OceanOPS"
    ],
-   "issues": 34,
+   "issues": 35,
+   "oceanops_updates": 0
+  },
+  {
+   "site": "RAPID-WB1L",
+   "site_id": 207,
+   "file": "sites/RAPID-WB1L.json",
+   "deployments": 6,
+   "first": "2018",
+   "last": "2021",
+   "in_water": 0,
+   "sources": [
+    "OceanOPS"
+   ],
+   "issues": 13,
+   "oceanops_updates": 0
+  },
+  {
+   "site": "RAPID-WB2",
+   "site_id": 202,
+   "file": "sites/RAPID-WB2.json",
+   "deployments": 19,
+   "first": "2004",
+   "last": "2021",
+   "in_water": 0,
+   "sources": [
+    "OceanOPS"
+   ],
+   "issues": 38,
    "oceanops_updates": 0
   },
   {
@@ -3970,14 +3970,14 @@
    "site": "RAPID-WB3L",
    "site_id": 209,
    "file": "sites/RAPID-WB3L.json",
-   "deployments": 9,
+   "deployments": 11,
    "first": "2005",
    "last": "2021",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 19,
+   "issues": 23,
    "oceanops_updates": 0
   },
   {
@@ -4040,14 +4040,14 @@
    "site": "RAPID-WBADCP",
    "site_id": 205,
    "file": "sites/RAPID-WBADCP.json",
-   "deployments": 16,
+   "deployments": 18,
    "first": "2004",
    "last": "2021",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 32,
+   "issues": 36,
    "oceanops_updates": 0
   },
   {
@@ -4068,14 +4068,14 @@
    "site": "RAPID-WBLA",
    "site_id": 211,
    "file": "sites/RAPID-WBLA.json",
-   "deployments": 10,
+   "deployments": 12,
    "first": "2010",
    "last": "2021",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 19,
+   "issues": 23,
    "oceanops_updates": 0
   },
   {
@@ -4096,84 +4096,84 @@
    "site": "ROGER95",
    "site_id": 1256,
    "file": "sites/ROGER95.json",
-   "deployments": 2,
+   "deployments": 4,
    "first": "2008",
    "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 8,
+   "issues": 16,
    "oceanops_updates": 0
   },
   {
    "site": "SAM-A",
    "site_id": 969,
    "file": "sites/SAM-A.json",
-   "deployments": 1,
+   "deployments": 4,
    "first": "2009",
-   "last": "2009",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 2,
+   "issues": 10,
    "oceanops_updates": 0
   },
   {
    "site": "SAM-B",
    "site_id": 970,
    "file": "sites/SAM-B.json",
-   "deployments": 1,
+   "deployments": 4,
    "first": "2009",
-   "last": "2009",
+   "last": "2018",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 2,
+   "issues": 10,
    "oceanops_updates": 0
   },
   {
    "site": "SAM-C",
    "site_id": 971,
    "file": "sites/SAM-C.json",
-   "deployments": 1,
+   "deployments": 4,
    "first": "2009",
-   "last": "2009",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 2,
+   "issues": 10,
    "oceanops_updates": 0
   },
   {
    "site": "SAM-D",
    "site_id": 972,
    "file": "sites/SAM-D.json",
-   "deployments": 1,
+   "deployments": 4,
    "first": "2009",
-   "last": "2009",
+   "last": "2018",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 2,
+   "issues": 10,
    "oceanops_updates": 0
   },
   {
    "site": "SATS",
    "site_id": 601,
    "file": "sites/SATS.json",
-   "deployments": 37,
+   "deployments": 38,
    "first": "2007",
    "last": "2023",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 112,
+   "issues": 115,
    "oceanops_updates": 0
   },
   {
@@ -4201,7 +4201,7 @@
    "sources": [
     "OceanOPS"
    ],
-   "issues": 2,
+   "issues": 1,
    "oceanops_updates": 2
   },
   {
@@ -4215,7 +4215,7 @@
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 2,
    "oceanops_updates": 1
   },
   {
@@ -4229,7 +4229,7 @@
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 2,
    "oceanops_updates": 1
   },
   {
@@ -4243,35 +4243,35 @@
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 2,
    "oceanops_updates": 1
   },
   {
    "site": "SOG",
    "site_id": 216,
    "file": "sites/SOG.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2008",
-   "last": "2008",
+   "last": "2009",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 13,
    "oceanops_updates": 0
   },
   {
    "site": "SOTS",
    "site_id": 175,
    "file": "sites/SOTS.json",
-   "deployments": 41,
+   "deployments": 62,
    "first": "1997",
    "last": "2023",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 74,
+   "issues": 123,
    "oceanops_updates": 0
   },
   {
@@ -4292,14 +4292,14 @@
    "site": "STATION-M",
    "site_id": 240,
    "file": "sites/STATION-M.json",
-   "deployments": 1,
+   "deployments": 25,
    "first": "1948",
-   "last": "1948",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 68,
    "oceanops_updates": 0
   },
   {
@@ -4320,51 +4320,93 @@
    "site": "SiCO",
    "site_id": 2142,
    "file": "sites/SiCO.json",
-   "deployments": 2,
+   "deployments": 22,
    "first": "2013",
-   "last": "2019",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 0,
+   "issues": 18,
    "oceanops_updates": 0
   },
   {
    "site": "Stratus",
    "site_id": 312,
    "file": "sites/Stratus.json",
-   "deployments": 22,
+   "deployments": 23,
    "first": "2000",
    "last": "2025",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 65,
+   "issues": 68,
    "oceanops_updates": 0
   },
   {
    "site": "T0N110W",
    "site_id": 245,
    "file": "sites/T0N110W.json",
-   "deployments": 1,
+   "deployments": 40,
    "first": "1980",
-   "last": "1980",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 193,
+   "oceanops_updates": 1
   },
   {
    "site": "T0N125W",
    "site_id": 246,
    "file": "sites/T0N125W.json",
-   "deployments": 1,
+   "deployments": 54,
    "first": "1983",
-   "last": "1983",
+   "last": "2026",
+   "in_water": 1,
+   "sources": [
+    "OceanOPS"
+   ],
+   "issues": 263,
+   "oceanops_updates": 1
+  },
+  {
+   "site": "T0N140W",
+   "site_id": 247,
+   "file": "sites/T0N140W.json",
+   "deployments": 39,
+   "first": "1983",
+   "last": "2026",
+   "in_water": 1,
+   "sources": [
+    "OceanOPS"
+   ],
+   "issues": 187,
+   "oceanops_updates": 0
+  },
+  {
+   "site": "T0N155W",
+   "site_id": 325,
+   "file": "sites/T0N155W.json",
+   "deployments": 50,
+   "first": "1991",
+   "last": "2026",
+   "in_water": 1,
+   "sources": [
+    "OceanOPS"
+   ],
+   "issues": 244,
+   "oceanops_updates": 0
+  },
+  {
+   "site": "T0N156E",
+   "site_id": 248,
+   "file": "sites/T0N156E.json",
+   "deployments": 2,
+   "first": "2018",
+   "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
@@ -4373,102 +4415,60 @@
    "oceanops_updates": 0
   },
   {
-   "site": "T0N140W",
-   "site_id": 247,
-   "file": "sites/T0N140W.json",
-   "deployments": 1,
-   "first": "1983",
-   "last": "1983",
-   "in_water": 0,
-   "sources": [
-    "OceanOPS"
-   ],
-   "issues": 3,
-   "oceanops_updates": 0
-  },
-  {
-   "site": "T0N155W",
-   "site_id": 325,
-   "file": "sites/T0N155W.json",
-   "deployments": 1,
-   "first": "1991",
-   "last": "1991",
-   "in_water": 0,
-   "sources": [
-    "OceanOPS"
-   ],
-   "issues": 3,
-   "oceanops_updates": 0
-  },
-  {
-   "site": "T0N156E",
-   "site_id": 248,
-   "file": "sites/T0N156E.json",
-   "deployments": 1,
-   "first": "2018",
-   "last": "2018",
-   "in_water": 0,
-   "sources": [
-    "OceanOPS"
-   ],
-   "issues": 1,
-   "oceanops_updates": 0
-  },
-  {
    "site": "T0N165E",
    "site_id": 249,
    "file": "sites/T0N165E.json",
-   "deployments": 1,
+   "deployments": 41,
    "first": "1986",
-   "last": "1986",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 192,
+   "oceanops_updates": 1
   },
   {
    "site": "T0N170W",
    "site_id": 326,
    "file": "sites/T0N170W.json",
-   "deployments": 1,
+   "deployments": 46,
    "first": "1988",
-   "last": "1988",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 221,
+   "oceanops_updates": 1
   },
   {
    "site": "T0N180W",
    "site_id": 333,
    "file": "sites/T0N180W.json",
-   "deployments": 1,
+   "deployments": 39,
    "first": "1993",
-   "last": "1993",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 187,
+   "oceanops_updates": 1
   },
   {
    "site": "T0N95W",
    "site_id": 250,
    "file": "sites/T0N95W.json",
-   "deployments": 1,
+   "deployments": 49,
    "first": "1981",
-   "last": "1981",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 238,
+   "oceanops_updates": 1
   },
   {
    "site": "T10N110W",
@@ -4488,28 +4488,28 @@
    "site": "T10N165E",
    "site_id": 2522,
    "file": "sites/T10N165E.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2025",
-   "last": "2025",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 4,
+   "issues": 7,
    "oceanops_updates": 0
   },
   {
    "site": "T10N170W",
    "site_id": 2742,
    "file": "sites/T10N170W.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2025",
-   "last": "2025",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
+   "issues": 4,
    "oceanops_updates": 0
   },
   {
@@ -4544,449 +4544,449 @@
    "site": "T2N110W",
    "site_id": 251,
    "file": "sites/T2N110W.json",
-   "deployments": 1,
+   "deployments": 53,
    "first": "1985",
-   "last": "1985",
+   "last": "2025",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 260,
+   "oceanops_updates": 1
   },
   {
    "site": "T2N125W",
    "site_id": 252,
    "file": "sites/T2N125W.json",
-   "deployments": 1,
+   "deployments": 35,
    "first": "1991",
-   "last": "1991",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 169,
+   "oceanops_updates": 1
   },
   {
    "site": "T2N140W",
    "site_id": 253,
    "file": "sites/T2N140W.json",
-   "deployments": 1,
+   "deployments": 48,
    "first": "1986",
-   "last": "1986",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 235,
    "oceanops_updates": 0
   },
   {
    "site": "T2N155W",
    "site_id": 254,
    "file": "sites/T2N155W.json",
-   "deployments": 1,
+   "deployments": 37,
    "first": "1991",
-   "last": "1991",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 178,
    "oceanops_updates": 0
   },
   {
    "site": "T2N165E",
    "site_id": 512,
    "file": "sites/T2N165E.json",
-   "deployments": 1,
+   "deployments": 53,
    "first": "1985",
-   "last": "1985",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 256,
+   "oceanops_updates": 1
   },
   {
    "site": "T2N170W",
    "site_id": 232,
    "file": "sites/T2N170W.json",
-   "deployments": 1,
+   "deployments": 45,
    "first": "1992",
-   "last": "1992",
+   "last": "2026",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 218,
+   "oceanops_updates": 1
   },
   {
    "site": "T2N180W",
    "site_id": 255,
    "file": "sites/T2N180W.json",
-   "deployments": 1,
+   "deployments": 43,
    "first": "1993",
-   "last": "1993",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 205,
+   "oceanops_updates": 1
   },
   {
    "site": "T2N95W",
    "site_id": 256,
    "file": "sites/T2N95W.json",
-   "deployments": 1,
+   "deployments": 47,
    "first": "1992",
-   "last": "1992",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 227,
+   "oceanops_updates": 1
   },
   {
    "site": "T2S110W",
    "site_id": 327,
    "file": "sites/T2S110W.json",
-   "deployments": 1,
+   "deployments": 50,
    "first": "1985",
-   "last": "1985",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 243,
+   "oceanops_updates": 1
   },
   {
    "site": "T2S125W",
    "site_id": 233,
    "file": "sites/T2S125W.json",
-   "deployments": 1,
+   "deployments": 39,
    "first": "1991",
-   "last": "1991",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 187,
+   "oceanops_updates": 1
   },
   {
    "site": "T2S140W",
    "site_id": 257,
    "file": "sites/T2S140W.json",
-   "deployments": 1,
+   "deployments": 45,
    "first": "1986",
-   "last": "1986",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 219,
    "oceanops_updates": 0
   },
   {
    "site": "T2S155W",
    "site_id": 258,
    "file": "sites/T2S155W.json",
-   "deployments": 1,
+   "deployments": 40,
    "first": "1991",
-   "last": "1991",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 192,
    "oceanops_updates": 0
   },
   {
    "site": "T2S165E",
    "site_id": 234,
    "file": "sites/T2S165E.json",
-   "deployments": 1,
+   "deployments": 57,
    "first": "1985",
-   "last": "1985",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 276,
+   "oceanops_updates": 1
   },
   {
    "site": "T2S170W",
    "site_id": 235,
    "file": "sites/T2S170W.json",
-   "deployments": 1,
+   "deployments": 43,
    "first": "1992",
-   "last": "1992",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 202,
+   "oceanops_updates": 1
   },
   {
    "site": "T2S180W",
    "site_id": 236,
    "file": "sites/T2S180W.json",
-   "deployments": 1,
+   "deployments": 37,
    "first": "1993",
-   "last": "1993",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 176,
+   "oceanops_updates": 1
   },
   {
    "site": "T2S95W",
    "site_id": 259,
    "file": "sites/T2S95W.json",
-   "deployments": 1,
+   "deployments": 45,
    "first": "1992",
-   "last": "1992",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 217,
+   "oceanops_updates": 1
   },
   {
    "site": "T5N110W",
    "site_id": 260,
    "file": "sites/T5N110W.json",
-   "deployments": 1,
+   "deployments": 49,
    "first": "1985",
-   "last": "1985",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 237,
+   "oceanops_updates": 1
   },
   {
    "site": "T5N125W",
    "site_id": 514,
    "file": "sites/T5N125W.json",
-   "deployments": 2,
+   "deployments": 51,
    "first": "1991",
-   "last": "1995",
+   "last": "2023",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 7,
-   "oceanops_updates": 0
+   "issues": 244,
+   "oceanops_updates": 1
   },
   {
    "site": "T5N140W",
    "site_id": 261,
    "file": "sites/T5N140W.json",
-   "deployments": 1,
+   "deployments": 61,
    "first": "1988",
-   "last": "1988",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 293,
    "oceanops_updates": 0
   },
   {
    "site": "T5N155W",
    "site_id": 328,
    "file": "sites/T5N155W.json",
-   "deployments": 1,
+   "deployments": 39,
    "first": "1991",
-   "last": "1991",
+   "last": "2022",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 190,
    "oceanops_updates": 0
   },
   {
    "site": "T5N165E",
    "site_id": 329,
    "file": "sites/T5N165E.json",
-   "deployments": 1,
+   "deployments": 49,
    "first": "1988",
-   "last": "1988",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 235,
+   "oceanops_updates": 1
   },
   {
    "site": "T5N170W",
    "site_id": 262,
    "file": "sites/T5N170W.json",
-   "deployments": 1,
+   "deployments": 44,
    "first": "1992",
-   "last": "1992",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 211,
+   "oceanops_updates": 1
   },
   {
    "site": "T5N180W",
    "site_id": 218,
    "file": "sites/T5N180W.json",
-   "deployments": 1,
+   "deployments": 34,
    "first": "1993",
-   "last": "1993",
+   "last": "2022",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 165,
    "oceanops_updates": 0
   },
   {
    "site": "T5N95W",
    "site_id": 219,
    "file": "sites/T5N95W.json",
-   "deployments": 1,
+   "deployments": 42,
    "first": "1994",
-   "last": "1994",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 202,
+   "oceanops_updates": 1
   },
   {
    "site": "T5S110W",
    "site_id": 330,
    "file": "sites/T5S110W.json",
-   "deployments": 1,
+   "deployments": 50,
    "first": "1985",
-   "last": "1985",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 241,
+   "oceanops_updates": 1
   },
   {
    "site": "T5S125W",
    "site_id": 220,
    "file": "sites/T5S125W.json",
-   "deployments": 2,
+   "deployments": 32,
    "first": "1991",
-   "last": "2018",
+   "last": "2022",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 7,
-   "oceanops_updates": 0
+   "issues": 155,
+   "oceanops_updates": 1
   },
   {
    "site": "T5S140W",
    "site_id": 331,
    "file": "sites/T5S140W.json",
-   "deployments": 1,
+   "deployments": 34,
    "first": "1990",
-   "last": "1990",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 166,
    "oceanops_updates": 0
   },
   {
    "site": "T5S155W",
    "site_id": 237,
    "file": "sites/T5S155W.json",
-   "deployments": 1,
+   "deployments": 36,
    "first": "1991",
-   "last": "1991",
+   "last": "2022",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 174,
    "oceanops_updates": 0
   },
   {
    "site": "T5S165E",
    "site_id": 238,
    "file": "sites/T5S165E.json",
-   "deployments": 1,
+   "deployments": 52,
    "first": "1987",
-   "last": "1987",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 251,
+   "oceanops_updates": 1
   },
   {
    "site": "T5S170W",
    "site_id": 221,
    "file": "sites/T5S170W.json",
-   "deployments": 1,
+   "deployments": 34,
    "first": "1992",
-   "last": "1992",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 159,
    "oceanops_updates": 0
   },
   {
    "site": "T5S180W",
    "site_id": 222,
    "file": "sites/T5S180W.json",
-   "deployments": 1,
+   "deployments": 37,
    "first": "1993",
-   "last": "1993",
+   "last": "2022",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 180,
    "oceanops_updates": 0
   },
   {
    "site": "T5S95W",
    "site_id": 223,
    "file": "sites/T5S95W.json",
-   "deployments": 1,
+   "deployments": 38,
    "first": "1994",
-   "last": "1994",
+   "last": "2025",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 186,
+   "oceanops_updates": 1
   },
   {
    "site": "T5s95e",
@@ -5006,210 +5006,210 @@
    "site": "T8N110W",
    "site_id": 513,
    "file": "sites/T8N110W.json",
-   "deployments": 1,
+   "deployments": 41,
    "first": "1991",
-   "last": "1991",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 198,
+   "oceanops_updates": 1
   },
   {
    "site": "T8N125W",
    "site_id": 224,
    "file": "sites/T8N125W.json",
-   "deployments": 1,
+   "deployments": 39,
    "first": "1992",
-   "last": "1992",
+   "last": "2022",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 188,
+   "oceanops_updates": 1
   },
   {
    "site": "T8N155W",
    "site_id": 515,
    "file": "sites/T8N155W.json",
-   "deployments": 1,
+   "deployments": 35,
    "first": "1992",
-   "last": "1992",
+   "last": "2022",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 169,
    "oceanops_updates": 0
   },
   {
    "site": "T8N165E",
    "site_id": 320,
    "file": "sites/T8N165E.json",
-   "deployments": 1,
+   "deployments": 46,
    "first": "1989",
-   "last": "1989",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 220,
+   "oceanops_updates": 1
   },
   {
    "site": "T8N170W",
    "site_id": 321,
    "file": "sites/T8N170W.json",
-   "deployments": 1,
+   "deployments": 37,
    "first": "1992",
-   "last": "1992",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 174,
    "oceanops_updates": 0
   },
   {
    "site": "T8N180W",
    "site_id": 225,
    "file": "sites/T8N180W.json",
-   "deployments": 1,
+   "deployments": 41,
    "first": "1993",
-   "last": "1993",
+   "last": "2023",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 197,
    "oceanops_updates": 0
   },
   {
    "site": "T8N95W",
    "site_id": 226,
    "file": "sites/T8N95W.json",
-   "deployments": 1,
+   "deployments": 40,
    "first": "1994",
-   "last": "1994",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 191,
+   "oceanops_updates": 1
   },
   {
    "site": "T8S110W",
    "site_id": 227,
    "file": "sites/T8S110W.json",
-   "deployments": 1,
+   "deployments": 36,
    "first": "1985",
-   "last": "1985",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 172,
+   "oceanops_updates": 1
   },
   {
    "site": "T8S125W",
    "site_id": 228,
    "file": "sites/T8S125W.json",
-   "deployments": 1,
+   "deployments": 33,
    "first": "1992",
-   "last": "1992",
+   "last": "2022",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 157,
+   "oceanops_updates": 1
   },
   {
    "site": "T8S155W",
    "site_id": 229,
    "file": "sites/T8S155W.json",
-   "deployments": 1,
+   "deployments": 32,
    "first": "1992",
-   "last": "1992",
+   "last": "2022",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 156,
    "oceanops_updates": 0
   },
   {
    "site": "T8S165E",
    "site_id": 322,
    "file": "sites/T8S165E.json",
-   "deployments": 1,
+   "deployments": 40,
    "first": "1991",
-   "last": "1991",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
-   "oceanops_updates": 0
+   "issues": 192,
+   "oceanops_updates": 1
   },
   {
    "site": "T8S170W",
    "site_id": 323,
    "file": "sites/T8S170W.json",
-   "deployments": 1,
+   "deployments": 33,
    "first": "1992",
-   "last": "1992",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 155,
    "oceanops_updates": 0
   },
   {
    "site": "T8S180W",
    "site_id": 324,
    "file": "sites/T8S180W.json",
-   "deployments": 1,
+   "deployments": 34,
    "first": "1993",
-   "last": "1993",
+   "last": "2022",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 164,
    "oceanops_updates": 0
   },
   {
    "site": "T8S95W",
    "site_id": 230,
    "file": "sites/T8S95W.json",
-   "deployments": 1,
+   "deployments": 34,
    "first": "1994",
-   "last": "1994",
-   "in_water": 0,
+   "last": "2025",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 165,
    "oceanops_updates": 0
   },
   {
    "site": "T9N140W",
    "site_id": 332,
    "file": "sites/T9N140W.json",
-   "deployments": 1,
+   "deployments": 47,
    "first": "1988",
-   "last": "1988",
-   "in_water": 0,
+   "last": "2026",
+   "in_water": 1,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 232,
    "oceanops_updates": 0
   },
   {
@@ -5230,42 +5230,42 @@
    "site": "W1M3A",
    "site_id": 335,
    "file": "sites/W1M3A.json",
-   "deployments": 1,
+   "deployments": 22,
    "first": "2004",
-   "last": "2004",
+   "last": "2024",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 6,
+   "issues": 80,
    "oceanops_updates": 0
   },
   {
    "site": "WBTS-A Latitude",
    "site_id": 80,
    "file": "sites/WBTS-A_Latitude.json",
-   "deployments": 5,
+   "deployments": 8,
    "first": "2017",
    "last": "2021",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 14,
+   "issues": 20,
    "oceanops_updates": 0
   },
   {
    "site": "WBTS-C Latitude",
    "site_id": 122,
    "file": "sites/WBTS-C_Latitude.json",
-   "deployments": 1,
+   "deployments": 2,
    "first": "2018",
    "last": "2018",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 3,
+   "issues": 7,
    "oceanops_updates": 0
   },
   {
@@ -5300,42 +5300,42 @@
    "site": "WBTS-FloridaCable",
    "site_id": 156,
    "file": "sites/WBTS-FloridaCable.json",
-   "deployments": 2,
+   "deployments": 3,
    "first": "2018",
-   "last": "2019",
+   "last": "2020",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 8,
+   "issues": 12,
    "oceanops_updates": 0
   },
   {
    "site": "WCB",
    "site_id": 1962,
    "file": "sites/WCB.json",
-   "deployments": 1,
+   "deployments": 24,
    "first": "2002",
-   "last": "2002",
+   "last": "2021",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 1,
-   "oceanops_updates": 0
+   "issues": 67,
+   "oceanops_updates": 3
   },
   {
    "site": "WDW",
    "site_id": 302,
    "file": "sites/WDW.json",
-   "deployments": 2,
+   "deployments": 16,
    "first": "1999",
-   "last": "2009",
+   "last": "2019",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 11,
+   "issues": 96,
    "oceanops_updates": 0
   },
   {
@@ -5552,14 +5552,14 @@
    "site": "unknown",
    "site_id": 661,
    "file": "sites/unknown.json",
-   "deployments": 7,
+   "deployments": 11,
    "first": "2002",
-   "last": "2012",
+   "last": "2015",
    "in_water": 0,
    "sources": [
     "OceanOPS"
    ],
-   "issues": 26,
+   "issues": 30,
    "oceanops_updates": 0
   }
  ]

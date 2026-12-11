@@ -9,10 +9,10 @@
     "id": 1128259,
     "ref": "4801014"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801014",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5295.0,
    "deployed": {
@@ -63,10 +63,10 @@
     "id": 1128260,
     "ref": "4801014_001"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801014",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5298.0,
    "deployed": {
@@ -117,10 +117,10 @@
     "id": 1128261,
     "ref": "4801014_002"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801014",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5297.0,
    "deployed": {
@@ -171,10 +171,10 @@
     "id": 1128262,
     "ref": "4801014_003"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801014",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5293.0,
    "deployed": {
@@ -225,10 +225,10 @@
     "id": 1128263,
     "ref": "4801014_004"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801014",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5294.0,
    "deployed": {
@@ -279,10 +279,10 @@
     "id": 1128264,
     "ref": "4801014_005"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801014",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5298.0,
    "deployed": {
@@ -333,10 +333,10 @@
     "id": 1128265,
     "ref": "4801014_006"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801014",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5298.0,
    "deployed": {

@@ -9,10 +9,10 @@
     "id": 1128885,
     "ref": "4801025"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801025",
    "programme": "OS-UW",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2011-07-15",
@@ -57,9 +57,9 @@
     "id": 1028003,
     "ref": "TMP7XO88PTGBP"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-MNR",
    "country": "China",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2012-04-01",

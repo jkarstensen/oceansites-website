@@ -9,10 +9,10 @@
     "id": 1129622,
     "ref": "1800475"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "1800475",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3600.0,
    "deployed": {
@@ -426,10 +426,10 @@
     "id": 1129698,
     "ref": "1800475_001"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "1800475",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3600.0,
    "deployed": {
@@ -826,10 +826,10 @@
     "id": 1129699,
     "ref": "1800475_002"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "1800475",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3595.0,
    "deployed": {
@@ -1174,10 +1174,10 @@
     "id": 1129700,
     "ref": "1800475_003"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "1800475",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3603.0,
    "deployed": {
@@ -1548,10 +1548,10 @@
     "id": 1129718,
     "ref": "1800475_004"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "1800475",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3603.0,
    "deployed": {
@@ -1945,10 +1945,10 @@
     "id": 1129722,
     "ref": "1800475_005"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "1800475",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3604.0,
    "deployed": {
@@ -2246,10 +2246,10 @@
     "id": 1129721,
     "ref": "1801015"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "1801015",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3603.0,
    "deployed": {
@@ -2284,6 +2284,323 @@
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": []
+  },
+  {
+   "site": "18N_24W_CVOO",
+   "site_id": 141,
+   "name": "18N_24W_CVOO_07",
+   "oceanops": {
+    "id": 1129720,
+    "ref": "1800475_006"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "wmo": "1800475",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3578.0,
+   "deployed": {
+    "date": "2015-09-10",
+    "lat": 17.6067,
+    "lon": -24.2497,
+    "cruise": "06M320150908",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "recovered": {
+    "date": "2016-08-30",
+    "cruise": "06M320160829",
+    "ship": "Meteor (1986)",
+    "ship_ices": "06M3"
+   },
+   "instruments": [
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 3830 with sn: 00939",
+     "depth_m": 119.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "03413",
+     "depth_m": 119.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "02256",
+     "depth_m": 43.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "02269",
+     "depth_m": 70.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "KUM_SEDIMENTTRAP41",
+     "serial": "890006",
+     "depth_m": 1304.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "GEOMAR_DO_LOGGER",
+     "serial": "AADI Optode 4330 with sn: 00383",
+     "depth_m": 43.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "P26209-17",
+     "depth_m": 1316.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00921",
+     "depth_m": 201.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00934",
+     "depth_m": 755.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "00933",
+     "depth_m": 402.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "03755",
+     "depth_m": 1106.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_PRES",
+     "serial": "10642",
+     "depth_m": 3548.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "WETLABS_FLNTUSB",
+     "serial": "1833",
+     "depth_m": 70.0,
+     "height_m": null,
+     "variables": [
+      "Diffuse attenuation coefficient (DAC), turbidity",
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "GEOMAR_TP_LOGGER",
+     "serial": "60",
+     "depth_m": 49.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "01722",
+     "depth_m": 90.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Contros_Optode_Hydroflash",
+     "serial": "0615-005",
+     "depth_m": 119.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_150",
+     "serial": "21861",
+     "depth_m": 301.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_SM",
+     "serial": "01319",
+     "depth_m": 1505.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "Contros_Optode_Hydroflash",
+     "serial": "0615-012",
+     "depth_m": 119.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SAMI_CO2",
+     "serial": "C0048",
+     "depth_m": 121.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "02255",
+     "depth_m": 10.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "P25460-02",
+     "depth_m": 616.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "01717",
+     "depth_m": 25.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM",
+     "serial": "01721",
+     "depth_m": 161.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP_6000",
+     "serial": "P27523",
+     "depth_m": 3014.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "KUM_SEDIMENTTRAP41",
+     "serial": "940060",
+     "depth_m": 3002.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
      ]
     }
    ],
@@ -2324,10 +2641,10 @@
     "id": 1129719,
     "ref": "1800475_007"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "1800475",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3604.0,
    "deployed": {
@@ -2622,10 +2939,10 @@
     "id": 1130526,
     "ref": "1800475_008"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "1800475",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3648.0,
    "deployed": {
@@ -3024,10 +3341,10 @@
     "id": "KPO_1216",
     "ref": "1800475_009"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "1800475",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": 3596.0,
    "pi": "Johannes Karstensen",
@@ -3451,10 +3768,10 @@
     "id": 1149583,
     "ref": "1800475_010"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "1800475",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3595.0,
    "deployed": {
@@ -3739,10 +4056,10 @@
     "id": 1206977,
     "ref": "1800475_011"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "1800475",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": 3604.0,
    "deployed": {

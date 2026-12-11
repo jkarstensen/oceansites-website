@@ -9,9 +9,9 @@
     "id": 1028123,
     "ref": "TMPEC2D71ZPYU"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-SAMS_DML",
    "country": "United Kingdom",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "lat": 60.25,

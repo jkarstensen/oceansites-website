@@ -9,9 +9,9 @@
     "id": 1109949,
     "ref": "6801000"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "6801000",
    "country": "France",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2002-09-04",
@@ -55,9 +55,9 @@
     "id": 1109948,
     "ref": "6801000_001"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "6801000",
    "country": "France",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2007-01-01",
@@ -101,9 +101,9 @@
     "id": 1109947,
     "ref": "6801000_002"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "6801000",
    "country": "France",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2007-12-29",
@@ -147,9 +147,9 @@
     "id": 1109946,
     "ref": "6801000_003"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "6801000",
    "country": "France",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2008-01-03",
@@ -193,9 +193,9 @@
     "id": 1109945,
     "ref": "6801000_004"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "6801000",
    "country": "France",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2010-11-24",
@@ -252,9 +252,9 @@
     "id": 1109944,
     "ref": "6801000_005"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "6801000",
    "country": "France",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2011-01-01",
@@ -311,9 +311,9 @@
     "id": 1109943,
     "ref": "6801000_006"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "6801000",
    "country": "France",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2013-04-16",
@@ -357,9 +357,9 @@
     "id": 1109942,
     "ref": "6801000_007"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "6801000",
    "country": "France",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2013-10-23",

@@ -9,10 +9,10 @@
     "id": 1127127,
     "ref": "7801002"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801002",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2461.0,
    "deployed": {
@@ -62,10 +62,10 @@
     "id": 1127128,
     "ref": "7801002_001"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801002",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2460.0,
    "deployed": {
@@ -115,10 +115,10 @@
     "id": 1127129,
     "ref": "7801002_002"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801002",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2498.0,
    "deployed": {
@@ -168,10 +168,10 @@
     "id": 1127130,
     "ref": "7801002_003"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801002",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2509.0,
    "deployed": {
@@ -221,10 +221,10 @@
     "id": 1127131,
     "ref": "7801002_005"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801002",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2474.0,
    "deployed": {
@@ -274,10 +274,10 @@
     "id": 1127132,
     "ref": "7801002_006"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801002",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2500.0,
    "deployed": {
@@ -327,10 +327,10 @@
     "id": 1127133,
     "ref": "7801002_007"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801002",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2500.0,
    "deployed": {
@@ -380,10 +380,10 @@
     "id": 1127134,
     "ref": "7801002_008"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801002",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2500.0,
    "deployed": {
@@ -433,10 +433,10 @@
     "id": 1127135,
     "ref": "7801002_009"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801002",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2555.0,
    "deployed": {
@@ -486,10 +486,10 @@
     "id": 1028115,
     "ref": "7801002_010"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801002",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2555.0,
    "deployed": {

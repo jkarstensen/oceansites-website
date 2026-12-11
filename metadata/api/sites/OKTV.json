@@ -9,9 +9,9 @@
     "id": 1028094,
     "ref": "TMP9TY2C10GB5"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-IO-NTU",
    "country": "China",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2012-10-15",

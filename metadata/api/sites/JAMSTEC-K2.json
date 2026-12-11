@@ -9,34 +9,21 @@
     "id": 1027969,
     "ref": "TMPOV38WSPUTS"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-JAMSTEC",
    "country": "Japan",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2005-03-01",
     "lat": 47.0,
-    "lon": 160.0,
-    "ship": "Mirai",
-    "ship_ices": "49NZ"
+    "lon": 160.0
    },
    "recovered": {
     "date": "2005-09-20"
    },
-   "instruments": [
-    {
-     "model": "MICROCAT",
-     "serial": "2731",
-     "depth_m": 5180.0,
-     "height_m": null,
-     "variables": [
-      "Ocean salinity",
-      "Ocean temperature"
-     ]
-    }
-   ],
+   "instruments": [],
    "instrument_counts": {
-    "OceanOPS": 1
+    "OceanOPS": 0
    },
    "links": [],
    "notes": [],
@@ -51,14 +38,13 @@
     "deployed.date": "OceanOPS",
     "deployed.lat": "OceanOPS",
     "deployed.lon": "OceanOPS",
-    "deployed.ship": "OceanOPS",
-    "deployed.ship_ices": "OceanOPS",
-    "recovered.date": "OceanOPS",
-    "instruments": "OceanOPS"
+    "recovered.date": "OceanOPS"
    },
    "issues": [
     "no deployment cruise name",
-    "no recovery cruise name"
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
    ]
   },
   {
@@ -69,9 +55,9 @@
     "id": 1130825,
     "ref": "TMP526989488"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-JAMSTEC",
    "country": "Japan",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5200.0,
    "deployed": {
@@ -117,9 +103,9 @@
     "id": 1130826,
     "ref": "TMP2004424951"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-JAMSTEC",
    "country": "Japan",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5200.0,
    "deployed": {
@@ -165,9 +151,9 @@
     "id": 1130827,
     "ref": "TMP-382457705"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-JAMSTEC",
    "country": "Japan",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5200.0,
    "deployed": {
@@ -213,9 +199,9 @@
     "id": 1130828,
     "ref": "TMP1162421897"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-JAMSTEC",
    "country": "Japan",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5200.0,
    "deployed": {
@@ -261,9 +247,9 @@
     "id": 1130829,
     "ref": "TMP597754990"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-JAMSTEC",
    "country": "Japan",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5200.0,
    "deployed": {
@@ -299,6 +285,64 @@
     "no ICES code for the deployment ship",
     "no recovery cruise name",
     "no instruments registered"
+   ]
+  },
+  {
+   "site": "JAMSTEC-K2",
+   "site_id": 68,
+   "name": "JAMSTEC-K2",
+   "oceanops": {
+    "id": 1128485,
+    "ref": "TMP-410626199"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-JAMSTEC",
+   "country": "Japan",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-06-05",
+    "lat": 47.0,
+    "lon": 160.0,
+    "ship": "Mirai",
+    "ship_ices": "49NZ"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "MICROCAT",
+     "serial": "2731",
+     "depth_m": 5180.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name"
    ]
   }
  ]

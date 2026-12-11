@@ -9,9 +9,9 @@
     "id": 1129750,
     "ref": "TMPI4U1DV7YMA"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-NOC",
    "country": "United Kingdom",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -175.0,
    "deployed": {
@@ -61,9 +61,9 @@
     "id": 1129751,
     "ref": "TMPYNN3R0GR4W"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-NOC",
    "country": "United Kingdom",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -176.0,
    "deployed": {
@@ -113,9 +113,9 @@
     "id": 1129752,
     "ref": "TMPMH2ES93F6P"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-NOC",
    "country": "United Kingdom",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -176.0,
    "deployed": {
@@ -165,9 +165,9 @@
     "id": 1129753,
     "ref": "TMPDE77ESD2X4"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-NOC",
    "country": "United Kingdom",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -210.0,
    "deployed": {

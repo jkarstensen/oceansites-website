@@ -9,9 +9,9 @@
     "id": 1028101,
     "ref": "TMPB7F64E29W9"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-MNR",
    "country": "China",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "in water",
    "deployed": {
     "lat": 17.29,

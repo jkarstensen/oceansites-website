@@ -9,9 +9,9 @@
     "id": 1028005,
     "ref": "TMPDCCWFCXIJC"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2010-11-30",

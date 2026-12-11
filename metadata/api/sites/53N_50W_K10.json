@@ -9,10 +9,10 @@
     "id": 1131065,
     "ref": "4801050"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4801050",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3356.0,
    "deployed": {
@@ -151,10 +151,10 @@
     "id": 1131070,
     "ref": "4801050_001"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4801050",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3265.0,
    "deployed": {
@@ -276,10 +276,10 @@
     "id": 1131066,
     "ref": "4801050_002"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4801050",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3360.0,
    "deployed": {
@@ -411,10 +411,10 @@
     "id": 1131067,
     "ref": "4801050_003"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4801050",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3300.0,
    "deployed": {
@@ -583,10 +583,10 @@
     "id": 1131068,
     "ref": "4801050_004"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4801050",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3375.0,
    "deployed": {
@@ -755,10 +755,10 @@
     "id": 1131069,
     "ref": "4801050_005"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4801050",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2774.0,
    "deployed": {
@@ -956,10 +956,10 @@
     "id": 1131071,
     "ref": "4801050_006"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4801050",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3852.0,
    "deployed": {
@@ -1158,10 +1158,10 @@
     "id": 1131072,
     "ref": "4801050_007"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4801050",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3381.0,
    "deployed": {
@@ -1398,10 +1398,10 @@
     "id": 1131073,
     "ref": "4801050_008"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4801050",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3361.0,
    "deployed": {
@@ -1673,10 +1673,10 @@
     "id": 1131074,
     "ref": "4801050_009"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4801050",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3366.0,
    "deployed": {

@@ -9,10 +9,9 @@
     "id": 1109748,
     "ref": "TMP554378688"
    },
-   "wmo": "4801051",
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2000-01-28",
@@ -21,6 +20,53 @@
    },
    "recovered": {
     "date": "2001-01-03"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "MOVE1",
+   "site_id": 296,
+   "name": "MOVE1-01",
+   "oceanops": {
+    "id": 1109740,
+    "ref": "4801051"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "4801051",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2000-01-29",
+    "lat": 15.45,
+    "lon": -51.5
+   },
+   "recovered": {
+    "date": "2001-01-10"
    },
    "instruments": [
     {
@@ -37,7 +83,7 @@
     }
    ],
    "instrument_counts": {
-    "OceanOPS": 0
+    "OceanOPS": 1
    },
    "links": [],
    "notes": [],
@@ -68,15 +114,61 @@
   {
    "site": "MOVE1",
    "site_id": 296,
+   "name": "MOVE1P",
+   "oceanops": {
+    "id": 1109747,
+    "ref": "TMP597940762"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2001-01-09",
+    "lat": 15.45,
+    "lon": -51.5
+   },
+   "recovered": {
+    "date": "2002-01-28"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "MOVE1",
+   "site_id": 296,
    "name": "MOVE1-02",
    "oceanops": {
     "id": 1109739,
     "ref": "4801051_001"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2001-01-10",
@@ -137,10 +229,10 @@
     "id": 1109738,
     "ref": "4801051_002"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2002-02-01",
@@ -196,15 +288,107 @@
   {
    "site": "MOVE1",
    "site_id": 296,
+   "name": "MOVE1P",
+   "oceanops": {
+    "id": 1109746,
+    "ref": "TMP923448455"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2002-02-01",
+    "lat": 15.45,
+    "lon": -51.5
+   },
+   "recovered": {
+    "date": "2003-06-21"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "MOVE1",
+   "site_id": 296,
+   "name": "MOVE1P",
+   "oceanops": {
+    "id": 1109745,
+    "ref": "TMP337805910"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2003-06-19",
+    "lat": 15.45,
+    "lon": -51.5
+   },
+   "recovered": {
+    "date": "2004-02-23"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "MOVE1",
+   "site_id": 296,
    "name": "MOVE1-04",
    "oceanops": {
     "id": 1109737,
     "ref": "4801051_003"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2003-06-23",
@@ -260,15 +444,61 @@
   {
    "site": "MOVE1",
    "site_id": 296,
+   "name": "MOVE1P",
+   "oceanops": {
+    "id": 1109744,
+    "ref": "TMP353637523"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-02-23",
+    "lat": 15.45,
+    "lon": -51.5
+   },
+   "recovered": {
+    "date": "2004-07-03"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "MOVE1",
+   "site_id": 296,
    "name": "MOVE1-05",
    "oceanops": {
     "id": 1109736,
     "ref": "4801051_004"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2004-02-24",
@@ -324,15 +554,61 @@
   {
    "site": "MOVE1",
    "site_id": 296,
+   "name": "MOVE1P",
+   "oceanops": {
+    "id": 1109743,
+    "ref": "TMP999574862"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2004-07-03",
+    "lat": 15.45,
+    "lon": -51.5
+   },
+   "recovered": {
+    "date": "2006-03-21"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "MOVE1",
+   "site_id": 296,
    "name": "MOVE1-06",
    "oceanops": {
     "id": 1109735,
     "ref": "4801051_005"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2005-05-07",
@@ -393,10 +669,10 @@
     "id": 1109734,
     "ref": "4801051_006"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2006-12-12",
@@ -451,15 +727,61 @@
   {
    "site": "MOVE1",
    "site_id": 296,
+   "name": "MOVE1P",
+   "oceanops": {
+    "id": 1109742,
+    "ref": "TMP319965974"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2007-04-23",
+    "lat": 15.45,
+    "lon": -51.5
+   },
+   "recovered": {
+    "date": "2011-11-29"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "MOVE1",
+   "site_id": 296,
    "name": "MOVE1-08",
    "oceanops": {
     "id": 1109733,
     "ref": "4801051_007"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2008-07-26",
@@ -519,10 +841,10 @@
     "id": 1109732,
     "ref": "4801051_008"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2009-06-28",
@@ -577,15 +899,61 @@
   {
    "site": "MOVE1",
    "site_id": 296,
+   "name": "MOVE1P",
+   "oceanops": {
+    "id": 1109741,
+    "ref": "TMP695625957"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-12-07",
+    "lat": 15.45,
+    "lon": -51.5
+   },
+   "recovered": {
+    "date": "2014-10-29"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "MOVE1",
+   "site_id": 296,
    "name": "MOVE1-10",
    "oceanops": {
     "id": 1109731,
     "ref": "4801051_009"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2010-12-12",
@@ -645,10 +1013,10 @@
     "id": 1109730,
     "ref": "4801051_010"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2013-05-06",
@@ -703,15 +1071,76 @@
   {
    "site": "MOVE1",
    "site_id": 296,
+   "name": "MOVE1P",
+   "oceanops": {
+    "id": 1028066,
+    "ref": "TMPZ7GG67BOWU"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-10-30",
+    "lat": 15.45,
+    "lon": -51.5
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Depth",
+      "Latitude",
+      "Longitude",
+      "Pressure",
+      "Time"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "MOVE1",
+   "site_id": 296,
    "name": "MOVE1-12",
    "oceanops": {
     "id": 1028065,
     "ref": "4801051_011"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5000.0,
    "deployed": {
@@ -785,10 +1214,10 @@
     "id": 1128186,
     "ref": "4801051_012"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5000.0,
    "deployed": {
@@ -1055,15 +1484,55 @@
   {
    "site": "MOVE1",
    "site_id": 296,
+   "name": "MOVE1P",
+   "oceanops": {
+    "id": 1122679,
+    "ref": "TMP-1893630322"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-SIO",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-01-01"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "MOVE1",
+   "site_id": 296,
    "name": "MOVE1-14",
    "oceanops": {
     "id": 1133841,
     "ref": "4801051_013"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801051",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4975.0,
    "deployed": {

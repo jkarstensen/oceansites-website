@@ -9,8 +9,8 @@
     "id": 1028013,
     "ref": "TMPWBM607P78K"
    },
-   "country": "Norway",
    "platform_type": "Meteorological Moored Buoy",
+   "country": "Norway",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-01-01",

@@ -9,9 +9,9 @@
     "id": 1027968,
     "ref": "TMPZBQGTSC5R7"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-CSIRO",
    "country": "Australia",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2011-01-10",

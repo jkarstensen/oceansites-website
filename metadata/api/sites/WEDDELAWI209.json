@@ -9,9 +9,9 @@
     "id": 1127153,
     "ref": "TMP-124356185"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4836.0,
    "deployed": {
@@ -60,9 +60,9 @@
     "id": 1127154,
     "ref": "TMP1503997719"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4860.0,
    "deployed": {
@@ -111,9 +111,9 @@
     "id": 1127155,
     "ref": "TMP-1481312228"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4830.0,
    "deployed": {
@@ -162,9 +162,9 @@
     "id": 1127156,
     "ref": "TMP1438227900"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4820.0,
    "deployed": {
@@ -213,9 +213,9 @@
     "id": 1127157,
     "ref": "TMP1840535630"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4864.0,
    "deployed": {
@@ -264,9 +264,9 @@
     "id": 1127158,
     "ref": "TMP-1303587497"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4830.0,
    "deployed": {
@@ -315,9 +315,9 @@
     "id": 1127159,
     "ref": "TMP422470848"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4830.0,
    "deployed": {
@@ -366,9 +366,9 @@
     "id": 1028117,
     "ref": "TMPJWPM93EF96"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2017-01-18",

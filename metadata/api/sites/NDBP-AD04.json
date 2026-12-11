@@ -9,10 +9,10 @@
     "id": 489748,
     "ref": "2300494"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300494",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2009-05-27",
@@ -133,7 +133,7 @@
     }
    ],
    "instrument_counts": {
-    "OceanOPS": 0
+    "OceanOPS": 11
    },
    "links": [],
    "notes": [],
@@ -159,6 +159,50 @@
     "11 instrument(s) without serial number",
     "1 instrument(s) without model",
     "11 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "NDBP-AD04",
+   "site_id": 89,
+   "name": "AD04",
+   "oceanops": {
+    "id": 1107926,
+    "ref": "TMP108628334"
+   },
+   "platform_type": "Wave Moored Buoy",
+   "programme": "OS-NIOT",
+   "country": "India",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-05-27",
+    "lat": 8.5,
+    "lon": 73.02
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "no instruments registered"
    ]
   }
  ]

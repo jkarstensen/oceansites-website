@@ -9,10 +9,10 @@
     "id": 1363817,
     "ref": "5100024"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "5100024",
    "programme": "NDBC-MB",
    "country": "United States",
-   "platform_type": "Tropical Moored Buoy",
    "status": "in water",
    "water_depth_m": -4329.0,
    "deployed": {

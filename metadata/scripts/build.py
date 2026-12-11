@@ -48,30 +48,41 @@ def norm(s):
 
 
 def group(recs, aliases):
-    """Assign every source record to one deployment. Keys: OceanOPS ref, then site + name, then site + deployment date."""
-    groups, by_ref, by_name = [], {}, {}
-    site_of = {}
-    for src, d in sorted(recs, key=lambda x: [s for s, _ in PRIO].index(x[0]), reverse=True):   # OceanOPS first
+    """Assign every source record to one deployment.
+    OceanOPS records are one deployment each (keyed by OceanOPS ref and site). Other records join one by
+    OceanOPS ref, then by name if that name is unique at the site, then by deployment date (within 3 days)."""
+    groups, by_ref = [], {}
+    by_name = {}
+    order = [s for s, _ in PRIO]
+
+    def close(a, b):
+        return a and b and abs((dt.date.fromisoformat(a[:10]) - dt.date.fromisoformat(b[:10])).days) <= 3
+
+    for src, d in sorted(recs, key=lambda x: order.index(x[0]), reverse=True):   # OceanOPS first
         site = aliases.get(d.get('site'), d.get('site'))
         ref = (d.get('oceanops') or {}).get('ref')
-        ref = (ref, norm(site)) if ref else None          # a platform can be linked to several sites
-        g = by_ref.get(ref) if ref else None
+        key = (ref, norm(site)) if ref else None          # a platform can be linked to several sites
+        dd = (d.get('deployed') or {}).get('date')
+        g = by_ref.get(key) if key else None
+        if g is None and src != 'oceanops':
+            cands = by_name.get((norm(site), norm(d.get('name'))), [])
+            if len(cands) == 1:
+                g = cands[0]
+            else:
+                pool = cands or [c for c in groups if norm(c['_site']) == norm(site)]
+                hits = [c for c in pool if close(c['_date'], dd)]
+                if len(hits) == 1:
+                    g = hits[0]
         if g is None:
-            g = by_name.get((norm(site), norm(d.get('name'))))
-        if g is None:
-            for cand in groups:     # same site, deployed within 3 days
-                cd, dd = cand['_date'], (d.get('deployed') or {}).get('date')
-                if cd and dd and norm(cand['_site']) == norm(site) and abs((dt.date.fromisoformat(cd) - dt.date.fromisoformat(dd)).days) <= 3:
-                    g = cand; break
-        if g is None:
-            g = {'_site': site, '_date': (d.get('deployed') or {}).get('date'), '_src': []}
+            g = {'_site': site, '_date': dd, '_src': []}
             groups.append(g)
         g['_src'].append((src, d))
-        if ref:
-            by_ref[ref] = g
+        if key:
+            by_ref[key] = g
         if d.get('name'):
-            by_name[(norm(site), norm(d['name']))] = g
-            by_name[(norm(g['_site']), norm(d['name']))] = g
+            lst = by_name.setdefault((norm(site), norm(d['name'])), [])
+            if g not in lst:
+                lst.append(g)
     return groups
 
 
@@ -85,7 +96,7 @@ def merge(g, ships):
                 out[k] = d[k]; break
     oo = next((d for s, d in srcs if s == 'oceanops'), None)
     out['site'] = oo['site'] if oo else g['_site']
-    if oo and oo.get('platform_type') and 'moor' not in oo['platform_type'].lower() and 'buoy' not in oo['platform_type'].lower():
+    if oo and oo.get('platform_type'):
         out['platform_type'] = oo['platform_type']
     out['name'] = next((d['name'] for s, d in srcs if d.get('name')), None)
     for k in SCALARS:
@@ -130,8 +141,8 @@ PLACE = re.compile(r'unknown|^n/?a$|^-$|^0+$', re.I)
 
 def check(r):
     iss = []
-    if r.get('platform_type') and not re.search(r'moor|buoy|observatory|station', r['platform_type'], re.I):
-        iss.append(f"a {r['platform_type'].lower()}, not a mooring, is assigned to this site")
+    if r.get('platform_type') and re.search(r'float|svp|drift|glider|ship|vessel', r['platform_type'], re.I):
+        iss.append(f"a {r['platform_type'].lower()} (not a fixed platform) is assigned to this site")
     today = dt.date.today().isoformat()
     dep, rec = r['deployed'], r['recovered']
     if not dep.get('date'):

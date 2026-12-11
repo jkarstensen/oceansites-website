@@ -9,10 +9,10 @@
     "id": 1128822,
     "ref": "4801030"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801030",
    "programme": "OS-UW",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "1992-09-01",
@@ -57,10 +57,10 @@
     "id": 1128824,
     "ref": "4801030_001"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801030",
    "programme": "OS-UW",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "1993-09-01",
@@ -105,10 +105,10 @@
     "id": 1128826,
     "ref": "4801030_002"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801030",
    "programme": "OS-UW",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "1994-09-01",

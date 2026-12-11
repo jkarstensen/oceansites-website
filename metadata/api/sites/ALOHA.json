@@ -9,9 +9,9 @@
     "id": 1028007,
     "ref": "TMPVP8ETF6RTK"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-UN_HAWAII_MANOA",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "1988-10-30",
@@ -245,7 +245,6 @@
     "instruments": "OceanOPS"
    },
    "issues": [
-    "a benthic lander, not a mooring, is assigned to this site",
     "no deployment cruise name",
     "no ICES code for the deployment ship",
     "in the water for more than 3 years: still deployed?",
@@ -260,9 +259,9 @@
     "id": 1125685,
     "ref": "TMP-1306797117"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-UN_HAWAII_MANOA",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-08-01",
@@ -307,9 +306,9 @@
     "id": 1125686,
     "ref": "TMP-993888324"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-UN_HAWAII_MANOA",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-08-05",

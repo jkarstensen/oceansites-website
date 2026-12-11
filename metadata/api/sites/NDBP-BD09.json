@@ -9,10 +9,10 @@
     "id": 1126085,
     "ref": "2300092"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300092",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2013-03-27",
@@ -250,10 +250,10 @@
     "id": 1126086,
     "ref": "2300092_001"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300092",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2013-06-16",
@@ -491,10 +491,10 @@
     "id": 1126087,
     "ref": "2300092_002"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300092",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2014-02-23",
@@ -742,10 +742,10 @@
     "id": 1126088,
     "ref": "2300092_003"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300092",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2015-01-30",
@@ -993,10 +993,10 @@
     "id": 1126089,
     "ref": "2300092_004"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300092",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2016-03-04",
@@ -1244,10 +1244,10 @@
     "id": 1126090,
     "ref": "2300092_005"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300092",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2017-02-10",
@@ -1495,10 +1495,10 @@
     "id": 1126091,
     "ref": "2300092_006"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300092",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2018-03-17",
@@ -1746,10 +1746,10 @@
     "id": 1126092,
     "ref": "2300092_007"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300092",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2018-09-13",
@@ -1997,10 +1997,10 @@
     "id": 1126184,
     "ref": "2300092_008"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300092",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-03-08",
@@ -2244,10 +2244,10 @@
     "id": 1126244,
     "ref": "2300092_009"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300092",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-12-07",

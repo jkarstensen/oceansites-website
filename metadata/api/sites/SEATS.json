@@ -9,9 +9,9 @@
     "id": 1028134,
     "ref": "TMPCIIMOE7Y15"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-IO-NTU",
    "country": "China",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "in water",
    "deployed": {
     "lat": 18.0,

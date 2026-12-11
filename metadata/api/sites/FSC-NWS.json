@@ -9,9 +9,9 @@
     "id": 1121825,
     "ref": "TMP-1090814183"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "programme": "OS-MSS",
    "country": "United Kingdom",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2017-05-24",
@@ -73,9 +73,9 @@
     "id": 1121416,
     "ref": "NWSE1810"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-MSS",
    "country": "United Kingdom",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "planned",
    "deployed": {
     "date": "2018-10-09",
@@ -105,6 +105,51 @@
    },
    "issues": [
     "no ICES code for the deployment ship",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "FSC-NWS",
+   "site_id": 1026,
+   "name": "NWSE",
+   "oceanops": {
+    "id": 1122775,
+    "ref": "TMP1444344364"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-MSS",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2018-10-09",
+    "lat": 60.2715,
+    "lon": -4.3462,
+    "cruise": "14185"
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS"
+   },
+   "issues": [
+    "no ICES code for the deployment ship",
+    "recovered, but no recovery date",
+    "no recovery cruise name",
     "no instruments registered"
    ]
   }

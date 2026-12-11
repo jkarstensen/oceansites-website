@@ -9,10 +9,10 @@
     "id": 1152700,
     "ref": "2300019"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300019",
    "programme": "PMEL MB",
    "country": "United States",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2023-06-01",
@@ -120,7 +120,7 @@
     }
    ],
    "instrument_counts": {
-    "OceanOPS": 1
+    "OceanOPS": 9
    },
    "links": [],
    "notes": [],
@@ -147,6 +147,149 @@
     "9 instrument(s) without serial number",
     "1 instrument(s) without model",
     "3 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "R4S65E",
+   "site_id": 2201,
+   "name": "4S65E",
+   "oceanops": {
+    "id": 1160077,
+    "ref": "2300019_001"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300019",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2024-06-16",
+    "lat": -4.0,
+    "lon": 65.0,
+    "cruise": "IO1-24-IS",
+    "ship": "Isabu",
+    "ship_ices": "24KX"
+   },
+   "recovered": {
+    "date": "2025-04-13"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "R4S65E",
+   "site_id": 2201,
+   "name": "4S65E",
+   "oceanops": {
+    "id": 1231877,
+    "ref": "2300019_002"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300019",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2025-04-13",
+    "lat": -4.0,
+    "lon": 65.0,
+    "cruise": "IO2-25-IS",
+    "ship": "Isabu",
+    "ship_ices": "24KX"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean Current - Speed",
+      "Ocean temperature",
+      "Pressure tendency",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature",
+      "Significant wave height"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
    ]
   }
  ]

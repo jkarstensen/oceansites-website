@@ -9,9 +9,9 @@
     "id": 1027931,
     "ref": "TMPA3TVRYSREI"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-IMARPE",
    "country": "Peru",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-01-01",

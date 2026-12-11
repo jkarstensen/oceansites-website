@@ -9,9 +9,9 @@
     "id": 1028021,
     "ref": "TMPU3I9OU5G3L"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-01-01",

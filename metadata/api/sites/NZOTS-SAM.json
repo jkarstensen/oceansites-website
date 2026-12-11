@@ -9,9 +9,9 @@
     "id": 1028091,
     "ref": "TMP4I44O83AOF"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-NIWA",
    "country": "New Zealand",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2000-10-01",

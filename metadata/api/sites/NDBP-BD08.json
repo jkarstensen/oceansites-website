@@ -9,10 +9,10 @@
     "id": 1126076,
     "ref": "2300091"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300091",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2011-05-29",
@@ -249,10 +249,10 @@
     "id": 1126077,
     "ref": "2300091_001"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300091",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2011-08-16",
@@ -489,10 +489,10 @@
     "id": 1126078,
     "ref": "2300091_002"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300091",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2012-05-16",
@@ -729,10 +729,10 @@
     "id": 1126079,
     "ref": "2300091_003"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300091",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2013-03-28",
@@ -969,10 +969,10 @@
     "id": 1126080,
     "ref": "2300091_004"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300091",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2013-06-15",
@@ -1231,10 +1231,10 @@
     "id": 1126081,
     "ref": "2300091_005"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300091",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2014-02-20",
@@ -1493,10 +1493,10 @@
     "id": 1126082,
     "ref": "2300091_006"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300091",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2015-02-01",
@@ -1753,10 +1753,10 @@
     "id": 1126083,
     "ref": "2300091_007"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300091",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2016-03-02",
@@ -2013,10 +2013,10 @@
     "id": 1126186,
     "ref": "2300091_008"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300091",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2017-02-08",
@@ -2273,10 +2273,10 @@
     "id": 1126084,
     "ref": "2300091_009"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300091",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2018-03-16",
@@ -2533,10 +2533,10 @@
     "id": 1126183,
     "ref": "2300091_010"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300091",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-03-06",
@@ -2793,10 +2793,10 @@
     "id": 1126243,
     "ref": "2300091_011"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300091",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-12-06",

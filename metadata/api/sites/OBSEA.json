@@ -9,10 +9,10 @@
     "id": 1148554,
     "ref": "6103565"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "6103565",
    "programme": "EMSO-UPC",
    "country": "Spain",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "in water",
    "deployed": {
     "date": "2009-03-14",

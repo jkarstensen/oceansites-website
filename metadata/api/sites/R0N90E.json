@@ -9,10 +9,10 @@
     "id": 1119201,
     "ref": "2300004_011"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300004",
    "programme": "PMEL MB",
    "country": "United States",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2018-05-31",
@@ -77,10 +77,10 @@
     "id": 1126823,
     "ref": "2300004_012"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300004",
    "programme": "PMEL MB",
    "country": "United States",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-11-19",
@@ -276,7 +276,7 @@
     }
    ],
    "instrument_counts": {
-    "OceanOPS": 0
+    "OceanOPS": 18
    },
    "links": [],
    "notes": [],
@@ -304,6 +304,50 @@
     "1 instrument(s) without serial number",
     "1 instrument(s) without model",
     "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "R0N90E",
+   "site_id": 509,
+   "name": "0N90E",
+   "oceanops": {
+    "id": 1130704,
+    "ref": "2300004_013"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300004",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "planned",
+   "deployed": {
+    "date": "2020-08-20",
+    "lat": 0.0,
+    "lon": 90.0
+   },
+   "recovered": {},
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no instruments registered"
    ]
   }
  ]

@@ -9,9 +9,9 @@
     "id": 1028004,
     "ref": "TMPL87NQ6CDJN"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-MNR",
    "country": "China",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2012-04-01",

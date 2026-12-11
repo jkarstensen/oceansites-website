@@ -9,9 +9,9 @@
     "id": 1129685,
     "ref": "TMPYJ4UBZGPBJ"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-MARUM",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2714.0,
    "deployed": {

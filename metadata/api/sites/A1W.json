@@ -9,10 +9,10 @@
     "id": 1128811,
     "ref": "4801026"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801026",
    "programme": "OS-UW",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2005-07-17",
@@ -57,10 +57,10 @@
     "id": 1128812,
     "ref": "4801026_001"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801026",
    "programme": "OS-UW",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2006-07-15",
@@ -105,10 +105,10 @@
     "id": 1128813,
     "ref": "4801026_002"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801026",
    "programme": "OS-UW",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2007-08-30",
@@ -153,10 +153,10 @@
     "id": 1128814,
     "ref": "4801026_003"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801026",
    "programme": "OS-UW",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2008-10-08",
@@ -201,10 +201,10 @@
     "id": 1128815,
     "ref": "4801026_004"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801026",
    "programme": "OS-UW",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2009-08-27",
@@ -249,10 +249,10 @@
     "id": 1128816,
     "ref": "4801026_005"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801026",
    "programme": "OS-UW",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2010-08-03",

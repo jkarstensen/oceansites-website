@@ -9,8 +9,8 @@
     "id": 1028009,
     "ref": "TMPE3NO1MALRS"
    },
-   "country": "Germany",
    "platform_type": "Meteorological Moored Buoy",
+   "country": "Germany",
    "status": "data retrieved",
    "water_depth_m": -1740.0,
    "deployed": {

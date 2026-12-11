@@ -9,10 +9,10 @@
     "id": 1119215,
     "ref": "2300007"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300007",
    "programme": "PMEL MB",
    "country": "United States",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2006-11-14",
@@ -23,7 +23,472 @@
     "ship_ices": "42BJ"
    },
    "recovered": {
+    "date": "2007-10-09"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "R8N90E",
+   "site_id": 183,
+   "name": "8N90E",
+   "oceanops": {
+    "id": 1119216,
+    "ref": "2300007_001"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
     "date": "2007-10-09",
+    "lat": 8.0,
+    "lon": 90.0,
+    "cruise": "IO3-07-BJ",
+    "ship": "Baruna Jaya I",
+    "ship_ices": "42BJ"
+   },
+   "recovered": {
+    "date": "2008-10-10"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "R8N90E",
+   "site_id": 183,
+   "name": "8N90E",
+   "oceanops": {
+    "id": 1119217,
+    "ref": "2300007_002"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2009-11-03",
+    "lat": 8.0,
+    "lon": 90.0,
+    "cruise": "IO4-09-SN",
+    "ship": "Sagar Nidhi",
+    "ship_ices": "41SN"
+   },
+   "recovered": {
+    "date": "2010-11-01"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "R8N90E",
+   "site_id": 183,
+   "name": "8N90E",
+   "oceanops": {
+    "id": 1119218,
+    "ref": "2300007_003"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2010-11-01",
+    "lat": 8.0,
+    "lon": 90.0,
+    "cruise": "IO6-10-SK",
+    "ship": "Sagar Kanya",
+    "ship_ices": "41SG"
+   },
+   "recovered": {
+    "date": "2011-06-03"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "R8N90E",
+   "site_id": 183,
+   "name": "8N90E",
+   "oceanops": {
+    "id": 1119219,
+    "ref": "2300007_004"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2011-06-03",
+    "lat": 8.0,
+    "lon": 90.0,
+    "cruise": "IO3-11-BJ",
+    "ship": "Baruna Jaya Iii",
+    "ship_ices": "42BT"
+   },
+   "recovered": {
+    "date": "2012-05-13"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "R8N90E",
+   "site_id": 183,
+   "name": "8N90E",
+   "oceanops": {
+    "id": 1119220,
+    "ref": "2300007_005"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2012-05-13",
+    "lat": 8.0,
+    "lon": 90.0,
+    "cruise": "IO3-12-BJ",
+    "ship": "Baruna Jaya Iii",
+    "ship_ices": "42BT"
+   },
+   "recovered": {
+    "date": "2013-07-20"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "R8N90E",
+   "site_id": 183,
+   "name": "8N90E",
+   "oceanops": {
+    "id": 1119221,
+    "ref": "2300007_006"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2014-12-02",
+    "lat": 8.0,
+    "lon": 90.0,
+    "cruise": "IO3-14-SN",
+    "ship": "Sagar Nidhi",
+    "ship_ices": "41SN"
+   },
+   "recovered": {
+    "date": "2016-03-06"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "R8N90E",
+   "site_id": 183,
+   "name": "8N90E",
+   "oceanops": {
+    "id": 1119222,
+    "ref": "2300007_007"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2016-03-06",
+    "lat": 8.0,
+    "lon": 90.0,
+    "cruise": "IO5-15-SN",
+    "ship": "Sagar Kanya",
+    "ship_ices": "41SG"
+   },
+   "recovered": {
+    "date": "2017-01-14"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "R8N90E",
+   "site_id": 183,
+   "name": "8N90E",
+   "oceanops": {
+    "id": 1119223,
+    "ref": "2300007_008"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2017-01-14",
+    "lat": 8.0,
+    "lon": 90.0,
+    "cruise": "IO5-16-SK",
+    "ship": "Sagar Kanya",
+    "ship_ices": "41SG"
+   },
+   "recovered": {
+    "date": "2017-03-22"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "R8N90E",
+   "site_id": 183,
+   "name": "8N90E",
+   "oceanops": {
+    "id": 1126830,
+    "ref": "2300007_009"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2019-11-28",
+    "lat": 8.0445,
+    "lon": 88.9334
+   },
+   "recovered": {
+    "date": "2020-02-14",
     "ship": "Baruna Jaya I",
     "ship_ices": "42BJ"
    },
@@ -224,6 +689,146 @@
     }
    ],
    "instrument_counts": {
+    "OceanOPS": 20
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "R8N90E",
+   "site_id": 183,
+   "name": "8N90E",
+   "oceanops": {
+    "id": 1130705,
+    "ref": "2300007_010"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2020-09-20",
+    "lat": 8.0,
+    "lon": 90.0
+   },
+   "recovered": {
+    "date": "2025-03-22"
+   },
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no ICES code for the deployment ship",
+    "no recovery cruise name",
+    "1 instrument(s) without serial number",
+    "1 instrument(s) without model",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "R8N90E",
+   "site_id": 183,
+   "name": "8N90E",
+   "oceanops": {
+    "id": 1227957,
+    "ref": "2300007_011"
+   },
+   "platform_type": "Tropical Moored Buoy",
+   "wmo": "2300007",
+   "programme": "PMEL MB",
+   "country": "United States",
+   "status": "data retrieved",
+   "deployed": {
+    "date": "2025-03-22",
+    "lat": 8.0,
+    "lon": 90.0,
+    "cruise": "IO1-25-SN",
+    "ship": "Sagar Nidhi",
+    "ship_ices": "41SN"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "",
+     "serial": "",
+     "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Air temperature",
+      "Atmospheric pressure",
+      "Horizontal wind direction at specified distance from reference surface",
+      "Horizontal wind speed at specified distance from reference surface",
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure tendency",
+      "Relative humidity (with respect to water)",
+      "Sea surface temperature",
+      "Significant wave height"
+     ]
+    }
+   ],
+   "instrument_counts": {
     "OceanOPS": 1
    },
    "links": [],
@@ -243,12 +848,10 @@
     "deployed.cruise": "OceanOPS",
     "deployed.ship": "OceanOPS",
     "deployed.ship_ices": "OceanOPS",
-    "recovered.date": "OceanOPS",
-    "recovered.ship": "OceanOPS",
-    "recovered.ship_ices": "OceanOPS",
     "instruments": "OceanOPS"
    },
    "issues": [
+    "recovered, but no recovery date",
     "no recovery cruise name",
     "1 instrument(s) without serial number",
     "1 instrument(s) without model",

@@ -60,7 +60,6 @@
     "instruments": "OceanOPS"
    },
    "issues": [
-    "a benthic lander, not a mooring, is assigned to this site",
     "no recovery cruise name",
     "1 instrument(s) without depth or height"
    ]

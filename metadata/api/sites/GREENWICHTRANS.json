@@ -9,10 +9,10 @@
     "id": 1127039,
     "ref": "1801000"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "1801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5030.0,
    "deployed": {
@@ -57,15 +57,68 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI231-1",
+   "oceanops": {
+    "id": 1127053,
+    "ref": "7801001"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801001",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4520.0,
+   "deployed": {
+    "date": "1994-04-20",
+    "lat": -66.5,
+    "lon": -0.01,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "1998-05-02"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI227-2",
    "oceanops": {
     "id": 1127040,
     "ref": "1801000_001"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "1801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5096.0,
    "deployed": {
@@ -115,10 +168,10 @@
     "id": 1127041,
     "ref": "1801000_002"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "1801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4594.0,
    "deployed": {
@@ -168,10 +221,10 @@
     "id": 1127003,
     "ref": "7801000"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5186.0,
    "deployed": {
@@ -216,14 +269,65 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI230-1",
+   "oceanops": {
+    "id": 1127072,
+    "ref": "TMP1587357990"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3450.0,
+   "deployed": {
+    "date": "1996-04-19",
+    "lat": -66.0,
+    "lon": 0.16,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "1999-01-18"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI232-1",
    "oceanops": {
     "id": 1127079,
     "ref": "TMP-838780302"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3312.0,
    "deployed": {
@@ -272,10 +376,10 @@
     "id": 1127042,
     "ref": "1801000_003"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "1801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4660.0,
    "deployed": {
@@ -325,9 +429,9 @@
     "id": 1127080,
     "ref": "TMP-943059305"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3409.0,
    "deployed": {
@@ -376,10 +480,9 @@
     "id": 1127081,
     "ref": "TMP-1132712992"
    },
-   "wmo": "7801001",
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3360.0,
    "deployed": {
@@ -391,6 +494,58 @@
    },
    "recovered": {
     "date": "1999-01-20"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI231-2",
+   "oceanops": {
+    "id": 1127054,
+    "ref": "7801001_001"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801001",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4535.0,
+   "deployed": {
+    "date": "1998-05-02",
+    "lat": -66.5,
+    "lon": -0.02,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "1999-01-19"
    },
    "instruments": [],
    "instrument_counts": {
@@ -429,10 +584,10 @@
     "id": 1127004,
     "ref": "7801000_001"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5180.0,
    "deployed": {
@@ -477,21 +632,125 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI227-5",
+   "oceanops": {
+    "id": 1127043,
+    "ref": "1801000_004"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "1801000",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4616.0,
+   "deployed": {
+    "date": "1998-05-08",
+    "lat": -59.07,
+    "lon": 0.08,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "1999-03-06"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI230-2",
    "oceanops": {
     "id": 1127073,
     "ref": "TMP1094991255"
    },
-   "wmo": "7801001",
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3450.0,
    "deployed": {
     "date": "1999-01-18",
     "lat": -66.01,
     "lon": 0.18,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2000-12-23"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI231-3",
+   "oceanops": {
+    "id": 1127055,
+    "ref": "7801001_002"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801001",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4560.0,
+   "deployed": {
+    "date": "1999-01-19",
+    "lat": -66.5,
+    "lon": -0.02,
     "ship": "Polarstern",
     "ship_ices": "06AQ"
    },
@@ -530,15 +789,66 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI232-4",
+   "oceanops": {
+    "id": 1127082,
+    "ref": "TMP1709698394"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3413.0,
+   "deployed": {
+    "date": "1999-01-20",
+    "lat": -69.0,
+    "lon": 0.03,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2000-12-21"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI229-3",
    "oceanops": {
     "id": 1127005,
     "ref": "7801000_002"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5214.0,
    "deployed": {
@@ -583,15 +893,67 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI227-6",
+   "oceanops": {
+    "id": 1127044,
+    "ref": "1801000_005"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "1801000",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4700.0,
+   "deployed": {
+    "date": "1999-03-06",
+    "lat": -59.07,
+    "lon": 0.07,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2000-12-29"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI232-5",
    "oceanops": {
     "id": 1127083,
     "ref": "TMP707014062"
    },
-   "wmo": "7801001",
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3337.0,
    "deployed": {
@@ -603,6 +965,109 @@
    },
    "recovered": {
     "date": "2002-12-16"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI230-3",
+   "oceanops": {
+    "id": 1127074,
+    "ref": "TMP-1023596996"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3447.0,
+   "deployed": {
+    "date": "2000-12-23",
+    "lat": -66.01,
+    "lon": 0.17,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2002-12-18"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI231-4",
+   "oceanops": {
+    "id": 1127056,
+    "ref": "7801001_003"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801001",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4515.0,
+   "deployed": {
+    "date": "2000-12-23",
+    "lat": -66.5,
+    "lon": -0.03,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2002-12-18"
    },
    "instruments": [],
    "instrument_counts": {
@@ -641,10 +1106,10 @@
     "id": 1127006,
     "ref": "7801000_003"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5167.0,
    "deployed": {
@@ -689,15 +1154,68 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI227-7",
+   "oceanops": {
+    "id": 1127045,
+    "ref": "1801000_006"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "1801000",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4620.0,
+   "deployed": {
+    "date": "2000-12-29",
+    "lat": -59.07,
+    "lon": 0.07,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2002-12-07"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI227-8",
    "oceanops": {
     "id": 1127046,
     "ref": "1801000_007"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "1801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4566.0,
    "deployed": {
@@ -742,15 +1260,67 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI229-5",
+   "oceanops": {
+    "id": 1127007,
+    "ref": "7801000_004"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801000",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -5200.0,
+   "deployed": {
+    "date": "2002-12-10",
+    "lat": -63.95,
+    "lon": 0.0,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2005-02-07"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI232-6",
    "oceanops": {
     "id": 1127084,
     "ref": "TMP-1949364038"
    },
-   "wmo": "7801001",
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3369.0,
    "deployed": {
@@ -762,6 +1332,109 @@
    },
    "recovered": {
     "date": "2005-02-17"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI230-4",
+   "oceanops": {
+    "id": 1127075,
+    "ref": "TMP-690406982"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3477.0,
+   "deployed": {
+    "date": "2002-12-18",
+    "lat": -66.01,
+    "lon": 0.17,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2005-02-08"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI231-5",
+   "oceanops": {
+    "id": 1127057,
+    "ref": "7801001_004"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801001",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4542.0,
+   "deployed": {
+    "date": "2002-12-18",
+    "lat": -66.51,
+    "lon": -0.03,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2005-02-09"
    },
    "instruments": [],
    "instrument_counts": {
@@ -800,10 +1473,10 @@
     "id": 1127047,
     "ref": "1801000_008"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "1801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4627.0,
    "deployed": {
@@ -848,15 +1521,67 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI229-6",
+   "oceanops": {
+    "id": 1127008,
+    "ref": "7801000_005"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801000",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -5200.0,
+   "deployed": {
+    "date": "2005-02-07",
+    "lat": -63.95,
+    "lon": -0.01,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2005-12-16"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI230-5",
    "oceanops": {
     "id": 1127076,
     "ref": "TMP-829178630"
    },
-   "wmo": "7801001",
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3450.0,
    "deployed": {
@@ -868,6 +1593,58 @@
    },
    "recovered": {
     "date": "2008-03-08"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI231-6",
+   "oceanops": {
+    "id": 1127058,
+    "ref": "7801001_005"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801001",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4540.0,
+   "deployed": {
+    "date": "2005-02-09",
+    "lat": -66.51,
+    "lon": -0.03,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2005-12-18"
    },
    "instruments": [],
    "instrument_counts": {
@@ -906,9 +1683,9 @@
     "id": 1127085,
     "ref": "TMP-1260995636"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3370.0,
    "deployed": {
@@ -957,10 +1734,10 @@
     "id": 1127009,
     "ref": "7801000_006"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5180.0,
    "deployed": {
@@ -1005,15 +1782,119 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI231-7",
+   "oceanops": {
+    "id": 1127059,
+    "ref": "7801001_006"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801001",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4517.0,
+   "deployed": {
+    "date": "2005-12-18",
+    "lat": -66.51,
+    "lon": -0.03,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2008-03-07"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI232-8",
+   "oceanops": {
+    "id": 1127086,
+    "ref": "TMP-2095310874"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3370.0,
+   "deployed": {
+    "date": "2005-12-19",
+    "lat": -69.0,
+    "lon": 0.0,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2008-03-11"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI227-10",
    "oceanops": {
     "id": 1127048,
     "ref": "1801000_009"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "1801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4630.0,
    "deployed": {
@@ -1025,6 +1906,59 @@
    },
    "recovered": {
     "date": "2010-12-11"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI229-8",
+   "oceanops": {
+    "id": 1127010,
+    "ref": "7801000_007"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801000",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -5195.0,
+   "deployed": {
+    "date": "2008-02-28",
+    "lat": -63.97,
+    "lon": -0.05,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2010-12-15"
    },
    "instruments": [
     {
@@ -1074,10 +2008,10 @@
     "id": 1127060,
     "ref": "7801001_007"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801001",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4546.0,
    "deployed": {
@@ -1089,6 +2023,58 @@
    },
    "recovered": {
     "date": "2010-12-17"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI230-6",
+   "oceanops": {
+    "id": 1127077,
+    "ref": "TMP-2139897992"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3577.0,
+   "deployed": {
+    "date": "2008-03-08",
+    "lat": -66.02,
+    "lon": 0.08,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2010-12-16"
    },
    "instruments": [
     {
@@ -1111,7 +2097,6 @@
     "OceanOPS"
    ],
    "provenance": {
-    "wmo": "OceanOPS",
     "programme": "OceanOPS",
     "country": "OceanOPS",
     "platform_type": "OceanOPS",
@@ -1138,9 +2123,9 @@
     "id": 1127087,
     "ref": "TMP-1660410781"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3419.0,
    "deployed": {
@@ -1200,10 +2185,10 @@
     "id": 1127049,
     "ref": "1801000_010"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "1801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4600.0,
    "deployed": {
@@ -1253,10 +2238,9 @@
     "id": 1127011,
     "ref": "TMP1498986301"
    },
-   "wmo": "7801001",
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5170.0,
    "deployed": {
@@ -1268,6 +2252,109 @@
    },
    "recovered": {
     "date": "2012-12-14"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI230-7",
+   "oceanops": {
+    "id": 1127078,
+    "ref": "TMP-1615689118"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3540.0,
+   "deployed": {
+    "date": "2010-12-16",
+    "lat": -66.03,
+    "lon": 0.05,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2012-12-15"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI231-9",
+   "oceanops": {
+    "id": 1127061,
+    "ref": "7801001_008"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801001",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4524.0,
+   "deployed": {
+    "date": "2010-12-17",
+    "lat": -66.51,
+    "lon": -0.03,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2012-10-16"
    },
    "instruments": [
     {
@@ -1317,9 +2404,9 @@
     "id": 1127088,
     "ref": "TMP774940291"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3344.0,
    "deployed": {
@@ -1379,10 +2466,10 @@
     "id": 1127062,
     "ref": "7801001_009"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801001",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4524.0,
    "deployed": {
@@ -1432,10 +2519,10 @@
     "id": 1127050,
     "ref": "1801000_011"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "1801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4600.0,
    "deployed": {
@@ -1480,14 +2567,67 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI229-10",
+   "oceanops": {
+    "id": 1127012,
+    "ref": "7801000_009"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801000",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -5172.0,
+   "deployed": {
+    "date": "2012-12-14",
+    "lat": -63.99,
+    "lon": -0.04,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2014-12-16"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI230-8",
    "oceanops": {
     "id": 1027961,
     "ref": "TMP4T6ET4GALA"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3552.0,
    "deployed": {
@@ -1652,7 +2792,7 @@
     }
    ],
    "instrument_counts": {
-    "OceanOPS": 0
+    "OceanOPS": 15
    },
    "links": [],
    "notes": [],
@@ -1681,15 +2821,66 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI232-11",
+   "oceanops": {
+    "id": 1127089,
+    "ref": "TMP-328932171"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -3319.0,
+   "deployed": {
+    "date": "2012-12-18",
+    "lat": -69.0,
+    "lon": -0.11,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2014-12-21"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI227-13",
    "oceanops": {
     "id": 1127051,
     "ref": "1801000_012"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "1801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4600.0,
    "deployed": {
@@ -1739,10 +2930,10 @@
     "id": 1127013,
     "ref": "7801000_010"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5165.0,
    "deployed": {
@@ -1787,14 +2978,67 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI231-11",
+   "oceanops": {
+    "id": 1127063,
+    "ref": "7801001_010"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801001",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -4472.0,
+   "deployed": {
+    "date": "2014-12-19",
+    "lat": -66.51,
+    "lon": -0.01,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2016-12-28"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI232-12",
    "oceanops": {
     "id": 1127090,
     "ref": "TMP-2145614563"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -3360.0,
    "deployed": {
@@ -1843,10 +3087,10 @@
     "id": 1127014,
     "ref": "7801000_011"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5209.0,
    "deployed": {
@@ -1896,10 +3140,10 @@
     "id": 1127052,
     "ref": "1801000_013"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "1801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4641.0,
    "deployed": {
@@ -1944,15 +3188,68 @@
   {
    "site": "GREENWICHTRANS",
    "site_id": 103,
+   "name": "AWI229-13",
+   "oceanops": {
+    "id": 1127015,
+    "ref": "7801000_012"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801000",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -5165.0,
+   "deployed": {
+    "date": "2016-12-26",
+    "lat": -64.01,
+    "lon": -0.01,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {
+    "date": "2019-01-01"
+   },
+   "instruments": [],
+   "instrument_counts": {
+    "OceanOPS": 0
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "no recovery cruise name",
+    "no instruments registered"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
    "name": "AWI231-12",
    "oceanops": {
     "id": 1127064,
     "ref": "7801001_011"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801001",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4577.0,
    "deployed": {
@@ -2002,10 +3299,10 @@
     "id": 1122659,
     "ref": "7801001_012"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "7801001",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4580.0,
    "deployed": {
@@ -2064,10 +3361,10 @@
     "id": 1027959,
     "ref": "1801000_014"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "1801000",
    "programme": "OS-AWI",
    "country": "Germany",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4605.0,
    "deployed": {
@@ -2083,6 +3380,186 @@
      "model": "SEABIRD_SBE37",
      "serial": "12479",
      "depth_m": 4597.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no deployment cruise name",
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "GREENWICHTRANS",
+   "site_id": 103,
+   "name": "AWI229-14",
+   "oceanops": {
+    "id": 1122658,
+    "ref": "7801000_013"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "7801000",
+   "programme": "OS-AWI",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -5060.0,
+   "deployed": {
+    "date": "2019-01-01",
+    "lat": -64.1,
+    "lon": -0.01,
+    "ship": "Polarstern",
+    "ship_ices": "06AQ"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "2098",
+     "depth_m": 330.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9492",
+     "depth_m": 231.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9495",
+     "depth_m": 100.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9497",
+     "depth_m": 200.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "2396",
+     "depth_m": 630.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "3811",
+     "depth_m": 734.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9494",
+     "depth_m": 50.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "2382",
+     "depth_m": 530.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "12654",
+     "depth_m": 230.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "9496",
+     "depth_m": 150.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "2385",
+     "depth_m": 430.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "12658",
+     "depth_m": 735.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "12481",
+     "depth_m": 5152.0,
      "height_m": null,
      "variables": [
       "Ocean salinity",

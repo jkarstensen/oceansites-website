@@ -9,9 +9,9 @@
     "id": 1129709,
     "ref": "TMPR7PN0G0EJ3"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5310.0,
    "deployed": {
@@ -58,9 +58,9 @@
     "id": 1129710,
     "ref": "TMP83Z1RQ9RT2"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5300.0,
    "deployed": {
@@ -107,9 +107,9 @@
     "id": 1129711,
     "ref": "TMP34D1I7OVMQ"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5239.0,
    "deployed": {
@@ -159,9 +159,9 @@
     "id": 1129712,
     "ref": "TMP88MMSJX1HS"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5295.0,
    "deployed": {
@@ -211,9 +211,9 @@
     "id": 1129713,
     "ref": "TMPN08GOHB2DC"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -5295.0,
    "deployed": {

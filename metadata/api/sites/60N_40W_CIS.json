@@ -9,10 +9,10 @@
     "id": 1130916,
     "ref": "4400478_001"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2770.0,
    "deployed": {
@@ -144,7 +144,7 @@
     }
    ],
    "instrument_counts": {
-    "OceanOPS": 5
+    "OceanOPS": 11
    },
    "links": [],
    "notes": [],
@@ -174,15 +174,116 @@
   {
    "site": "60N_40W_CIS",
    "site_id": 133,
+   "name": "60N_40W_CIS01_01",
+   "oceanops": {
+    "id": 1130915,
+    "ref": "4400478"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -2778.0,
+   "deployed": {
+    "date": "2002-08-23",
+    "lat": 59.7117,
+    "lon": -39.6033,
+    "cruise": "06PO20020817",
+    "ship": "Poseidon",
+    "ship_ices": "06PO"
+   },
+   "recovered": {
+    "date": "2003-06-25"
+   },
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "02266",
+     "depth_m": 48.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10076",
+     "depth_m": 1011.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "00125",
+     "depth_m": 2336.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "02141",
+     "depth_m": 161.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
+     "serial": "kpo0953_instr04_2292m_unknown_serialnumber",
+     "depth_m": 2292.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 5
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "no recovery cruise name",
+    "1 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "60N_40W_CIS",
+   "site_id": 133,
    "name": "60N_40W_CIS02_02",
    "oceanops": {
     "id": 1130918,
     "ref": "4400478_003"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2770.0,
    "deployed": {
@@ -338,7 +439,7 @@
     }
    ],
    "instrument_counts": {
-    "OceanOPS": 9
+    "OceanOPS": 13
    },
    "links": [],
    "notes": [],
@@ -369,15 +470,157 @@
   {
    "site": "60N_40W_CIS",
    "site_id": 133,
+   "name": "60N_40W_CIS01_02",
+   "oceanops": {
+    "id": 1130917,
+    "ref": "4400478_002"
+   },
+   "platform_type": "Subsurface Moored Buoy",
+   "programme": "OS-GEOMAR",
+   "country": "Germany",
+   "status": "data retrieved",
+   "water_depth_m": -2805.0,
+   "deployed": {
+    "date": "2003-08-29",
+    "lat": 59.7095,
+    "lon": -39.604,
+    "cruise": "06PO20030824",
+    "ship": "Poseidon",
+    "ship_ices": "06PO"
+   },
+   "recovered": {
+    "date": "2004-05-15",
+    "cruise": "46BS20040511",
+    "ship": "Bjarni Saemundsson",
+    "ship_ices": "46BS"
+   },
+   "instruments": [
+    {
+     "model": "TELEDYNE_WORKHORSE_300",
+     "serial": "02141",
+     "depth_m": 149.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "TELEDYNE_WORKHORSE_075",
+     "serial": "02330",
+     "depth_m": 152.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IM_PRES",
+     "serial": "02717",
+     "depth_m": 37.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "10076",
+     "depth_m": 1002.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP",
+     "serial": "543",
+     "depth_m": 2281.0,
+     "height_m": null,
+     "variables": [
+      "Ocean suspended sediments concentration"
+     ]
+    },
+    {
+     "model": "HYDROSCAT-2-CHL",
+     "serial": "kpo0969_instr03_37m_unknown_serialnumber",
+     "depth_m": 37.0,
+     "height_m": null,
+     "variables": [
+      "Fluorescence (DOM)"
+     ]
+    },
+    {
+     "model": "AANDERAA_RCM8",
+     "serial": "00125",
+     "depth_m": 2325.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SAMI_CO2",
+     "serial": "25",
+     "depth_m": 37.0,
+     "height_m": null,
+     "variables": [
+      "pCO2"
+     ]
+    },
+    {
+     "model": "NAS 2E",
+     "serial": "kpo0969_instr02_37m_unknown_serialnumber",
+     "depth_m": 37.0,
+     "height_m": null,
+     "variables": [
+      "Nutrient concentration"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 9
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "recovered.date": "OceanOPS",
+    "recovered.cruise": "OceanOPS",
+    "recovered.ship": "OceanOPS",
+    "recovered.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "2 instrument(s) without serial number"
+   ]
+  },
+  {
+   "site": "60N_40W_CIS",
+   "site_id": 133,
    "name": "60N_40W_CIS_03",
    "oceanops": {
     "id": 1130919,
     "ref": "4400478_004"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2777.0,
    "deployed": {
@@ -633,10 +876,10 @@
     "id": 1130920,
     "ref": "4400478_005"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2780.0,
    "deployed": {
@@ -912,10 +1155,10 @@
     "id": 1130921,
     "ref": "4400478_006"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2812.0,
    "deployed": {
@@ -1182,10 +1425,10 @@
     "id": 1130922,
     "ref": "4400478_007"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2808.0,
    "deployed": {
@@ -1453,10 +1696,10 @@
     "id": 1130923,
     "ref": "4400478_008"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2812.0,
    "deployed": {
@@ -1723,10 +1966,10 @@
     "id": 1130924,
     "ref": "4400478_009"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2774.0,
    "deployed": {
@@ -1983,10 +2226,10 @@
     "id": 1130925,
     "ref": "4400478_010"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2774.0,
    "deployed": {
@@ -2246,10 +2489,10 @@
     "id": 1130926,
     "ref": "4400478_011"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2769.0,
    "deployed": {
@@ -2517,10 +2760,10 @@
     "id": 1130927,
     "ref": "4400478_012"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2774.0,
    "deployed": {
@@ -2758,10 +3001,10 @@
     "id": 1130928,
     "ref": "4400478_013"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2784.0,
    "deployed": {
@@ -3009,10 +3252,10 @@
     "id": 1130929,
     "ref": "4400478_014"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2978.0,
    "deployed": {
@@ -3270,10 +3513,10 @@
     "id": 1130930,
     "ref": "4400478_015"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "4400478",
    "programme": "OS-GEOMAR",
    "country": "Germany",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -2906.0,
    "deployed": {

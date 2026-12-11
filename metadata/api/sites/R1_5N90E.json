@@ -9,10 +9,10 @@
     "id": 1015198,
     "ref": "2300005"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "2300005",
    "programme": "TAO_RAMA_US-INDIA",
    "country": "India",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2010-06-01",

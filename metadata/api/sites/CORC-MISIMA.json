@@ -9,9 +9,9 @@
     "id": 1027943,
     "ref": "TMPJGL69UKXPM"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-SIO",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2012-07-01",
@@ -214,7 +214,6 @@
     "instruments": "OceanOPS"
    },
    "issues": [
-    "a benthic lander, not a mooring, is assigned to this site",
     "no deployment cruise name",
     "no ICES code for the deployment ship",
     "recovered, but no recovery date",

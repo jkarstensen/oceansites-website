@@ -9,10 +9,10 @@
     "id": 1128895,
     "ref": "4801020"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801020",
    "programme": "OS-UW",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2011-07-15",

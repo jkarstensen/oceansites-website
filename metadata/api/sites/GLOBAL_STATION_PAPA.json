@@ -9,10 +9,10 @@
     "id": 1110036,
     "ref": "4800400"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2007-06-07",
@@ -364,10 +364,10 @@
     "id": 1110035,
     "ref": "4800400_001"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2008-06-11",
@@ -412,10 +412,10 @@
     "id": 1110033,
     "ref": "4800400_002"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2009-06-13",
@@ -460,10 +460,10 @@
     "id": 1110032,
     "ref": "4800400_003"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2010-06-14",
@@ -508,10 +508,10 @@
     "id": 1110031,
     "ref": "4800400_004"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2011-06-11",
@@ -556,10 +556,10 @@
     "id": 1110030,
     "ref": "4800400_005"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2012-06-02",
@@ -616,10 +616,10 @@
     "id": 1110029,
     "ref": "4800400_006"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2013-06-17",
@@ -664,10 +664,10 @@
     "id": 1110028,
     "ref": "4800400_007"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2014-06-18",
@@ -712,9 +712,9 @@
     "id": 1028103,
     "ref": "TMPOQPRCFHB7D"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2014-08-05",
@@ -802,10 +802,10 @@
     "id": 1110027,
     "ref": "4800400_008"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2015-06-15",
@@ -850,10 +850,10 @@
     "id": 1107956,
     "ref": "4800400_009"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2016-06-15",
@@ -898,10 +898,10 @@
     "id": 1113733,
     "ref": "4800400_010"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2017-06-14",
@@ -1183,10 +1183,10 @@
     "id": 1127338,
     "ref": "4800400_011"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4215.0,
    "deployed": {
@@ -1233,10 +1233,10 @@
     "id": 1127339,
     "ref": "4800400_012"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4215.0,
    "deployed": {
@@ -1534,10 +1534,10 @@
     "id": 1130956,
     "ref": "4800400_013"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4230.0,
    "deployed": {
@@ -1944,10 +1944,10 @@
     "id": 1135239,
     "ref": "4800400_014"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4218.0,
    "deployed": {
@@ -2363,10 +2363,10 @@
     "id": 1144951,
     "ref": "4800400_015"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Tropical Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4224.0,
    "deployed": {
@@ -2785,10 +2785,10 @@
     "id": 1160117,
     "ref": "4800400_016"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -4150.0,
    "deployed": {
@@ -3187,10 +3187,10 @@
     "id": 1203117,
     "ref": "4800400_017"
    },
+   "platform_type": "Tropical Moored Buoy",
    "wmo": "4800400",
    "programme": "OS-NOAA-PMEL",
    "country": "United States",
-   "platform_type": "Tropical Moored Buoy",
    "status": "in water",
    "water_depth_m": -4218.0,
    "deployed": {

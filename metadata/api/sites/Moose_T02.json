@@ -9,10 +9,10 @@
     "id": 1131495,
     "ref": "6801015_014"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "6801015",
    "programme": "OS-CNRS",
    "country": "France",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2020-08-26",

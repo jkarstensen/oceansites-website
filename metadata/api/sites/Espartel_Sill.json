@@ -9,9 +9,9 @@
     "id": 1153010,
     "ref": "6202100"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2004-09-30",
@@ -79,9 +79,9 @@
     "id": 1153012,
     "ref": "6202100_001"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2005-02-14",
@@ -149,9 +149,9 @@
     "id": 1153014,
     "ref": "6202100_002"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2005-06-12",
@@ -219,9 +219,9 @@
     "id": 1153016,
     "ref": "6202100_003"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2005-09-12",
@@ -289,9 +289,9 @@
     "id": 1153018,
     "ref": "6202100_004"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2006-02-05",
@@ -359,9 +359,9 @@
     "id": 1153020,
     "ref": "6202100_005"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2006-05-08",
@@ -429,9 +429,9 @@
     "id": 1153022,
     "ref": "6202100_006"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2006-09-22",
@@ -499,9 +499,9 @@
     "id": 1153024,
     "ref": "6202100_007"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2007-02-01",
@@ -569,9 +569,9 @@
     "id": 1153026,
     "ref": "6202100_008"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2007-06-19",
@@ -639,9 +639,9 @@
     "id": 1153028,
     "ref": "6202100_009"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2007-10-29",
@@ -709,9 +709,9 @@
     "id": 1153030,
     "ref": "6202100_010"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2008-03-25",
@@ -779,9 +779,9 @@
     "id": 1153032,
     "ref": "6202100_011"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2008-06-11",
@@ -849,9 +849,9 @@
     "id": 1153034,
     "ref": "6202100_012"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2008-10-09",
@@ -919,9 +919,9 @@
     "id": 1153036,
     "ref": "6202100_013"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2008-12-03",
@@ -989,9 +989,9 @@
     "id": 1153038,
     "ref": "6202100_014"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2009-04-03",
@@ -1059,9 +1059,9 @@
     "id": 1153040,
     "ref": "6202100_015"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2009-06-15",
@@ -1129,9 +1129,9 @@
     "id": 1153042,
     "ref": "6202100_016"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2009-10-11",
@@ -1199,9 +1199,9 @@
     "id": 1153044,
     "ref": "6202100_017"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2010-02-06",
@@ -1269,9 +1269,9 @@
     "id": 1153046,
     "ref": "6202100_018"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2010-07-09",
@@ -1339,9 +1339,9 @@
     "id": 1153048,
     "ref": "6202100_019"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2010-11-24",
@@ -1409,9 +1409,9 @@
     "id": 1153050,
     "ref": "6202100_020"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2011-08-05",
@@ -1479,9 +1479,9 @@
     "id": 1153052,
     "ref": "6202100_021"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2012-08-05",
@@ -1546,9 +1546,9 @@
     "id": 1153054,
     "ref": "6202100_022"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2012-11-02",
@@ -1616,9 +1616,9 @@
     "id": 1153056,
     "ref": "6202100_023"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2013-06-07",
@@ -1686,9 +1686,9 @@
     "id": 1153058,
     "ref": "6202100_024"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2013-09-30",
@@ -1756,9 +1756,9 @@
     "id": 1153060,
     "ref": "6202100_025"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2014-04-01",
@@ -1826,9 +1826,9 @@
     "id": 1153062,
     "ref": "6202100_026"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2014-12-11",
@@ -1893,9 +1893,9 @@
     "id": 1153064,
     "ref": "6202100_027"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2015-06-16",
@@ -1960,9 +1960,9 @@
     "id": 1153066,
     "ref": "6202100_028"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2015-09-08",
@@ -2027,9 +2027,9 @@
     "id": 1153068,
     "ref": "6202100_029"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2015-11-01",
@@ -2094,9 +2094,9 @@
     "id": 1153070,
     "ref": "6202100_030"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2016-03-03",
@@ -2164,9 +2164,9 @@
     "id": 1153072,
     "ref": "6202100_031"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2016-09-21",
@@ -2240,9 +2240,9 @@
     "id": 1153074,
     "ref": "6202100_032"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2017-09-14",
@@ -2316,9 +2316,9 @@
     "id": 1153076,
     "ref": "6202100_033"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2018-02-12",
@@ -2392,9 +2392,9 @@
     "id": 1153078,
     "ref": "6202100_034"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2018-09-24",
@@ -2468,9 +2468,9 @@
     "id": 1153080,
     "ref": "6202100_035"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-02-11",
@@ -2544,9 +2544,9 @@
     "id": 1153082,
     "ref": "6202100_036"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-12-11",
@@ -2620,9 +2620,9 @@
     "id": 1153084,
     "ref": "6202100_037"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2020-02-21",
@@ -2696,9 +2696,9 @@
     "id": 1153086,
     "ref": "6202100_038"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2020-08-20",
@@ -2772,9 +2772,9 @@
     "id": 1153088,
     "ref": "6202100_039"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2021-05-26",
@@ -2848,9 +2848,9 @@
     "id": 1153090,
     "ref": "6202100_040"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2021-12-20",
@@ -2924,9 +2924,9 @@
     "id": 1153092,
     "ref": "6202100_041"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2022-12-03",
@@ -3000,9 +3000,9 @@
     "id": 1206137,
     "ref": "6202100_042"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2023-05-24",
@@ -3079,9 +3079,9 @@
     "id": 1206117,
     "ref": "6202100_043"
    },
+   "platform_type": "Subsurface Moored Buoy",
    "wmo": "6202100",
    "country": "Spain",
-   "platform_type": "Subsurface Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2023-11-29",

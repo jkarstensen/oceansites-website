@@ -9,10 +9,10 @@
     "id": 1126141,
     "ref": "2300497"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "2300497",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2011-12-02",
@@ -105,10 +105,10 @@
     "id": 1126142,
     "ref": "2300497_001"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "2300497",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2012-09-18",
@@ -201,10 +201,10 @@
     "id": 1126143,
     "ref": "2300497_002"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "2300497",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2013-10-10",
@@ -306,10 +306,10 @@
     "id": 1126144,
     "ref": "2300497_003"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "2300497",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2014-12-13",
@@ -412,10 +412,10 @@
     "id": 1126145,
     "ref": "2300497_004"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "2300497",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2015-11-26",
@@ -518,10 +518,10 @@
     "id": 1126146,
     "ref": "2300497_005"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "2300497",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2016-10-26",
@@ -624,10 +624,10 @@
     "id": 1126147,
     "ref": "2300497_006"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "2300497",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2017-03-24",
@@ -730,10 +730,10 @@
     "id": 1126148,
     "ref": "2300497_007"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "2300497",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2017-09-16",
@@ -836,10 +836,10 @@
     "id": 1127815,
     "ref": "2300497_008"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "2300497",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2018-11-11",
@@ -942,10 +942,10 @@
     "id": 1127821,
     "ref": "2300497_009"
    },
+   "platform_type": "Wave Moored Buoy",
    "wmo": "2300497",
    "programme": "INDIA-NIOT",
    "country": "India",
-   "platform_type": "Wave Moored Buoy",
    "status": "data retrieved",
    "deployed": {
     "date": "2019-11-29",

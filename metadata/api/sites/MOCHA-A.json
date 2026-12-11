@@ -9,10 +9,10 @@
     "id": 1128239,
     "ref": "4801012"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801012",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -1003.0,
    "deployed": {
@@ -63,10 +63,10 @@
     "id": 1128240,
     "ref": "4801012_001"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801012",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -1015.0,
    "deployed": {
@@ -117,10 +117,10 @@
     "id": 1128241,
     "ref": "4801012_002"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801012",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -1015.0,
    "deployed": {
@@ -171,10 +171,10 @@
     "id": 1128242,
     "ref": "4801012_003"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801012",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -1001.0,
    "deployed": {
@@ -225,10 +225,10 @@
     "id": 1128243,
     "ref": "4801012_004"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801012",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -1004.0,
    "deployed": {
@@ -279,10 +279,10 @@
     "id": 1128244,
     "ref": "4801012_005"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801012",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -1000.0,
    "deployed": {
@@ -333,10 +333,10 @@
     "id": 1128245,
     "ref": "4801012_006"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801012",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -1008.0,
    "deployed": {
@@ -387,10 +387,10 @@
     "id": 1128246,
     "ref": "4801012_007"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801012",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -1008.0,
    "deployed": {
@@ -441,10 +441,10 @@
     "id": 1128247,
     "ref": "4801012_008"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801012",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -1022.0,
    "deployed": {
@@ -495,10 +495,10 @@
     "id": 1128248,
     "ref": "4801012_009"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801012",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -1013.0,
    "deployed": {
@@ -549,10 +549,10 @@
     "id": 1028126,
     "ref": "4801011_013"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801011",
    "programme": "OS-NOC",
    "country": "United Kingdom",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -610.0,
    "deployed": {
@@ -581,7 +581,7 @@
     }
    ],
    "instrument_counts": {
-    "OceanOPS": 2
+    "OceanOPS": 1
    },
    "links": [],
    "notes": [],
@@ -614,15 +614,88 @@
   {
    "site": "MOCHA-A",
    "site_id": 291,
+   "name": "RAPID-WBAL8_8",
+   "oceanops": {
+    "id": 1133053,
+    "ref": "4801069_003"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "4801069",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -625.0,
+   "deployed": {
+    "date": "2018-11-19",
+    "lat": 26.5243,
+    "lon": -76.8667,
+    "cruise": "JC174",
+    "ship": "James Cook",
+    "ship_ices": "740H"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0012",
+     "depth_m": 625.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0434",
+     "depth_m": 625.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "MOCHA-A",
+   "site_id": 291,
    "name": "MOCHA-WB0_11",
    "oceanops": {
     "id": 1129714,
     "ref": "4801012_010"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801012",
    "programme": "OS-UN_MIAMI",
    "country": "United States",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -1006.0,
    "deployed": {
@@ -708,10 +781,10 @@
     "id": 1136806,
     "ref": "4801011_014"
    },
+   "platform_type": "Meteorological Moored Buoy",
    "wmo": "4801011",
    "programme": "OS-NOC",
    "country": "United Kingdom",
-   "platform_type": "Meteorological Moored Buoy",
    "status": "data retrieved",
    "water_depth_m": -566.0,
    "deployed": {
@@ -728,6 +801,353 @@
      "model": "ADCP_75K",
      "serial": "23643",
      "depth_m": null,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 1
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name",
+    "1 instrument(s) without depth or height"
+   ]
+  },
+  {
+   "site": "MOCHA-A",
+   "site_id": 291,
+   "name": "RAPID-WBAL9_9",
+   "oceanops": {
+    "id": 1136809,
+    "ref": "4801068_004"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "4801068",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -602.0,
+   "deployed": {
+    "date": "2021-01-06",
+    "lat": 26.5382,
+    "lon": -76.8663,
+    "cruise": "DY129",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE53_BPR_T",
+     "serial": "0053",
+     "depth_m": 602.0,
+     "height_m": null,
+     "variables": [
+      "Ocean temperature",
+      "Pressure"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE26",
+     "serial": "0393",
+     "depth_m": 602.0,
+     "height_m": null,
+     "variables": [
+      "Pressure"
+     ]
+    }
+   ],
+   "instrument_counts": {
+    "OceanOPS": 2
+   },
+   "links": [],
+   "notes": [],
+   "sources": [
+    "OceanOPS"
+   ],
+   "provenance": {
+    "wmo": "OceanOPS",
+    "programme": "OceanOPS",
+    "country": "OceanOPS",
+    "platform_type": "OceanOPS",
+    "status": "OceanOPS",
+    "water_depth_m": "OceanOPS",
+    "deployed.date": "OceanOPS",
+    "deployed.lat": "OceanOPS",
+    "deployed.lon": "OceanOPS",
+    "deployed.cruise": "OceanOPS",
+    "deployed.ship": "OceanOPS",
+    "deployed.ship_ices": "OceanOPS",
+    "instruments": "OceanOPS"
+   },
+   "issues": [
+    "recovered, but no recovery date",
+    "no recovery cruise name"
+   ]
+  },
+  {
+   "site": "MOCHA-A",
+   "site_id": 291,
+   "name": "RAPID-WB1_15",
+   "oceanops": {
+    "id": 1136805,
+    "ref": "4801070_014"
+   },
+   "platform_type": "Meteorological Moored Buoy",
+   "wmo": "4801070",
+   "programme": "OS-NOC",
+   "country": "United Kingdom",
+   "status": "data retrieved",
+   "water_depth_m": -1401.0,
+   "deployed": {
+    "date": "2021-01-07",
+    "lat": 26.4975,
+    "lon": -76.8155,
+    "cruise": "DY129",
+    "ship": "Discovery",
+    "ship_ices": "74EQ"
+   },
+   "recovered": {},
+   "instruments": [
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "3228",
+     "depth_m": 408.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "6121",
+     "depth_m": 900.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "8502",
+     "depth_m": 1202.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "10555",
+     "depth_m": 408.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "6335",
+     "depth_m": 1208.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "4471",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "4071",
+     "depth_m": 105.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "12963",
+     "depth_m": 1000.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "10543",
+     "depth_m": 51.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "10544",
+     "depth_m": 250.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "6325",
+     "depth_m": 1347.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "6822",
+     "depth_m": 700.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "3220",
+     "depth_m": 175.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "12833",
+     "depth_m": 600.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "12701",
+     "depth_m": 1353.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "4720",
+     "depth_m": 324.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "11855",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP_ODO",
+     "serial": "12998",
+     "depth_m": 800.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature",
+      "Oxygen, dissolved"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "6805",
+     "depth_m": 400.0,
+     "height_m": null,
+     "variables": [
+      "Ocean Current - Speed"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37",
+     "serial": "3270",
+     "depth_m": 500.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "SEABIRD_SBE37_IMP",
+     "serial": "4068",
+     "depth_m": 52.0,
+     "height_m": null,
+     "variables": [
+      "Ocean salinity",
+      "Ocean temperature"
+     ]
+    },
+    {
+     "model": "NORTEK_AQUADOPP",
+     "serial": "6275",
+     "depth_m": 100.0,
      "height_m": null,
      "variables": [
       "Ocean Current - Speed"
@@ -759,8 +1179,7 @@
    },
    "issues": [
     "recovered, but no recovery date",
-    "no recovery cruise name",
-    "1 instrument(s) without depth or height"
+    "no recovery cruise name"
    ]
   }
  ]
