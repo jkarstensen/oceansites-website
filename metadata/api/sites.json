@@ -1,0 +1,36 @@
+{
+ "generated": "2026-12-11T15:00Z",
+ "sites": [
+  {
+   "site": "18N_24W_CVOO",
+   "site_id": 141,
+   "file": "sites/18N_24W_CVOO.json",
+   "deployments": 16,
+   "first": "2006",
+   "last": "2023",
+   "in_water": 0,
+   "sources": [
+    "OceanOPS export",
+    "OceanOPS"
+   ],
+   "issues": 31,
+   "oceanops_updates": 1
+  },
+  {
+   "site": "NTAS",
+   "site_id": 301,
+   "file": "sites/NTAS.json",
+   "deployments": 22,
+   "first": "2001",
+   "last": "2021",
+   "in_water": 0,
+   "sources": [
+    "Project Office / PI",
+    "data files",
+    "OceanOPS"
+   ],
+   "issues": 48,
+   "oceanops_updates": 60
+  }
+ ]
+}

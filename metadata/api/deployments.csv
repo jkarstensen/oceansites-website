@@ -1,0 +1,39 @@
+site,deployment,oceanops_ref,status,deployed,lat,lon,deployment_cruise,deployment_ship,deployment_ship_ices,recovered,recovery_cruise,recovery_ship,recovery_ship_ices,water_depth_m,pi,programme,instruments,sources,issues
+18N_24W_CVOO,18N_24W_CVOO_01,1800475,data retrieved,2006-07-08,17.5898,-24.252,06M320060606,Meteor (1986),06M3,2008-02-19,35A320080223,L'Atalante,35A3,-3600,,OS-GEOMAR,36,OceanOPS,0
+18N_24W_CVOO,1900943,1900943,data retrieved,2007-02-13,17.6047,-24.293,P348,Poseidon,06PO,2007-12-27,,,,,,Argo_GEOMAR,3,OceanOPS,5
+18N_24W_CVOO,6900630,6900630,data retrieved,2008-02-19,17.5025,-24.3371,,L'Atalante,35A3,2011-11-25,,,,,,Argo_GEOMAR,3,OceanOPS,6
+18N_24W_CVOO,18N_24W_CVOO_02,1800475_001,data retrieved,2008-03-14,17.6067,-24.25,35A320080223,L'Atalante,35A3,2009-10-26,,Meteor (1986),06M3,-3600,,OS-GEOMAR,34,OceanOPS,1
+18N_24W_CVOO,18N_24W_CVOO_03,1800475_002,data retrieved,2009-10-27,17.6067,-24.2497,,Meteor (1986),06M3,2011-05-11,06M220110511,Maria S. Merian,06M2,-3595,,OS-GEOMAR,29,OceanOPS,1
+18N_24W_CVOO,18N_24W_CVOO_04,1800475_003,data retrieved,2011-06-18,17.6067,-24.249,06M220110511,Maria S. Merian,06M2,2012-10-24,06M220121024,Maria S. Merian,06M2,-3603,,OS-GEOMAR,32,OceanOPS,0
+18N_24W_CVOO,18N_24W_CVOO_05,1800475_004,data retrieved,2012-10-25,17.6067,-24.236,06M220121024,Maria S. Merian,06M2,2014-04-19,06M320140419,Meteor (1986),06M3,-3603,,OS-GEOMAR,34,OceanOPS,0
+18N_24W_CVOO,18N_24W_CVOO_06,1800475_005,data retrieved,2014-04-20,17.6983,-24.504,06M320140419,Meteor (1986),06M3,2015-09-08,06M320150908,Meteor (1986),06M3,-3604,,OS-GEOMAR,24,OceanOPS,0
+18N_24W_CVOO,1901365,1901365,data retrieved,2014-06-25,18,-17.2,M107,Meteor (1986),06M3,2018-01-16,,,,,,Argo_BSH,4,OceanOPS,5
+18N_24W_CVOO,18N_24W_CVOO_Winch_01,1801015,data retrieved,2015-09-09,17.6045,-24.3137,06M320150908,Meteor (1986),06M3,2016-08-29,06M320160829,Meteor (1986),06M3,-3603,,OS-GEOMAR,2,OceanOPS,0
+18N_24W_CVOO,18N_24W_CVOO_08,1800475_007,data retrieved,2016-09-01,17.6066,-24.2497,06M320160829,Meteor (1986),06M3,2018-02-13,06M320180213,Meteor (1986),06M3,-3604,,OS-GEOMAR,24,OceanOPS,0
+18N_24W_CVOO,18N_24W_CVOO_00,1800475_008,data retrieved,2018-02-14,17.6089,-24.247,06M320180213,Meteor (1986),06M3,2019-11-18,06M320191029,Meteor (1986),06M3,-3648,,OS-GEOMAR,35,OceanOPS,1
+18N_24W_CVOO,CVOO10,1800475_009,data retrieved,2019-11-19,17.6091,-24.2475,06M320191029,Meteor (1986),06M3,2021-07-07,06SN20210627,Sonne,06SN,3596.0,Johannes Karstensen,OS-GEOMAR,43,OceanOPS export; OceanOPS,4
+18N_24W_CVOO,3101558_100,3101558_100,data retrieved,2019-12-09,17.5933,-24.2817,M160,Meteor (1986),06M3,2021-06-14,,,,,,SIO-DB,3,OceanOPS,5
+18N_24W_CVOO,18N_24W_CVOO_11,1800475_010,data retrieved,2021-07-07,17.6099,-24.2492,06SN20210627,Sonne,06SN,2023-06-08,06M220230510,Maria S. Merian,06M2,-3595,,OS-GEOMAR,23,OceanOPS,0
+18N_24W_CVOO,18N_24W_CVOO_12,1800475_011,data retrieved,2023-06-09,17.6067,-24.25,06M220230510,Maria S. Merian,06M2,,Subsurface Mooring Custom,,,3604,,OS-GEOMAR,0,OceanOPS,3
+NTAS,NTAS1,4800401,data retrieved,2001-03-31,14.8,-51.0,OC-365,Oceanus,32OC,2002-03-06,RB-02-02,Ronald H. Brown,33RO,4982.0,Albert Plueddemann,OS-WHOI,8,Project Office / PI; data files; OceanOPS,1
+NTAS,NTAS2,4800401_001,data retrieved,2002-03-05,14.7,-50.9,RB-02-02,Ronald H. Brown,33RO,2003-02-16,OC-385-05,Oceanus,32OC,5042.5,Albert Plueddemann,OS-WHOI,8,Project Office / PI; data files; OceanOPS,1
+NTAS,NTAS3,4800401_002,data retrieved,2003-02-15,14.8,-50.0,OC-385-05,Oceanus,32OC,2004-02-19,RB-04-01,Ronald H. Brown,33RO,4977.0,Albert Plueddemann,OS-WHOI,8,Project Office / PI; data files; OceanOPS,1
+NTAS,NTAS4,4800401_003,data retrieved,2004-02-21,14.7,-50.9,RB-04-01,Ronald H. Brown,33RO,2005-03-13,RB-05-02,Ronald H. Brown,33RO,5048.0,Albert Plueddemann,OS-WHOI,8,Project Office / PI; data files; OceanOPS,1
+NTAS,NTAS5,4800401_004,data retrieved,2005-03-11,14.7,-51.0,RB-05-02,Ronald H. Brown,33RO,2006-02-28,RB-06-01,Ronald H. Brown,33RO,5107.0,Albert Plueddemann,OS-WHOI,8,Project Office / PI; data files; OceanOPS,1
+NTAS,NTAS6,4800401_005,data retrieved,2006-02-25,14.8,-50.9,RB-06-01,Ronald H. Brown,33RO,2007-04-24,RB-07-02,Ronald H. Brown,33RO,5013.0,Albert Plueddemann,OS-WHOI,8,Project Office / PI; data files; OceanOPS,1
+NTAS,NTAS7,4800401_006,data retrieved,2007-04-19,14.8,-51.0,RB-07-02,Ronald H. Brown,33RO,2008-07-29,Oceanus449-1,Oceanus,32OC,4983.0,Albert Plueddemann,OS-WHOI,12,Project Office / PI; data files; OceanOPS,2
+NTAS,NTAS8,4800401_007,data retrieved,2008-07-28,14.8,-51.0,Oceanus449-1,Oceanus,32OC,2009-07-01,RB 09-03,Ronald H. Brown,33RO,5045.0,Albert Plueddemann,OS-WHOI,12,data files; OceanOPS,2
+NTAS,NTAS9,4800401_008,data retrieved,2009-06-29,14.8,-51.0,RB 09-03,Ronald H. Brown,33RO,2010-12-11,RB 10-09,Ronald H. Brown,33RO,4990.0,Albert Plueddemann,OS-WHOI,12,data files; OceanOPS,3
+NTAS,NTAS10,4800401_009,data retrieved,2010-12-10,14.8,-51.0,RB 10-09,Ronald H. Brown,33RO,2011-11-28,RB 11-03,Ronald H. Brown,33RO,5034.0,Albert Plueddemann,OS-WHOI,12,data files; OceanOPS,2
+NTAS,NTAS11,4800401_010,data retrieved,2011-11-25,14.8,-51.0,RB 11-03,Ronald H. Brown,33RO,2012-12-04,PC 12-08,Pisces,334B,4978.0,Albert Plueddemann,OS-WHOI,14,Project Office / PI; data files; OceanOPS,2
+NTAS,NTAS12,4800401_011,data retrieved,2012-12-03,14.7492166666667,-50.9496,PC 12-08,Pisces,334B,2013-10-25,RB 13-05,Ronald H. Brown,33RO,5035.0,Albert Plueddemann,OS-WHOI,13,data files; OceanOPS,2
+NTAS,NTAS13,4800401_012,data retrieved,2013-10-23,14.82525,-51.0167166666667,RB-13-05,Ronald H. Brown,33RO,2014-12-15,EN-549,Endeavor,32EV,4975.0,Albert Plueddemann,OS-WHOI,13,Project Office / PI; data files; OceanOPS,2
+NTAS,6901553,6901553,data retrieved,2014-02-27,16.023,-45.277,opportunity,,,2018-09-27,,,,,,Argo France,2,OceanOPS,6
+NTAS,NTAS14,4800401_013,data retrieved,2014-12-13,14.744,-50.9618333333333,EN549,Endeavor,32EV,2016-02-04,EN573,Endeavor,32EV,5027.0,Albert Plueddemann,OS-WHOI,14,data files; OceanOPS,2
+NTAS,NTAS15,4800401_014,data retrieved,2016-02-02,14.825,-51.0163,EN573,Endeavor,32EV,2017-01-31,EN590,Endeavor,32EV,4983.0,Albert Plueddemann,OS-WHOI,10,data files; OceanOPS,2
+NTAS,NTAS16,4800401_015,data retrieved,2017-01-30,14.754,-50.951,EN590,Endeavor,32EV,2018-06-12,PC1803,Pisces,334B,5040.0,Albert Plueddemann,OS-WHOI,11,data files; OceanOPS,2
+NTAS,NTAS17,4800401_016,data retrieved,2018-06-11,14.824,-51.017,PC 18-03,Pisces,334B,2020-01-16,RB 20-01,Ronald H. Brown,33RO,5021.0,Albert Plueddemann,OS-WHOI,11,data files; OceanOPS,2
+NTAS,4101601_100,4101601_100,data retrieved,2018-08-22,18.3,-31.8,,Borda,35B8,2019-01-30,,,,,,SIO-DB,3,OceanOPS,6
+NTAS,NTAS18,4800401_017,data retrieved,2020-01-10,14.739,-50.97,RB-20-01,Ronald H. Brown,33RO,2020-04-01,,,,5055.0,Albert Plueddemann,OS-WHOI,10,Project Office / PI; data files; OceanOPS,2
+NTAS,NTAS19,4800401_018,data retrieved,2020-10-22,14.825,-51.016,RB-20-06,Ronald H. Brown,33RO,2021-11-11,PC-21-07,Pisces,334B,4985.0,Albert Plueddemann,OS-WHOI,10,Project Office / PI; data files; OceanOPS,2
+NTAS,NTAS20,4800401_019,data retrieved,2021-11-12,14.7483,-50.9367,PC-21-07,Pisces,334B,,,,,-5044,,OS-WHOI,37,OceanOPS,3

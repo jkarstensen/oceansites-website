@@ -1,0 +1,574 @@
+site,deployment,model,l22,serial,depth_m,height_m,variables
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM_PRES,,02717,1498,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM,,02933,2500,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_SM,,02279,902,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_SM,,01550,1151,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_SM,,02472,3563,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_SM,,02617,3005,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM_PRES,,03754,302,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM_PRES,,03415,603,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_SM,,01162,81,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM_PRES,,03752,62,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM_PRES,,03755,103,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_01,AANDERAA_RCM8,,11622,602,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_01,AANDERAA_RCM8,,11265,900,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_01,AANDERAA_RCM8,,10818,2001,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM,,02254,500,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,GEOMAR_TP_LOGGER,,72,3250,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM,,02256,400,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,GEOMAR_TP_LOGGER,,63,1749,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM_PRES,,03757,1002,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM_PRES,,03753,40,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_SM,,01269,1301,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,AANDERAA_RCM8,,11267,1299,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM,,02252,129,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM,,02257,753,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_SM,,02618,3511,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,GEOMAR_TP_LOGGER,,64,2249,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_01,WETLABS_FLNTUSB,,269,40,,"Diffuse attenuation coefficient (DAC), turbidity; Fluorescence (DOM)"
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_SM,,01268,2003,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,GEOMAR_TP_LOGGER,,65,2748,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_01,TELEDYNE_WORKHORSE_300,,01522,103,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_01,SEABIRD_SBE37_IM,,02255,202,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_01,KUM_SEDIMENTTRAP41,,97150,999,,Ocean suspended sediments concentration
+18N_24W_CVOO,18N_24W_CVOO_01,GEOMAR_DO_LOGGER,,AADI Optode 3830 with sn: 00349,127,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_01,AANDERAA_RCM8,,10810,200,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_01,AANDERAA_RCM8,,10776,3003,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_01,AANDERAA_RCM11,,00325,127,,Ocean Current - Speed
+18N_24W_CVOO,1900943,SEABIRD_SBE41CP,,n/a,,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,1900943,AANDERAA_OPTODE_4330,,n/a,,,"Oxygen, dissolved"
+18N_24W_CVOO,1900943,,,,,,"Ocean salinity; Ocean temperature; Oxygen, dissolved; Pressure"
+18N_24W_CVOO,6900630,SEABIRD_SBE41CP,,n/a,,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,6900630,AANDERAA_OPTODE_4330,,n/a,,,"Oxygen, dissolved"
+18N_24W_CVOO,6900630,,,,,,"Ocean salinity; Ocean temperature; Oxygen, dissolved; Pressure"
+18N_24W_CVOO,18N_24W_CVOO_02,AANDERAA_RCM8,,10815,1329,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_02,GEOMAR_TP_LOGGER,,34,3505,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_IM,,01723,77,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_SM,,01268,57,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_02,RBR_XR_420,,10385,301,,"Ocean salinity; Ocean temperature; Oxygen, dissolved; Pressure"
+18N_24W_CVOO,18N_24W_CVOO_02,TELEDYNE_WORKHORSE_300,,01522,103,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_SM,,02472,3504,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_SM,,01550,1103,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_IM_PRES,,03755,1403,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_SM,,02618,3001,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_IM_PRES,,02718,1702,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_SM,,01682,201,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_02,GEOMAR_TP_LOGGER,,26,2029,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_SM,,01162,128,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_IM_PRES,,02488,42,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_02,GEOMAR_TP_LOGGER,,42,1073,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_SM,,01599,103,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_02,WETLABS_FLNTUSB,,268,42,,"Diffuse attenuation coefficient (DAC), turbidity; Fluorescence (DOM)"
+18N_24W_CVOO,18N_24W_CVOO_02,GEOMAR_TP_LOGGER,,36,3002,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_02,NIOZ_DO_LOGGER,,A7,79,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_IM_PRES,,03415,2028,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_02,AANDERAA_RCM8,,10074,3503,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_IM_PRES,,03411,300,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_IM_PRES,,02262,603,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_SM,,02478,852,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_02,NIOZ_DO_LOGGER,,A4,401,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_02,GEOMAR_TP_LOGGER,,24,2529,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_02,GEOMAR_DO_LOGGER,,AADI Optode 3830 with sn: 00349,127,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_02,AANDERAA_RCM8,,09322,602,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_02,KUM_SEDIMENTTRAP41,,900000,1295,,Ocean suspended sediments concentration
+18N_24W_CVOO,18N_24W_CVOO_02,MCLANE_MARK78H21_PARFLUXSEDIMENTTRAP,,11804-1,3468,,Ocean suspended sediments concentration
+18N_24W_CVOO,18N_24W_CVOO_02,AANDERAA_RCM11,,00325,127,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_SM,,02279,403,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_02,SEABIRD_SBE37_SM,,02617,2528,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM,,00941,2700,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_IM_PRES,,03754,1500,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_03,GEOMAR_TP_LOGGER,,39,1752,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM,,01322,850,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM,,00922,21,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM,,01288,182,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_IM_PRES,,03414,69,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_IM_PRES,,02271,299,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_03,AANDERAA_RCM8,,09831,3483,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_IM_PRES,,02488,600,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM,,01317,89,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_IM_PRES,,02717,3485,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_03,KUM_SEDIMENTTRAP41,,910004,1300,,Ocean suspended sediments concentration
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM_PRES,,00206,54,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM,,01316,54,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM,,00952,1075,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,SAMI_CO2,,36,181,,pCO2
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM,,00381,40,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM,,00925,30,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,GEOMAR_TP_LOGGER,,47,2701,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM,,00940,399,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,AANDERAA_RCM8,,11441,598,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM,,00942,2000,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,SEABIRD_SBE37_SM,,00938,1751,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_03,TELEDYNE_WORKHORSE_300,,02140,119,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_03,GEOMAR_DO_LOGGER,,AADI Optode 3830 with sn: 00219,182,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_03,GEOMAR_TP_LOGGER,,23,2001,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_03,AANDERAA_RCM8,,11621,1330,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_03,KUM_SEDIMENTTRAP41,,910014,3449,,Ocean suspended sediments concentration
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_SM,,00929,399,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,GEOMAR_TP_LOGGER,,58,2001,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_IM,,00954,27,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,GEOMAR_DO_LOGGER,,AADI Optode 3830 with sn: 00937,53,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_04,GEOMAR_DO_LOGGER,,AADI Optode 3830 with sn: 00946,182,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_IM_PRES,,02488,182,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_SM,,00939,2000,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,AANDERAA_RCM8,,10501,598,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_SM,,00933,3485,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_SM,,00780,849,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,AANDERAA_RCM8,,09726,1330,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_04,SAMI_CO2,,37,181,,pCO2
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_IM,,00949,19,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,WETLABS_FLNTUSB,,1833,53,,"Diffuse attenuation coefficient (DAC), turbidity; Fluorescence (DOM)"
+18N_24W_CVOO,18N_24W_CVOO_04,GEOMAR_TP_LOGGER,,48,1751,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_SM,,00935,2700,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_IM_PRES,,02263,600,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_SM,,00921,299,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_IM,,00961,37,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,TELEDYNE_WORKHORSE_300,,01972,119,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_04,KUM_SEDIMENTTRAP41,,89008,1300,,Ocean suspended sediments concentration
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_SM,,00055,1075,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,GEOMAR_TP_LOGGER,,69,3486,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_SM,,00937,1750,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_SM,,00910,67,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_SM,,00934,89,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,SAMI_CO2,,25,87,,pCO2
+18N_24W_CVOO,18N_24W_CVOO_04,GEOMAR_TP_LOGGER,,67,2701,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_IM_PRES,,02712,1500,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_04,SEABIRD_SBE37_SM,,00278,53,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_04,AANDERAA_RCM8,,11442,3483,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_04,KUM_SEDIMENTTRAP41,,910015,3449,,Ocean suspended sediments concentration
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_IM_PRES,,02264,1501,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_IM_PRES,,01717,25,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_IMP,,07472,45,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_IM,,00960,85,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_SM,,01320,3567,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,GEOMAR_TP_LOGGER,,70,47,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_IM_PRES,,02265,299,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_IM,,02809,10,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_IM_PRES,,03413,1076,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_05,WETLABS_FLNTUSB,,1616,65,,"Diffuse attenuation coefficient (DAC), turbidity; Fluorescence (DOM)"
+18N_24W_CVOO,18N_24W_CVOO_05,GEOMAR_TP_LOGGER,,27,2701,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_05,KUM_SEDIMENTTRAP41,,900000,1299,,Ocean suspended sediments concentration
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_IM,,01721,399,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,GEOMAR_DO_LOGGER,,AADI Optode 3830 with sn: 00939,120,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_05,SAMI_CO2,,C0048,121,,pCO2
+18N_24W_CVOO,18N_24W_CVOO_05,GEOMAR_TP_LOGGER,,20,3568,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_05,GEOMAR_TP_LOGGER,,46,2000,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_SM,,00957,1999,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_SM,,00053,1751,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,TELEDYNE_WORKHORSE_300,,01972,148,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_05,AANDERAA_RCM8,,10555,599,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_SM,,01162,3000,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_IM_PRES,,03753,25,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_IM,,01520,120,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,GEOMAR_TP_LOGGER,,24,3001,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_IM,,02492,600,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_SM,,00381,850,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,GEOMAR_DO_LOGGER,,AADI Optode 3830 with sn: 00938,45,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_05,AANDERAA_RCM8,,11622,2996,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_SM,,00938,2700,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,SEABIRD_SBE37_IM,,02934,65,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_05,GEOMAR_TP_LOGGER,,34,1752,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_05,AANDERAA_RCM8,,12005,1305,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_05,KUM_SEDIMENTTRAP41,,940060,2993,,Ocean suspended sediments concentration
+18N_24W_CVOO,18N_24W_CVOO_06,NORTEK_AQUADOPP_6000,,P26209-36,616,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_06,KUM_SEDIMENTTRAP41,,910015,1304,,Ocean suspended sediments concentration
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_IMP_PRES,,10660,3548,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_SM,,00952,71,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_IM_PRES,,10696,12,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_IM_PRES,,02488,1106,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_SM,,01268,120,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_06,GEOMAR_TP_LOGGER,,67,50,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_SM_PRES,,10709,755,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_SM,,01285,201,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_IM_PRES,,03752,1500,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_IM_PRES,,02712,27,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_06,GEOMAR_DO_LOGGER,,AADI Optode 4330 with sn: 00385,43,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_SM,,01269,161,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_SM_PRES,,06862,12,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_06,WETLABS_FLNTUSB,,2856,71,,"Diffuse attenuation coefficient (DAC), turbidity; Fluorescence (DOM)"
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_SM,,01583,91,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_06,GEOMAR_DO_LOGGER,,AADI Optode 3830 with sn: 00937,120,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_IM,,00961,43,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_06,SEABIRD_SBE37_IM_PRES,,03415,403,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_06,NORTEK_AQUADOPP_6000,,P26209-13,3014,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_06,NORTEK_AQUADOPP_6000,,P26209-34,1316,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_06,TELEDYNE_WORKHORSE_150,,14910,301,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_06,SAMI_CO2,,C0067,121,,pCO2
+18N_24W_CVOO,1901365,SEABIRD_SBE41CP,,6433,,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,1901365,AANDERAA_OPTODE_4330,,1572,,,"Oxygen, dissolved"
+18N_24W_CVOO,1901365,DRUCK_2900PSIA,,3874888,,,Pressure
+18N_24W_CVOO,1901365,,,,,,"Ocean salinity; Ocean temperature; Oxygen, dissolved; Pressure"
+18N_24W_CVOO,18N_24W_CVOO_Winch_01,GEOMAR_TP_LOGGER,,64,168,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_Winch_01,TELEDYNE_WORKHORSE_300,,01972,168,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_08,GEOMAR_TP_LOGGER,,77,277,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_SM,,00381,1499,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_IM,,07416,12,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_08,Contros_Optode_Hydroflash,,0216-005,196,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_SM,,02246,167,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_SM,,02245,237,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_SM_PRES,,10705,3578,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_SM_PRES,,06863,1105,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_SM,,01268,829,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_08,Contros_Optode_Hydroflash,,0216-003,196,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_SM,,02251,277,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_SM,,03144,479,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_08,GEOMAR_DO_LOGGER,,AADI Optode 4330 with sn: 00385,115,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_IM_PRES,,10650,27,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_08,WETLABS_FLNTUSB,,1834,147,,"Diffuse attenuation coefficient (DAC), turbidity; Fluorescence (DOM)"
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_IM,,02492,115,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_SM,,02472,147,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_08,SEABIRD_SBE37_SM_PRES,,02485,196,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_08,SAMI_CO2,,C0067,197,,pCO2
+18N_24W_CVOO,18N_24W_CVOO_08,GEOMAR_DO_LOGGER,,AADI Optode 3830 with sn: 00839,196,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_08,NORTEK_AQUADOPP_6000_IM,,P26209-06,3003,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_08,TELEDYNE_WORKHORSE_150,,21861,377,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_08,NORTEK_AQUADOPP_6000_IM,,P26209-01,690,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_08,NORTEK_AQUADOPP_6000_IM,,P26209-03,1311,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_SM_PRES,,06857,119,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_SM,,02248,89,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_00,GEOMAR_DO_LOGGER,,AADI Optode 3830 with sn: 01138,119,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_00,Contros_Optode_Hydroflash,,0617-001,119,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_00,KUM_SEDIMENTTRAP41,,910026,1299,,Ocean suspended sediments concentration
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_SM,,01282,160,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_00,GEOMAR_DO_LOGGER,,AADI Optode 4330 with sn: 00383,42,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_SM_PRES,,10632,1098,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_00,Contros_Optode_Hydroflash,,0617-002,119,,"Ocean temperature; Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_IM,,02255,1500,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_00,NORTEK_AQUADOPP_6000,,P26209-36,3000,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_SM_PRES,,10713,403,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_IM,,02256,747,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_00,Plankton_Sampler_GEOMAR_hosted,,kpo1202_instr23_393m_unknown_serialnumber,393,,Plankton
+18N_24W_CVOO,18N_24W_CVOO_00,Plankton_Sampler_GEOMAR_hosted,,kpo1202_instr18_131m_unknown_serialnumber,131,,Plankton
+18N_24W_CVOO,18N_24W_CVOO_00,Plankton_Sampler_GEOMAR_hosted,,kpo1202_instr32_1490m_unknown_serialnumber,1490,,Plankton
+18N_24W_CVOO,18N_24W_CVOO_00,Plankton_Sampler_GEOMAR_hosted,,kpo1202_instr36_3579m_unknown_serialnumber,3579,,Plankton
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_IM_PRES,,02716,33,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_00,Plankton_Sampler_GEOMAR_hosted,,kpo1202_instr38_3579m_unknown_serialnumber,3579,,Plankton
+18N_24W_CVOO,18N_24W_CVOO_00,TELEDYNE_WORKHORSE_150,,14911,301,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_00,NORTEK_AQUADOPP_6000,,P26209-13,1351,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_IM_PRES,,03411,42,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_00,WETLABS_FLNTUSB,,2856,69,,"Diffuse attenuation coefficient (DAC), turbidity; Fluorescence (DOM)"
+18N_24W_CVOO,18N_24W_CVOO_00,Plankton_Sampler_GEOMAR_hosted,,kpo1202_instr27_737m_unknown_serialnumber,737,,Plankton
+18N_24W_CVOO,18N_24W_CVOO_00,GEOMAR_TP_LOGGER,,77,44,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_00,Plankton_Sampler_GEOMAR_hosted,,kpo1202_instr33_1490m_unknown_serialnumber,1490,,Plankton
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_IM,,01718,19,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_00,Plankton_Sampler_GEOMAR_hosted,,kpo1202_instr22_393m_unknown_serialnumber,393,,Plankton
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_IM_PRES,,02271,200,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_00,NORTEK_AQUADOPP_6000_IM,,P26209-01,612,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_00,SAMI_CO2,,C0048,121,,pCO2
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_SM_PRES,,10698,3579,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_00,SEABIRD_SBE37_SM,,01550,69,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_00,Plankton_Sampler_GEOMAR_hosted,,kpo1202_instr17_131m_unknown_serialnumber,131,,Plankton
+18N_24W_CVOO,18N_24W_CVOO_00,Plankton_Sampler_GEOMAR_hosted,,kpo1202_instr26_737m_unknown_serialnumber,737,,Plankton
+18N_24W_CVOO,CVOO10,,,1,,0.0,
+18N_24W_CVOO,CVOO10,,TOOL0017,00381,11.0,,
+18N_24W_CVOO,CVOO10,,TOOL0017,01268,26.0,,
+18N_24W_CVOO,CVOO10,,TOOL1450,03754,46.0,,
+18N_24W_CVOO,CVOO10,AADI Optode 4330,TOOL1449,00385,46.0,,
+18N_24W_CVOO,CVOO10,,TOOL1160,124996,46.0,,
+18N_24W_CVOO,CVOO10,,TOOL1448,60,48.0,,
+18N_24W_CVOO,CVOO10,,,PO-11,48.0,,
+18N_24W_CVOO,CVOO10,,,11460,48.0,,
+18N_24W_CVOO,CVOO10,,TOOL1320,034858R,70.0,,
+18N_24W_CVOO,CVOO10,,TOOL1450,10653,70.0,,
+18N_24W_CVOO,CVOO10,,TOOL0022,01722,90.0,,
+18N_24W_CVOO,CVOO10,,TOOL1450,10659,121.0,,
+18N_24W_CVOO,CVOO10,AADI Optode 3830,TOOL1449,00219,121.0,,
+18N_24W_CVOO,CVOO10,,TOOL0139,C0067,122.0,,
+18N_24W_CVOO,CVOO10,Plastic Vane AADI,,,123.0,,
+18N_24W_CVOO,CVOO10,Plankton Sampler GEOMAR hosted,,,133.0,,
+18N_24W_CVOO,CVOO10,Plankton Sampler GEOMAR hosted,,,133.0,,
+18N_24W_CVOO,CVOO10,,TOOL0022,02801,162.0,,
+18N_24W_CVOO,CVOO10,,TOOL1450,10651,202.0,,
+18N_24W_CVOO,CVOO10,,TOOL0732,21861,303.0,,
+18N_24W_CVOO,CVOO10,,,J06721-002,304.0,,
+18N_24W_CVOO,CVOO10,Plankton Sampler GEOMAR hosted,,,401.0,,
+18N_24W_CVOO,CVOO10,Plankton Sampler GEOMAR hosted,,,401.0,,
+18N_24W_CVOO,CVOO10,,TOOL1450,10638,411.0,,
+18N_24W_CVOO,CVOO10,,TOOL0476,P26209-34,620.0,,
+18N_24W_CVOO,CVOO10,Plankton Sampler GEOMAR hosted,,,746.0,,
+18N_24W_CVOO,CVOO10,Plankton Sampler GEOMAR hosted,,,746.0,,
+18N_24W_CVOO,CVOO10,,TOOL1450,02269,756.0,,
+18N_24W_CVOO,CVOO10,,TOOL1450,10681,1106.0,,
+18N_24W_CVOO,CVOO10,Plastic Vane AADI,,,1206.0,,
+18N_24W_CVOO,CVOO10,,TOOL1455,930017,1308.0,,
+18N_24W_CVOO,CVOO10,,TOOL0476,P26209-24,1360.0,,
+18N_24W_CVOO,CVOO10,Plankton Sampler GEOMAR hosted,,,1499.0,,
+18N_24W_CVOO,CVOO10,Plankton Sampler GEOMAR hosted,,,1499.0,,
+18N_24W_CVOO,CVOO10,,TOOL1450,03755,1509.0,,
+18N_24W_CVOO,CVOO10,,TOOL0476,P27523,3009.0,,
+18N_24W_CVOO,CVOO10,Plastic Vane AADI,,,3414.0,,
+18N_24W_CVOO,CVOO10,Plankton Sampler GEOMAR hosted,,,3579.0,,
+18N_24W_CVOO,CVOO10,,TOOL1450,10658,3579.0,,
+18N_24W_CVOO,CVOO10,Plankton Sampler GEOMAR hosted,,,3579.0,,
+18N_24W_CVOO,CVOO10,,,0110,3590.0,,
+18N_24W_CVOO,CVOO10,,,1771,3590.0,,
+18N_24W_CVOO,3101558_100,,,,,,Atmospheric pressure; Sea surface temperature
+18N_24W_CVOO,3101558_100,GENERIC_SST THERMOMETER,,,,,Sea surface temperature
+18N_24W_CVOO,3101558_100,GENERIC_BAROMETER,,,,,Atmospheric pressure
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_SM_PRES,,06855,3565,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_IM_PRES,,02265,18,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_SM,,03196,124,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_SM_PRES,,06859,191,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_IM,,02261,1,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_SM,,01942,738,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_IM_PRES,,02713,112,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_11,WETLABS_FLNTUSB,,1616,62,,"Diffuse attenuation coefficient (DAC), turbidity; Fluorescence (DOM)"
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_IM,,02256,82,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_11,Kongsberg CONTROS HydroFlash O2,,0216-003,738,,"Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_11,NORTEK_AQUADOPP_6000,,45212-1-1002,2997,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_11,TELEDYNE_WORKHORSE_150,,14909,293,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_IM,,02799,62,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_11,AANDERAA_OPTODE_3830,,00938,112,,"Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_11,NORTEK_AQUADOPP_6000,,45212-1-999,591,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_11,AANDERAA_OPTODE_3830,,00383,35,,"Oxygen, dissolved"
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_SM_PRES,,10713,1492,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_11,NORTEK_AQUADOPP_6000,,45212-1-1000,1340,,Ocean Current - Speed
+18N_24W_CVOO,18N_24W_CVOO_11,GEOMAR_TP_LOGGER,,61,40,,Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_SM_PRES,,10700,1090,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_SM_PRES,,10635,389,,Ocean salinity; Ocean temperature; Pressure
+18N_24W_CVOO,18N_24W_CVOO_11,SEABIRD_SBE37_IM,,02252,35,,Ocean salinity; Ocean temperature
+18N_24W_CVOO,18N_24W_CVOO_11,VEMCO_VR2W,,112332,36,,Ambient noise/sound
+NTAS,NTAS1,Rotronic MP-101A,TOOL0617,sys1/214,,,air temperature; relative humidity
+NTAS,NTAS1,Heise DXD,TOOL0708,sys1/208,,,air pressure
+NTAS,NTAS1,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,sys2/209,,,longwave radiation
+NTAS,NTAS1,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,sys1/209,,,shortwave radiation
+NTAS,NTAS1,R.M. Young 50202 Precipitation Gauge,TOOL0671,sys2/209,,,precipitation
+NTAS,NTAS1,R. M. Young 5103 Wind Monitor,TOOL0260,sys1/210,,,wind
+NTAS,NTAS1,Seabird Electronics SBE 37-SM,,sys1/mcat1726,1.0,,salinity; temperature
+NTAS,NTAS1,Nortek Aquadopp_CM,,174,7.8,,current; pressure; temperature
+NTAS,NTAS2,Rotronic MP-101A,TOOL0617,sys1/214,,,air temperature; relative humidity
+NTAS,NTAS2,Heise DXD,TOOL0708,sys1/211,,,air pressure
+NTAS,NTAS2,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,sys2/226,,,longwave radiation
+NTAS,NTAS2,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,sys1/212,,,shortwave radiation
+NTAS,NTAS2,R.M. Young 50202 Precipitation Gauge,TOOL0671,sys1/213,,,precipitation
+NTAS,NTAS2,R. M. Young 5103 Wind Monitor,TOOL0260,sys1/214,,,wind
+NTAS,NTAS2,Seabird Electronics SBE 37-SM,,sys1/mcat2053,1.0,,salinity; temperature
+NTAS,NTAS2,Nortek Aquadopp_CM,,432,6.0,,current; pressure; temperature
+NTAS,NTAS3,Rotronic MP-101A,TOOL0617,sys2/215,,,air temperature; relative humidity
+NTAS,NTAS3,Heise DXD,TOOL0708,sys2/208,,,air pressure
+NTAS,NTAS3,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,sys1/209,,,longwave radiation
+NTAS,NTAS3,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,sys2/209,,,shortwave radiation
+NTAS,NTAS3,R.M. Young 50202 Precipitation Gauge,TOOL0671,sys2/208,,,precipitation
+NTAS,NTAS3,R. M. Young 5103 Wind Monitor,TOOL0260,sys2/210,,,wind
+NTAS,NTAS3,Seabird Electronics SBE 37-SM,,sys1/mcat1726,1.0,,salinity; temperature
+NTAS,NTAS3,Teledyne-RDI Workhorse Sentinel ADCP 300kHz,,2601,30.0,,current
+NTAS,NTAS4,Rotronic MP-101A,TOOL0617,sys1/226,,,air temperature; relative humidity
+NTAS,NTAS4,Heise DXD,TOOL0708,sys1/202,,,air pressure
+NTAS,NTAS4,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,sys1/207,,,longwave radiation
+NTAS,NTAS4,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,sys1/212,,,shortwave radiation
+NTAS,NTAS4,R.M. Young 50202 Precipitation Gauge,TOOL0671,sys1/211,,,precipitation
+NTAS,NTAS4,R. M. Young 5103 Wind Monitor,TOOL0260,sys1/214,,,wind
+NTAS,NTAS4,Seabird Electronics SBE 37-SM,,sys2/2054,1.0,,salinity; temperature
+NTAS,NTAS4,Teledyne-RDI Workhorse Sentinel ADCP 300kHz,,2125,22.0,,current
+NTAS,NTAS5,Rotronic MP-101A,TOOL0617,sys1/218,,,air temperature; relative humidity
+NTAS,NTAS5,Heise DXD,TOOL0708,sys2/209,,,air pressure
+NTAS,NTAS5,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,sys1/208,,,longwave radiation
+NTAS,NTAS5,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,sys1/210,,,shortwave radiation
+NTAS,NTAS5,R.M. Young 50202 Precipitation Gauge,TOOL0671,sys1/209,,,precipitation
+NTAS,NTAS5,R. M. Young 5103 Wind Monitor,TOOL0260,sys1/210,,,wind
+NTAS,NTAS5,Seabird Electronics SBE 37-SM,,sys1/1725,1.0,,salinity; temperature
+NTAS,NTAS5,Nortek Aquadopp_CM,,1226,6.0,,current; pressure; temperature
+NTAS,NTAS6,Rotronic MP-101A,TOOL0617,lgr09/HRH227,,,air temperature; relative humidity
+NTAS,NTAS6,Heise DXD,TOOL0708,lgr09/BPR213,,,air pressure
+NTAS,NTAS6,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,lgr09/LWR206,,,longwave radiation
+NTAS,NTAS6,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,lgr09/SWR216,,,shortwave radiation
+NTAS,NTAS6,R.M. Young 50202 Precipitation Gauge,TOOL0671,lgr09/PRC214,,,precipitation
+NTAS,NTAS6,R. M. Young 5103 Wind Monitor,TOOL0260,sys/WND214,,,wind
+NTAS,NTAS6,Seabird Electronics SBE 37-SM,,sys/SBE37_2053,1.0,,salinity; temperature
+NTAS,NTAS6,Nortek Aquadopp_CM,,1961,6.0,,current; pressure; temperature
+NTAS,NTAS7,Rotronic MP-101A,TOOL0617,lgr21/,,,air temperature; relative humidity
+NTAS,NTAS7,Heise DXD,TOOL0708,lgr21/,,,air pressure
+NTAS,NTAS7,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,lgr03/,,,longwave radiation
+NTAS,NTAS7,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,lgr21/,,,shortwave radiation
+NTAS,NTAS7,R.M. Young 50202 Precipitation Gauge,TOOL0671,lgr03/,,,precipitation
+NTAS,NTAS7,R. M. Young 5103 Wind Monitor,TOOL0260,lgr21/,,,wind
+NTAS,NTAS7,Seabird Electronics SBE 37-SM,,lgr21/,1.0,,salinity; temperature
+NTAS,NTAS7,(not in file header),,,,,temperature
+NTAS,NTAS7,(not in file header),,,,,temperature
+NTAS,NTAS7,(not in file header),,,0.7,,salinity; temperature
+NTAS,NTAS7,(not in file header),,,,,salinity; temperature
+NTAS,NTAS7,Nortek Aquadopp_CM,,1226,6.0,,current; pressure; temperature
+NTAS,NTAS8,Rotronic MP-101A,TOOL0617,lgr16/221,,,air temperature; relative humidity
+NTAS,NTAS8,Heise DXD,TOOL0708,lgr16/216,,,air pressure
+NTAS,NTAS8,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,lgr16/212,,,longwave radiation
+NTAS,NTAS8,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,lgr16/501,,,shortwave radiation
+NTAS,NTAS8,R.M. Young 50202 Precipitation Gauge,TOOL0671,lgr16/213,,,precipitation
+NTAS,NTAS8,R. M. Young 5103 Wind Monitor,TOOL0260,lgr16/222,,,wind
+NTAS,NTAS8,Seabird Electronics SBE 37-SM,,lgr16/3604,1.0,,salinity; temperature
+NTAS,NTAS8,(not in file header),,,,,temperature
+NTAS,NTAS8,(not in file header),,,,,temperature
+NTAS,NTAS8,(not in file header),,,0.7,,salinity; temperature
+NTAS,NTAS8,(not in file header),,,,,salinity; temperature
+NTAS,NTAS8,Nortek Aquadopp_CM,,432,6.0,,current; pressure; temperature
+NTAS,NTAS9,Rotronic MP-101A,TOOL0617,503,,,air temperature; relative humidity
+NTAS,NTAS9,(not in file header),,,,,air pressure
+NTAS,NTAS9,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,214,,,longwave radiation
+NTAS,NTAS9,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,222,,,shortwave radiation
+NTAS,NTAS9,R.M. Young 50202 Precipitation Gauge,TOOL0671,204,,,precipitation
+NTAS,NTAS9,R. M. Young 5103 Wind Monitor,TOOL0260,216,,,wind
+NTAS,NTAS9,Seabird Electronics SBE 37-SM,,3605,1.0,,salinity; temperature
+NTAS,NTAS9,(not in file header),,,,,temperature
+NTAS,NTAS9,(not in file header),,,,,temperature
+NTAS,NTAS9,(not in file header),,,,,salinity; temperature
+NTAS,NTAS9,(not in file header),,,0.7,,salinity; temperature
+NTAS,NTAS9,Nortek Teledyne-RDI Aquadopp_CM and RDI Workhorse,,1226,,,current; pressure; temperature
+NTAS,NTAS10,Rotronic MP-101A,TOOL0617,sys2/213,,,air temperature; relative humidity
+NTAS,NTAS10,Heise DXD,TOOL0708,sys2/203,,,air pressure
+NTAS,NTAS10,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,sys1/209,,,longwave radiation
+NTAS,NTAS10,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,sys1/226,,,shortwave radiation
+NTAS,NTAS10,R.M. Young 50202 Precipitation Gauge,TOOL0671,sys1/216,,,precipitation
+NTAS,NTAS10,R. M. Young 5103 Wind Monitor,TOOL0260,sys2/206,,,wind
+NTAS,NTAS10,Seabird Electronics SBE 37-SM,,sys2/3604,1.0,,salinity; temperature
+NTAS,NTAS10,(not in file header),,,,,temperature
+NTAS,NTAS10,(not in file header),,,,,temperature
+NTAS,NTAS10,(not in file header),,,,,salinity; temperature
+NTAS,NTAS10,(not in file header),,,0.7,,salinity; temperature
+NTAS,NTAS10,Nortek Aquadopp_CM,,5973,12.0,,current; pressure; temperature
+NTAS,NTAS11,Rotronic MP-101A,TOOL0617,lgr6/501,,,air temperature; relative humidity
+NTAS,NTAS11,Heise DXD,TOOL0708,lgr6/505,,,air pressure
+NTAS,NTAS11,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,lgr3/207,,,longwave radiation
+NTAS,NTAS11,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,lgr3/211,,,shortwave radiation
+NTAS,NTAS11,R.M. Young 50202 Precipitation Gauge,TOOL0671,lgr3/212,,,precipitation
+NTAS,NTAS11,R. M. Young 5103 Wind Monitor,TOOL0260,lgr6/344,,,wind
+NTAS,NTAS11,Seabird Electronics SBE 37-SM,,lgr6/3605,1.0,,salinity; temperature
+NTAS,NTAS11,Sea-Bird SBE 16,,2323,4940.0,,salinity; temperature
+NTAS,NTAS11,Sea-Bird SBE 16,,2324,4940.0,,salinity; temperature
+NTAS,NTAS11,(not in file header),,,,,temperature
+NTAS,NTAS11,(not in file header),,,,,temperature
+NTAS,NTAS11,(not in file header),,,,,salinity; temperature
+NTAS,NTAS11,(not in file header),,,0.7,,salinity; temperature
+NTAS,NTAS11,Nortek Aquadopp_CM,,9407,5.7,,current; pressure; temperature
+NTAS,NTAS12,Rotronic MP-101A,TOOL0617,sys2/231,,,air temperature; relative humidity
+NTAS,NTAS12,Heise DXD,TOOL0708,sys2/503,,,air pressure
+NTAS,NTAS12,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,sys2/224,,,longwave radiation
+NTAS,NTAS12,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,sys2/208,,,shortwave radiation
+NTAS,NTAS12,R.M. Young 50202 Precipitation Gauge,TOOL0671,sys2/206,,,precipitation
+NTAS,NTAS12,R. M. Young 5103 Wind Monitor,TOOL0260,sys2/207,,,wind
+NTAS,NTAS12,Seabird Electronics SBE 37-SM,,sys1/1836,1.0,,salinity; temperature
+NTAS,NTAS12,Sea-Bird SBE 16,,1877,4998.0,,salinity; temperature
+NTAS,NTAS12,(not in file header),,,,,temperature
+NTAS,NTAS12,(not in file header),,,,,temperature
+NTAS,NTAS12,(not in file header),,,,,salinity; temperature
+NTAS,NTAS12,(not in file header),,,0.7,,salinity; temperature
+NTAS,NTAS12,Nortek Aquadopp_CM,,9467,5.7,,current; pressure; temperature
+NTAS,NTAS13,Rotronic MP-101A,TOOL0617,501,,,air temperature; relative humidity
+NTAS,NTAS13,Heise DXD,TOOL0708,505,,,air pressure
+NTAS,NTAS13,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,208,,,longwave radiation
+NTAS,NTAS13,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,211,,,shortwave radiation
+NTAS,NTAS13,R.M. Young 50202 Precipitation Gauge,TOOL0671,212,,,precipitation
+NTAS,NTAS13,R. M. Young 5103 Wind Monitor,TOOL0260,219,,,wind
+NTAS,NTAS13,Seabird Electronics SBE 37-SM,,3601,1.0,,salinity; temperature
+NTAS,NTAS13,Sea-Bird SBE 16,,2323,4927.0,,salinity; temperature
+NTAS,NTAS13,Sea-Bird SBE 16,,2324,4927.0,,salinity; temperature
+NTAS,NTAS13,(not in file header),,,5.0,,temperature
+NTAS,NTAS13,(not in file header),,,,,salinity; temperature
+NTAS,NTAS13,(not in file header),,,0.7,,salinity; temperature
+NTAS,NTAS13,Nortek Aquadopp_CM,,9407,5.7,,current; pressure; temperature
+NTAS,6901553,SEABIRD_SBE41CP,,5002,,,Ocean salinity; Ocean temperature; Pressure
+NTAS,6901553,,,,,,Ocean salinity; Ocean temperature; Pressure
+NTAS,NTAS14,Rotronic MP-101A,TOOL0617,221,,,air temperature; relative humidity
+NTAS,NTAS14,Heise DXD,TOOL0708,219,,,air pressure
+NTAS,NTAS14,"Eppley Laboratory, INC. Precision Infrared Radiometer (PIR)",TOOL0083,209,,,longwave radiation
+NTAS,NTAS14,Eppley Laboratory Precision Spectral Pyranometer (PSP),TOOL0666,214,,,shortwave radiation
+NTAS,NTAS14,Vaisala WXT520,TOOL0683,005,,,precipitation
+NTAS,NTAS14,R. M. Young 5103 Wind Monitor,TOOL0260,206,,,wind
+NTAS,NTAS14,Seabird Electronics SBE 37-SM,,1836,1.0,,salinity; temperature
+NTAS,NTAS14,Sea-Bird SBE 37WP,,11392,4989.0,,pressure; salinity; temperature
+NTAS,NTAS14,Sea-Bird SBE 37WP,,11393,4989.0,,pressure; salinity; temperature
+NTAS,NTAS14,(not in file header),,,,,temperature
+NTAS,NTAS14,(not in file header),,,,,temperature
+NTAS,NTAS14,(not in file header),,,,,salinity; temperature
+NTAS,NTAS14,(not in file header),,,0.7,,salinity; temperature
+NTAS,NTAS14,Nortek Aquadopp_CM,,9467,5.7,,current; pressure; temperature
+NTAS,NTAS15,Rotronic MP-101A,TOOL0617,sys2/156,,,air temperature; relative humidity
+NTAS,NTAS15,Heise DXD,TOOL0708,sys2/212,,,air pressure
+NTAS,NTAS15,Eppley Precision Infrared Radiometer (PIR),TOOL0083,sys2/208,,,longwave radiation
+NTAS,NTAS15,Eppley Precision Spectral Pyranometer (PSP),TOOL0666,sys2/503,,,shortwave radiation
+NTAS,NTAS15,Vaisala WXT520,TOOL0683,wxt520/006,,,precipitation
+NTAS,NTAS15,R.M.Young 05103 wind monitor,TOOL0260,sys2/239,,,wind
+NTAS,NTAS15,Seabird Electronics SBE 37,,sys1/3601,1.0,,temperature
+NTAS,NTAS15,WHOI and Star Engineering ASIMet Logger,TOOL1401,"lgr5, lgr6",1.0,,salinity
+NTAS,NTAS15,(not in file header),,,,,salinity; temperature
+NTAS,NTAS15,Nortek Aquadopp_CM,,12688,5.7,,current; pressure; temperature
+NTAS,NTAS16,Rotronic MP-101A,TOOL0617,226,,,air temperature; relative humidity
+NTAS,NTAS16,Heise DXD,TOOL0708,505,,,air pressure
+NTAS,NTAS16,Eppley Precision Infrared Radiometer (PIR),TOOL0083,254,,,longwave radiation
+NTAS,NTAS16,Eppley Precision Spectral Pyranometer (PSP),TOOL0666,209,,,shortwave radiation
+NTAS,NTAS16,Vaisala WXT520,TOOL0683,1,,,precipitation
+NTAS,NTAS16,R.M.Young 05103 wind monitor,TOOL0260,207,,,wind
+NTAS,NTAS16,Seabird Electronics SBE 37,,2054,1.0,,salinity; temperature
+NTAS,NTAS16,(not in file header),,,,,salinity; temperature
+NTAS,NTAS16,Sea-Bird SBE 37WP,,11392,4962.0,,pressure; salinity; temperature
+NTAS,NTAS16,Sea-Bird SBE 37WP,,11393,4962.0,,pressure; salinity; temperature
+NTAS,NTAS16,Nortek Aquadopp_CM,,9407,5.7,,current; pressure; temperature
+NTAS,NTAS17,Rotronic MP-101A,TOOL0617,299,,,air temperature; relative humidity
+NTAS,NTAS17,Heise DXD,TOOL0708,213,,,air pressure
+NTAS,NTAS17,Eppley Precision Infrared Radiometer (PIR),TOOL0083,253,,,longwave radiation
+NTAS,NTAS17,Eppley Precision Spectral Pyranometer (PSP),TOOL0666,213,,,shortwave radiation
+NTAS,NTAS17,Vaisala WXT520,TOOL0683,202,,,precipitation
+NTAS,NTAS17,R.M.Young 05103 wind monitor,TOOL0260,210,,,wind
+NTAS,NTAS17,Seabird Electronics SBE 37,,,1.0,,salinity; temperature
+NTAS,NTAS17,(not in file header),,,,,salinity; temperature
+NTAS,NTAS17,Sea-Bird SBE 37WP,,11380,4983.0,,pressure; salinity; temperature
+NTAS,NTAS17,Sea-Bird SBE 37WP,,11381,4983.0,,pressure; salinity; temperature
+NTAS,NTAS17,Nortek Aquadopp_CM,,12688,5.7,,current; pressure; temperature
+NTAS,4101601_100,GENERIC_BAROMETER,,,,,Atmospheric pressure
+NTAS,4101601_100,GENERIC_SST THERMOMETER,,,,,Sea surface temperature
+NTAS,4101601_100,,,,,,Atmospheric pressure; Sea surface temperature
+NTAS,NTAS18,Rotronic MP-101A,TOOL0617,223,,,air temperature; relative humidity
+NTAS,NTAS18,Heise DXD,TOOL0708,216,,,air pressure
+NTAS,NTAS18,Eppley Precision Infrared Radiometer (PIR),TOOL0083,206,,,longwave radiation
+NTAS,NTAS18,Eppley Precision Spectral Pyranometer (PSP),TOOL0666,214,,,shortwave radiation
+NTAS,NTAS18,Vaisala WXT520,TOOL0683,209,,,precipitation
+NTAS,NTAS18,R.M.Young 05103 wind monitor,,225,,,wind
+NTAS,NTAS18,Seabird Electronics SBE 37,,3602,1.0,,salinity; temperature
+NTAS,NTAS18,Sea-Bird SBE 37WP,,11392,5017.0,,pressure; salinity; temperature
+NTAS,NTAS18,Sea-Bird SBE 37WP,,11393,5017.0,,pressure; salinity; temperature
+NTAS,NTAS18,Nortek Aquadopp_CM,,9407,5.7,,current; pressure; temperature
+NTAS,NTAS19,Rotronic MP-101A,,258,,,air temperature; relative humidity
+NTAS,NTAS19,Heise DXD,,502,,,air pressure
+NTAS,NTAS19,Eppley Precision Infrared Radiometer (PIR),,253,,,longwave radiation
+NTAS,NTAS19,Eppley Precision Spectral Pyranometer (PSP),,216,,,shortwave radiation
+NTAS,NTAS19,R.M.Young 50202 Self-siphoning rain gauge,,218,,,precipitation
+NTAS,NTAS19,R.M.Young 05103 wind monitor,,,,,wind
+NTAS,NTAS19,Seabird Electronics SBE 37,,,1.0,,salinity; temperature
+NTAS,NTAS19,Sea-Bird SBE 37WP,,12246,4983.0,,pressure; salinity; temperature
+NTAS,NTAS19,Sea-Bird SBE 37WP,,12247,4983.0,,pressure; salinity; temperature
+NTAS,NTAS19,Nortek Aquadopp_CM,,12688,13.0,,current; pressure; temperature
+NTAS,NTAS20,SEABIRD_SBE39,,8752,90,,Ocean temperature
+NTAS,NTAS20,STARODDI_CTD,,5283,120,,Ocean salinity; Ocean temperature; Pressure
+NTAS,NTAS20,SEABIRD_SBE56,,6983,0.9,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE39,,8743,5,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE37,,669,10,,Ocean salinity; Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE39,,7697,15,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE39,,7695,20,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE37,,684,40,,Ocean salinity; Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE37,,685,55,,Ocean salinity; Ocean temperature
+NTAS,NTAS20,STARODDI_CTD,,5287,160,,Ocean salinity; Ocean temperature; Pressure
+NTAS,NTAS20,SEABIRD_SBE37,,11393,,,Ocean salinity; Ocean temperature
+NTAS,NTAS20,STARODDI_CTD,,5286,150,,Ocean salinity; Ocean temperature; Pressure
+NTAS,NTAS20,SEABIRD_SBE56,,6979,0.9,,Ocean temperature
+NTAS,NTAS20,RBR_SOLO_D,,78198,6,,Pressure
+NTAS,NTAS20,RBR_SOLO_D,,78197,83,,Pressure
+NTAS,NTAS20,SEABIRD_SBE39,,8744,30,,Ocean temperature
+NTAS,NTAS20,STARODDI_CTD,,5284,130,,Ocean salinity; Ocean temperature; Pressure
+NTAS,NTAS20,NORTEK_AQUADOPP,,12391,54,,Ocean Current - Speed
+NTAS,NTAS20,SEABIRD_SBE39,,8746,45,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE39,,8751,80,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE39,,8748,60,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE39,,8749,65,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE37,,683,25,,Ocean salinity; Ocean temperature
+NTAS,NTAS20,STARODDI_CTD,,5285,140,,Ocean salinity; Ocean temperature; Pressure
+NTAS,NTAS20,SEABIRD_SBE37,,11392,,,Ocean salinity; Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE56,,6982,0.9,,Ocean temperature
+NTAS,NTAS20,STARODDI_CTD,,5282,110,,Ocean salinity; Ocean temperature; Pressure
+NTAS,NTAS20,NORTEK_ADCM,,5973,13,,Ocean Current - Speed
+NTAS,NTAS20,SEABIRD_SBE39,,8750,75,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE37,,686,70,,Ocean salinity; Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE39,,8745,35,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE39,,8747,50,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE39,,8753,100,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE39,,8754,110,,Ocean temperature
+NTAS,NTAS20,SEABIRD_SBE56,,6980,0.8,,Ocean temperature
+NTAS,NTAS20,NORTEK_AQUADOPP,,23281,85,,Ocean Current - Speed
+NTAS,NTAS20,NORTEK_ADCM,,9407,5.7,,Ocean Current - Speed

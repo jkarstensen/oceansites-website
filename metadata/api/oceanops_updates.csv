@@ -1,0 +1,62 @@
+site,deployment,oceanops_ref,field,oceanops_now,proposed,source
+18N_24W_CVOO,CVOO10,1800475_009,instruments,36 registered,43 in OceanOPS export,OceanOPS export
+NTAS,NTAS1,4800401,deployed cruise,,OC-365,data files
+NTAS,NTAS1,4800401,recovered cruise,,RB-02-02,Project Office / PI
+NTAS,NTAS1,4800401,instruments,0 registered,8 in data files,data files
+NTAS,NTAS2,4800401_001,deployed cruise,,RB-02-02,data files
+NTAS,NTAS2,4800401_001,recovered cruise,,OC-385-05,Project Office / PI
+NTAS,NTAS2,4800401_001,instruments,0 registered,8 in data files,data files
+NTAS,NTAS3,4800401_002,deployed cruise,,OC-385-05,data files
+NTAS,NTAS3,4800401_002,recovered cruise,,RB-04-01,Project Office / PI
+NTAS,NTAS3,4800401_002,instruments,0 registered,8 in data files,data files
+NTAS,NTAS4,4800401_003,deployed cruise,,RB-04-01,data files
+NTAS,NTAS4,4800401_003,recovered cruise,,RB-05-02,Project Office / PI
+NTAS,NTAS4,4800401_003,instruments,0 registered,8 in data files,data files
+NTAS,NTAS5,4800401_004,deployed cruise,,RB-05-02,data files
+NTAS,NTAS5,4800401_004,recovered cruise,,RB-06-01,Project Office / PI
+NTAS,NTAS5,4800401_004,instruments,0 registered,8 in data files,data files
+NTAS,NTAS6,4800401_005,deployed cruise,,RB-06-01,data files
+NTAS,NTAS6,4800401_005,recovered cruise,,RB-07-02,Project Office / PI
+NTAS,NTAS6,4800401_005,instruments,0 registered,8 in data files,data files
+NTAS,NTAS7,4800401_006,deployed cruise,,RB-07-02,data files
+NTAS,NTAS7,4800401_006,recovered cruise,,Oceanus449-1,Project Office / PI
+NTAS,NTAS7,4800401_006,instruments,0 registered,12 in data files,data files
+NTAS,NTAS8,4800401_007,deployed cruise,,Oceanus449-1,data files
+NTAS,NTAS8,4800401_007,recovered cruise,,RB 09-03,data files
+NTAS,NTAS8,4800401_007,instruments,0 registered,12 in data files,data files
+NTAS,NTAS9,4800401_008,deployed cruise,,RB 09-03,data files
+NTAS,NTAS9,4800401_008,recovered cruise,,RB 10-09,data files
+NTAS,NTAS9,4800401_008,instruments,0 registered,12 in data files,data files
+NTAS,NTAS10,4800401_009,deployed cruise,,RB 10-09,data files
+NTAS,NTAS10,4800401_009,recovered cruise,,RB 11-03,data files
+NTAS,NTAS10,4800401_009,instruments,0 registered,12 in data files,data files
+NTAS,NTAS11,4800401_010,deployed cruise,,RB 11-03,data files
+NTAS,NTAS11,4800401_010,recovered cruise,,PC 12-08,data files
+NTAS,NTAS11,4800401_010,recovered ship (ICES code),,334B,derived from cruise name
+NTAS,NTAS11,4800401_010,instruments,1 registered,14 in data files,data files
+NTAS,NTAS12,4800401_011,deployed cruise,,PC 12-08,data files
+NTAS,NTAS12,4800401_011,deployed ship (ICES code),,334B,derived from cruise name
+NTAS,NTAS12,4800401_011,recovered cruise,,RB 13-05,data files
+NTAS,NTAS12,4800401_011,instruments,0 registered,13 in data files,data files
+NTAS,NTAS13,4800401_012,deployed cruise,,RB-13-05,data files
+NTAS,NTAS13,4800401_012,deployed ship (ICES code),32EV,33RO,Project Office / PI
+NTAS,NTAS13,4800401_012,recovered cruise,,EN-549,data files
+NTAS,NTAS13,4800401_012,instruments,0 registered,13 in data files,data files
+NTAS,NTAS14,4800401_013,deployed cruise,,EN549,data files
+NTAS,NTAS14,4800401_013,recovered cruise,,EN573,data files
+NTAS,NTAS14,4800401_013,instruments,0 registered,14 in data files,data files
+NTAS,NTAS15,4800401_014,deployed cruise,,EN573,data files
+NTAS,NTAS15,4800401_014,recovered cruise,,EN590,data files
+NTAS,NTAS15,4800401_014,instruments,0 registered,10 in data files,data files
+NTAS,NTAS16,4800401_015,deployed cruise,,EN590,data files
+NTAS,NTAS16,4800401_015,recovered cruise,,PC1803,data files
+NTAS,NTAS16,4800401_015,recovered ship (ICES code),,334B,derived from cruise name
+NTAS,NTAS17,4800401_016,deployed cruise,,PC 18-03,data files
+NTAS,NTAS17,4800401_016,deployed ship (ICES code),,334B,derived from cruise name
+NTAS,NTAS17,4800401_016,recovered cruise,,RB 20-01,data files
+NTAS,NTAS17,4800401_016,recovered ship (ICES code),,33RO,derived from cruise name
+NTAS,NTAS17,4800401_016,instruments,6 registered,11 in data files,data files
+NTAS,NTAS18,4800401_017,deployed cruise,RB2001,RB-20-01,data files
+NTAS,NTAS19,4800401_018,recovered cruise,,PC-21-07,Project Office / PI
+NTAS,NTAS19,4800401_018,recovered ship (ICES code),,334B,derived from cruise name
+NTAS,NTAS20,4800401_019,deployed ship (ICES code),,334B,derived from cruise name

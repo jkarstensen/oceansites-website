@@ -1,0 +1,80 @@
+site,deployment,oceanops_ref,issue
+18N_24W_CVOO,1900943,1900943,"a float, not a mooring, is assigned to this site"
+18N_24W_CVOO,1900943,1900943,no recovery cruise name
+18N_24W_CVOO,1900943,1900943,3 instrument(s) without serial number
+18N_24W_CVOO,1900943,1900943,1 instrument(s) without model
+18N_24W_CVOO,1900943,1900943,3 instrument(s) without depth or height
+18N_24W_CVOO,6900630,6900630,"a float, not a mooring, is assigned to this site"
+18N_24W_CVOO,6900630,6900630,no deployment cruise name
+18N_24W_CVOO,6900630,6900630,no recovery cruise name
+18N_24W_CVOO,6900630,6900630,3 instrument(s) without serial number
+18N_24W_CVOO,6900630,6900630,1 instrument(s) without model
+18N_24W_CVOO,6900630,6900630,3 instrument(s) without depth or height
+18N_24W_CVOO,18N_24W_CVOO_02,1800475_001,no recovery cruise name
+18N_24W_CVOO,18N_24W_CVOO_03,1800475_002,no deployment cruise name
+18N_24W_CVOO,1901365,1901365,"a float, not a mooring, is assigned to this site"
+18N_24W_CVOO,1901365,1901365,no recovery cruise name
+18N_24W_CVOO,1901365,1901365,1 instrument(s) without serial number
+18N_24W_CVOO,1901365,1901365,1 instrument(s) without model
+18N_24W_CVOO,1901365,1901365,4 instrument(s) without depth or height
+18N_24W_CVOO,18N_24W_CVOO_00,1800475_008,10 instrument(s) without serial number
+18N_24W_CVOO,CVOO10,1800475_009,13 instrument(s) without serial number
+18N_24W_CVOO,CVOO10,1800475_009,6 instrument(s) without model
+18N_24W_CVOO,CVOO10,1800475_009,43 instrument(s) without measured variables
+18N_24W_CVOO,CVOO10,1800475_009,"instrument counts differ between sources: OceanOPS export 43, OceanOPS 36"
+18N_24W_CVOO,3101558_100,3101558_100,"a svp, not a mooring, is assigned to this site"
+18N_24W_CVOO,3101558_100,3101558_100,no recovery cruise name
+18N_24W_CVOO,3101558_100,3101558_100,3 instrument(s) without serial number
+18N_24W_CVOO,3101558_100,3101558_100,1 instrument(s) without model
+18N_24W_CVOO,3101558_100,3101558_100,3 instrument(s) without depth or height
+18N_24W_CVOO,18N_24W_CVOO_12,1800475_011,"recovered, but no recovery date"
+18N_24W_CVOO,18N_24W_CVOO_12,1800475_011,no ICES code for the recovery ship
+18N_24W_CVOO,18N_24W_CVOO_12,1800475_011,no instruments registered
+NTAS,NTAS1,4800401,"instrument counts differ between sources: data files 8, OceanOPS 0"
+NTAS,NTAS2,4800401_001,"instrument counts differ between sources: data files 8, OceanOPS 0"
+NTAS,NTAS3,4800401_002,"instrument counts differ between sources: data files 8, OceanOPS 0"
+NTAS,NTAS4,4800401_003,"instrument counts differ between sources: data files 8, OceanOPS 0"
+NTAS,NTAS5,4800401_004,"instrument counts differ between sources: data files 8, OceanOPS 0"
+NTAS,NTAS6,4800401_005,"instrument counts differ between sources: data files 8, OceanOPS 0"
+NTAS,NTAS7,4800401_006,4 instrument(s) without serial number
+NTAS,NTAS7,4800401_006,"instrument counts differ between sources: data files 12, OceanOPS 0"
+NTAS,NTAS8,4800401_007,4 instrument(s) without serial number
+NTAS,NTAS8,4800401_007,"instrument counts differ between sources: data files 12, OceanOPS 0"
+NTAS,NTAS9,4800401_008,5 instrument(s) without serial number
+NTAS,NTAS9,4800401_008,1 instrument(s) without depth or height
+NTAS,NTAS9,4800401_008,"instrument counts differ between sources: data files 12, OceanOPS 0"
+NTAS,NTAS10,4800401_009,4 instrument(s) without serial number
+NTAS,NTAS10,4800401_009,"instrument counts differ between sources: data files 12, OceanOPS 0"
+NTAS,NTAS11,4800401_010,4 instrument(s) without serial number
+NTAS,NTAS11,4800401_010,"instrument counts differ between sources: data files 14, OceanOPS 1"
+NTAS,NTAS12,4800401_011,4 instrument(s) without serial number
+NTAS,NTAS12,4800401_011,"instrument counts differ between sources: data files 13, OceanOPS 0"
+NTAS,NTAS13,4800401_012,3 instrument(s) without serial number
+NTAS,NTAS13,4800401_012,"instrument counts differ between sources: data files 13, OceanOPS 0"
+NTAS,6901553,6901553,"a float, not a mooring, is assigned to this site"
+NTAS,6901553,6901553,no ICES code for the deployment ship
+NTAS,6901553,6901553,no recovery cruise name
+NTAS,6901553,6901553,1 instrument(s) without serial number
+NTAS,6901553,6901553,1 instrument(s) without model
+NTAS,6901553,6901553,2 instrument(s) without depth or height
+NTAS,NTAS14,4800401_013,4 instrument(s) without serial number
+NTAS,NTAS14,4800401_013,"instrument counts differ between sources: data files 14, OceanOPS 0"
+NTAS,NTAS15,4800401_014,1 instrument(s) without serial number
+NTAS,NTAS15,4800401_014,"instrument counts differ between sources: data files 10, OceanOPS 0"
+NTAS,NTAS16,4800401_015,1 instrument(s) without serial number
+NTAS,NTAS16,4800401_015,"instrument counts differ between sources: data files 11, OceanOPS 31"
+NTAS,NTAS17,4800401_016,2 instrument(s) without serial number
+NTAS,NTAS17,4800401_016,"instrument counts differ between sources: data files 11, OceanOPS 6"
+NTAS,4101601_100,4101601_100,"a svp, not a mooring, is assigned to this site"
+NTAS,4101601_100,4101601_100,no deployment cruise name
+NTAS,4101601_100,4101601_100,no recovery cruise name
+NTAS,4101601_100,4101601_100,3 instrument(s) without serial number
+NTAS,4101601_100,4101601_100,1 instrument(s) without model
+NTAS,4101601_100,4101601_100,3 instrument(s) without depth or height
+NTAS,NTAS18,4800401_017,no recovery cruise name
+NTAS,NTAS18,4800401_017,"instrument counts differ between sources: data files 10, OceanOPS 38"
+NTAS,NTAS19,4800401_018,2 instrument(s) without serial number
+NTAS,NTAS19,4800401_018,"instrument counts differ between sources: data files 10, OceanOPS 34"
+NTAS,NTAS20,4800401_019,"recovered, but no recovery date"
+NTAS,NTAS20,4800401_019,no recovery cruise name
+NTAS,NTAS20,4800401_019,2 instrument(s) without depth or height
